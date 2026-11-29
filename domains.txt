@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1588 domains | updated 2026-11-28T11:28:15Z
+# 1589 domains | updated 2026-11-29T11:39:40Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -209,7 +209,6 @@ batcave.biz
 bechdeltest.com
 bendodson.com
 bestsimilar.com
-beta.cinecat.eu
 beta.cno.to
 beta.way2movies.live
 betterlyrics.org
@@ -256,6 +255,7 @@ cinecat.eu
 cinefork.net
 cinefy.cc
 cinehd.vc
+cinejoy.pk
 cinelite.xyz
 cinelove.live
 cinema.army
@@ -313,7 +313,6 @@ crafty.moe
 crichd.at
 crimsonfansubs.com
 cringemdb.com
-cs.rin.ru
 cyrisia.com
 daddylive.app
 daddylive.li
@@ -508,6 +507,7 @@ iptv.community
 iptv.surf
 iptvplayer.stream
 iqdb.org
+itasha.live
 iteraplay.com
 japanesetorrents.wordpress.com
 japanradio.de
@@ -629,6 +629,7 @@ mangaball.com
 mangabookshelf.com
 mangacodex.com
 mangadot.net
+mangadot.to
 mangafire.to
 mangafonts.carrd.co
 mangahub.io
@@ -1079,6 +1080,7 @@ taroflix.net
 tatakai.app
 tatakai.me
 tauonmusicbox.rocks
+taylor.fyi
 terabox.hnn.workers.dev
 terafetch.com
 tfpdl.se
@@ -1196,7 +1198,6 @@ videa.hu
 videodictionary.kwebpia.net
 vidflix.live
 vidplay.to
-viewtopic.php
 vipleague.li
 vipotv.com
 virgil.samidy.com
