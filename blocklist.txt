@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1589 domains)
-! Last updated: 2026-11-29T11:39:40Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1593 domains)
+! Last updated: 2026-11-30T13:08:26Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -279,6 +279,7 @@
 ||circle.ms^
 ||cli.club^
 ||clients.md^
+||clipbox.mov^
 ||closet-picks.com^
 ||cmvwd.lovable.app^
 ||cno.to^
@@ -596,6 +597,7 @@
 ||livetv.sx^
 ||livextv.hybrows.workers.dev^
 ||lmanime.com^
+||lnori.com^
 ||log.rlsbb.ru^
 ||logs.musichoarders.xyz^
 ||lookmovie0.to^
@@ -683,6 +685,7 @@
 ||mkvdrama.net^
 ||mlblive.net^
 ||mmareplayall.com^
+||moanatv.live^
 ||mobilism-ranks.md^
 ||modlist.in^
 ||moe.emi.aluminium^
@@ -1351,6 +1354,7 @@
 ||www.downloadha.com^
 ||www.downloads-anymovies.co^
 ||www.downturk.net^
+||www.ebookrenta.com^
 ||www.edrlab.org^
 ||www.eiren.org^
 ||www.elsubtitle.com^
@@ -1459,7 +1463,7 @@
 ||www.redbull.tv^
 ||www.reelscary.com^
 ||www.releases.com^
-||www.rerace.net^
+||www.rerace.lol^
 ||www.rivestream.app^
 ||www.rpgamers.net^
 ||www.savesubs.com^
@@ -1871,6 +1875,7 @@
 ! 0.0.0.0 circle.ms
 ! 0.0.0.0 cli.club
 ! 0.0.0.0 clients.md
+! 0.0.0.0 clipbox.mov
 ! 0.0.0.0 closet-picks.com
 ! 0.0.0.0 cmvwd.lovable.app
 ! 0.0.0.0 cno.to
@@ -2188,6 +2193,7 @@
 ! 0.0.0.0 livetv.sx
 ! 0.0.0.0 livextv.hybrows.workers.dev
 ! 0.0.0.0 lmanime.com
+! 0.0.0.0 lnori.com
 ! 0.0.0.0 log.rlsbb.ru
 ! 0.0.0.0 logs.musichoarders.xyz
 ! 0.0.0.0 lookmovie0.to
@@ -2275,6 +2281,7 @@
 ! 0.0.0.0 mkvdrama.net
 ! 0.0.0.0 mlblive.net
 ! 0.0.0.0 mmareplayall.com
+! 0.0.0.0 moanatv.live
 ! 0.0.0.0 mobilism-ranks.md
 ! 0.0.0.0 modlist.in
 ! 0.0.0.0 moe.emi.aluminium
@@ -2943,6 +2950,7 @@
 ! 0.0.0.0 www.downloadha.com
 ! 0.0.0.0 www.downloads-anymovies.co
 ! 0.0.0.0 www.downturk.net
+! 0.0.0.0 www.ebookrenta.com
 ! 0.0.0.0 www.edrlab.org
 ! 0.0.0.0 www.eiren.org
 ! 0.0.0.0 www.elsubtitle.com
@@ -3051,7 +3059,7 @@
 ! 0.0.0.0 www.redbull.tv
 ! 0.0.0.0 www.reelscary.com
 ! 0.0.0.0 www.releases.com
-! 0.0.0.0 www.rerace.net
+! 0.0.0.0 www.rerace.lol
 ! 0.0.0.0 www.rivestream.app
 ! 0.0.0.0 www.rpgamers.net
 ! 0.0.0.0 www.savesubs.com

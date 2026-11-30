@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1589 domains | updated 2026-11-29T11:39:40Z
+# 1593 domains | updated 2026-11-30T13:08:26Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -275,6 +275,7 @@ cinevid.sbs
 circle.ms
 cli.club
 clients.md
+clipbox.mov
 closet-picks.com
 cmvwd.lovable.app
 cno.to
@@ -592,6 +593,7 @@ livepush.io
 livetv.sx
 livextv.hybrows.workers.dev
 lmanime.com
+lnori.com
 log.rlsbb.ru
 logs.musichoarders.xyz
 lookmovie0.to
@@ -679,6 +681,7 @@ mkvbase.site
 mkvdrama.net
 mlblive.net
 mmareplayall.com
+moanatv.live
 mobilism-ranks.md
 modlist.in
 moe.emi.aluminium
@@ -1347,6 +1350,7 @@ www.dongsub.net
 www.downloadha.com
 www.downloads-anymovies.co
 www.downturk.net
+www.ebookrenta.com
 www.edrlab.org
 www.eiren.org
 www.elsubtitle.com
@@ -1455,7 +1459,7 @@ www.ratingraph.com
 www.redbull.tv
 www.reelscary.com
 www.releases.com
-www.rerace.net
+www.rerace.lol
 www.rivestream.app
 www.rpgamers.net
 www.savesubs.com
