@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1593 domains | updated 2026-11-30T13:08:26Z
+# 1597 domains | updated 2026-12-01T20:38:21Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -15,8 +15,8 @@
 1ddl.org
 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
 1max.top
-1shows-note.md
 1vegamovies.baby
+1wave-note.md
 1waves.gd
 2dhive.com
 2ecbbd610840-trakt.baby-beamup.club
@@ -315,6 +315,7 @@ crichd.at
 crimsonfansubs.com
 cringemdb.com
 cyrisia.com
+d3.downloadhub.tw
 daddylive.app
 daddylive.li
 daddylive.mov
@@ -360,6 +361,7 @@ dynasty-scans.com
 e.html
 easterneuropeanmovies.com
 eddvault.notion.site
+ee3.me
 einthusan.tv
 election.run
 en.anison.fm
@@ -432,7 +434,6 @@ fullmatchshows.com
 fullraces.com
 furaba-animeseichi.blog.jp
 futon.wtf
-futxtv.indevs.in
 gadgeteer.co.za
 gataket.com
 gensokyoradio.net
@@ -670,6 +671,7 @@ mikudb.moe
 mikuinv.apicalshark.dedyn.io
 milkbox.fyi
 mindmine.audiobook
+mirrors.futx.fs.kg
 mirrors.st
 miru.js.org
 miruro.cx
@@ -893,8 +895,8 @@ redflix.fans
 redflix.st
 redsquirrel87.com
 reedstreams.link
+reedstreams.pk
 reedstreams.st
-reedstreams.to
 reeflix.st
 reelix.ac
 reindex.to
@@ -912,6 +914,7 @@ retrostrange.com
 retrosystemsrevival.blogspot.com
 revoldiv.com
 ridomovie.to
+rips.cc
 rivestream.cz
 rivestream.pro
 rivestream.st
@@ -950,7 +953,7 @@ scatterfm.markhansen.co.nz
 scenelist.org
 schedule.html
 scnlog.me
-scorezonetv.live
+scorezone.cv
 screenscape.me
 scripts-onscreen.com
 scripts.com
@@ -1318,6 +1321,7 @@ www.atomcentral.com
 www.aurorascreen.mov
 www.aurorascreen.org
 www.b98.tv
+www.backwhentv.com
 www.baka-tsuki.org
 www.behindthemanga.com
 www.best-moviez.ws
