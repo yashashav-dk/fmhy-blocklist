@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1597 domains | updated 2026-12-01T20:38:21Z
+# 1601 domains | updated 2026-12-03T01:48:44Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -190,7 +190,7 @@ atlantic.bz
 atlas.hls.lol
 atsu.moe
 audiovault.net
-aurasports.cfd
+aurasports.biz
 aurasports.xyz
 av1core.cyou
 avac.moe
@@ -216,7 +216,7 @@ bgmlist.com
 bilibili.tv
 bingebang.club
 bingebang.sx
-bingebox.ac
+bingebox.st
 bingeflix.tv
 bingr.st
 binsearch.info
@@ -323,6 +323,7 @@ daddylive.pk
 dailycommercials.com
 damitv.st
 danstore.kavangi.co.ke
+daoban.lol
 ddlbase.com
 deaffestonlinecinema.eventive.org
 deafmovie.org
@@ -420,7 +421,7 @@ fooyin.org
 forum.mobilism.org
 foundfootagecritic.com
 fprime.at
-framextv.cc
+framextv.fun
 free-movies.to
 freekz.to
 freepopular.htm
@@ -452,7 +453,6 @@ gotaku.ch
 gotaku.li
 gotaku.to
 gptsubtitler.com
-greyboxtv.duckdns.org
 grids.fun
 gsc.tab
 gttradio.com
@@ -461,6 +461,7 @@ guide.encode.moe
 guides.htm
 guides.viren070.me
 guidetv.live
+gurux.sportsguru.st
 halcyonrealms.com
 hardcover.app
 harmony.pulsewidth.org.uk
@@ -579,7 +580,6 @@ last.timer
 lastfmstats.com
 lemovie.site
 letsanime.blogspot.com
-lfmx.app
 libgen.li
 libremdb.iket.me
 lightcone.org
@@ -683,6 +683,7 @@ mkvbase.site
 mkvdrama.net
 mlblive.net
 mmareplayall.com
+moanatv.lfmx.app
 moanatv.live
 mobilism-ranks.md
 modlist.in
@@ -791,7 +792,6 @@ oldgamemags.tumblr.com
 olympiclive.me
 omega.gg
 ondemand.st
-ondemand.to
 one.plaza.nightwaveplaza
 onepace.co
 onepace.net
@@ -907,7 +907,6 @@ releases.moe
 replay.nontonx.com
 restatus.me
 retroanimechris.blogspot.com
-retroblast.tv
 retroflix.org
 retroshare.cc
 retrostrange.com
@@ -953,7 +952,7 @@ scatterfm.markhansen.co.nz
 scenelist.org
 schedule.html
 scnlog.me
-scorezone.cv
+scorezonetv.cv
 screenscape.me
 scripts-onscreen.com
 scripts.com
@@ -979,10 +978,12 @@ shonen.to
 shosekiranking.blog.fc2.com
 shotonwhat.com
 showrss.info
+shrooms.llc
 shuttletv.me
 shuttletv.pk
 signonscreen.com
 silentaperture.gitlab.io
+sinya.st
 siptv.eu
 skiley.net
 skip-and-loafer.mikeblocky.com
@@ -1064,6 +1065,7 @@ substital.com
 subtitld.org
 subtitleone.cc
 subtitlist.com
+subzero.pw
 suggestream.com
 sugoi.gitbook.io
 supernova.to
@@ -1326,7 +1328,7 @@ www.baka-tsuki.org
 www.behindthemanga.com
 www.best-moviez.ws
 www.bingeclock.com
-www.bintv.cc
+www.bintv.app
 www.brokensilenze.net
 www.bumpworthy.com
 www.byutv.org
@@ -1364,7 +1366,7 @@ www.entertainme.fun
 www.eshita.jp
 www.eyedex.org
 www.fawanews.sc
-www.fctv33go.beauty
+www.fctv33go.skin
 www.fender.com
 www.fileeagle.com
 www.filepuma.com
@@ -1390,6 +1392,7 @@ www.gingadaddy.com
 www.globalfreetv.com
 www.gomitier.tech
 www.goodjobmedia.com
+www.greyboxtv.stream
 www.grindhousedatabase.com
 www.hancinema.net
 www.hanmoto.com
@@ -1579,6 +1582,7 @@ yourcountdown.to
 youshows.org
 youtube-music.app
 yow.tv
+yt.vyla.cc
 ytch.tv
 yts-subs.com
 yts-yify-critical.md

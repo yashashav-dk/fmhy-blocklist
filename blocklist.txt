@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1597 domains)
-! Last updated: 2026-12-01T20:38:21Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1601 domains)
+! Last updated: 2026-12-03T01:48:44Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -194,7 +194,7 @@
 ||atlas.hls.lol^
 ||atsu.moe^
 ||audiovault.net^
-||aurasports.cfd^
+||aurasports.biz^
 ||aurasports.xyz^
 ||av1core.cyou^
 ||avac.moe^
@@ -220,7 +220,7 @@
 ||bilibili.tv^
 ||bingebang.club^
 ||bingebang.sx^
-||bingebox.ac^
+||bingebox.st^
 ||bingeflix.tv^
 ||bingr.st^
 ||binsearch.info^
@@ -327,6 +327,7 @@
 ||dailycommercials.com^
 ||damitv.st^
 ||danstore.kavangi.co.ke^
+||daoban.lol^
 ||ddlbase.com^
 ||deaffestonlinecinema.eventive.org^
 ||deafmovie.org^
@@ -424,7 +425,7 @@
 ||forum.mobilism.org^
 ||foundfootagecritic.com^
 ||fprime.at^
-||framextv.cc^
+||framextv.fun^
 ||free-movies.to^
 ||freekz.to^
 ||freepopular.htm^
@@ -456,7 +457,6 @@
 ||gotaku.li^
 ||gotaku.to^
 ||gptsubtitler.com^
-||greyboxtv.duckdns.org^
 ||grids.fun^
 ||gsc.tab^
 ||gttradio.com^
@@ -465,6 +465,7 @@
 ||guides.htm^
 ||guides.viren070.me^
 ||guidetv.live^
+||gurux.sportsguru.st^
 ||halcyonrealms.com^
 ||hardcover.app^
 ||harmony.pulsewidth.org.uk^
@@ -583,7 +584,6 @@
 ||lastfmstats.com^
 ||lemovie.site^
 ||letsanime.blogspot.com^
-||lfmx.app^
 ||libgen.li^
 ||libremdb.iket.me^
 ||lightcone.org^
@@ -687,6 +687,7 @@
 ||mkvdrama.net^
 ||mlblive.net^
 ||mmareplayall.com^
+||moanatv.lfmx.app^
 ||moanatv.live^
 ||mobilism-ranks.md^
 ||modlist.in^
@@ -795,7 +796,6 @@
 ||olympiclive.me^
 ||omega.gg^
 ||ondemand.st^
-||ondemand.to^
 ||one.plaza.nightwaveplaza^
 ||onepace.co^
 ||onepace.net^
@@ -911,7 +911,6 @@
 ||replay.nontonx.com^
 ||restatus.me^
 ||retroanimechris.blogspot.com^
-||retroblast.tv^
 ||retroflix.org^
 ||retroshare.cc^
 ||retrostrange.com^
@@ -957,7 +956,7 @@
 ||scenelist.org^
 ||schedule.html^
 ||scnlog.me^
-||scorezone.cv^
+||scorezonetv.cv^
 ||screenscape.me^
 ||scripts-onscreen.com^
 ||scripts.com^
@@ -983,10 +982,12 @@
 ||shosekiranking.blog.fc2.com^
 ||shotonwhat.com^
 ||showrss.info^
+||shrooms.llc^
 ||shuttletv.me^
 ||shuttletv.pk^
 ||signonscreen.com^
 ||silentaperture.gitlab.io^
+||sinya.st^
 ||siptv.eu^
 ||skiley.net^
 ||skip-and-loafer.mikeblocky.com^
@@ -1068,6 +1069,7 @@
 ||subtitld.org^
 ||subtitleone.cc^
 ||subtitlist.com^
+||subzero.pw^
 ||suggestream.com^
 ||sugoi.gitbook.io^
 ||supernova.to^
@@ -1330,7 +1332,7 @@
 ||www.behindthemanga.com^
 ||www.best-moviez.ws^
 ||www.bingeclock.com^
-||www.bintv.cc^
+||www.bintv.app^
 ||www.brokensilenze.net^
 ||www.bumpworthy.com^
 ||www.byutv.org^
@@ -1368,7 +1370,7 @@
 ||www.eshita.jp^
 ||www.eyedex.org^
 ||www.fawanews.sc^
-||www.fctv33go.beauty^
+||www.fctv33go.skin^
 ||www.fender.com^
 ||www.fileeagle.com^
 ||www.filepuma.com^
@@ -1394,6 +1396,7 @@
 ||www.globalfreetv.com^
 ||www.gomitier.tech^
 ||www.goodjobmedia.com^
+||www.greyboxtv.stream^
 ||www.grindhousedatabase.com^
 ||www.hancinema.net^
 ||www.hanmoto.com^
@@ -1583,6 +1586,7 @@
 ||youshows.org^
 ||youtube-music.app^
 ||yow.tv^
+||yt.vyla.cc^
 ||ytch.tv^
 ||yts-subs.com^
 ||yts-yify-critical.md^
@@ -1794,7 +1798,7 @@
 ! 0.0.0.0 atlas.hls.lol
 ! 0.0.0.0 atsu.moe
 ! 0.0.0.0 audiovault.net
-! 0.0.0.0 aurasports.cfd
+! 0.0.0.0 aurasports.biz
 ! 0.0.0.0 aurasports.xyz
 ! 0.0.0.0 av1core.cyou
 ! 0.0.0.0 avac.moe
@@ -1820,7 +1824,7 @@
 ! 0.0.0.0 bilibili.tv
 ! 0.0.0.0 bingebang.club
 ! 0.0.0.0 bingebang.sx
-! 0.0.0.0 bingebox.ac
+! 0.0.0.0 bingebox.st
 ! 0.0.0.0 bingeflix.tv
 ! 0.0.0.0 bingr.st
 ! 0.0.0.0 binsearch.info
@@ -1927,6 +1931,7 @@
 ! 0.0.0.0 dailycommercials.com
 ! 0.0.0.0 damitv.st
 ! 0.0.0.0 danstore.kavangi.co.ke
+! 0.0.0.0 daoban.lol
 ! 0.0.0.0 ddlbase.com
 ! 0.0.0.0 deaffestonlinecinema.eventive.org
 ! 0.0.0.0 deafmovie.org
@@ -2024,7 +2029,7 @@
 ! 0.0.0.0 forum.mobilism.org
 ! 0.0.0.0 foundfootagecritic.com
 ! 0.0.0.0 fprime.at
-! 0.0.0.0 framextv.cc
+! 0.0.0.0 framextv.fun
 ! 0.0.0.0 free-movies.to
 ! 0.0.0.0 freekz.to
 ! 0.0.0.0 freepopular.htm
@@ -2056,7 +2061,6 @@
 ! 0.0.0.0 gotaku.li
 ! 0.0.0.0 gotaku.to
 ! 0.0.0.0 gptsubtitler.com
-! 0.0.0.0 greyboxtv.duckdns.org
 ! 0.0.0.0 grids.fun
 ! 0.0.0.0 gsc.tab
 ! 0.0.0.0 gttradio.com
@@ -2065,6 +2069,7 @@
 ! 0.0.0.0 guides.htm
 ! 0.0.0.0 guides.viren070.me
 ! 0.0.0.0 guidetv.live
+! 0.0.0.0 gurux.sportsguru.st
 ! 0.0.0.0 halcyonrealms.com
 ! 0.0.0.0 hardcover.app
 ! 0.0.0.0 harmony.pulsewidth.org.uk
@@ -2183,7 +2188,6 @@
 ! 0.0.0.0 lastfmstats.com
 ! 0.0.0.0 lemovie.site
 ! 0.0.0.0 letsanime.blogspot.com
-! 0.0.0.0 lfmx.app
 ! 0.0.0.0 libgen.li
 ! 0.0.0.0 libremdb.iket.me
 ! 0.0.0.0 lightcone.org
@@ -2287,6 +2291,7 @@
 ! 0.0.0.0 mkvdrama.net
 ! 0.0.0.0 mlblive.net
 ! 0.0.0.0 mmareplayall.com
+! 0.0.0.0 moanatv.lfmx.app
 ! 0.0.0.0 moanatv.live
 ! 0.0.0.0 mobilism-ranks.md
 ! 0.0.0.0 modlist.in
@@ -2395,7 +2400,6 @@
 ! 0.0.0.0 olympiclive.me
 ! 0.0.0.0 omega.gg
 ! 0.0.0.0 ondemand.st
-! 0.0.0.0 ondemand.to
 ! 0.0.0.0 one.plaza.nightwaveplaza
 ! 0.0.0.0 onepace.co
 ! 0.0.0.0 onepace.net
@@ -2511,7 +2515,6 @@
 ! 0.0.0.0 replay.nontonx.com
 ! 0.0.0.0 restatus.me
 ! 0.0.0.0 retroanimechris.blogspot.com
-! 0.0.0.0 retroblast.tv
 ! 0.0.0.0 retroflix.org
 ! 0.0.0.0 retroshare.cc
 ! 0.0.0.0 retrostrange.com
@@ -2557,7 +2560,7 @@
 ! 0.0.0.0 scenelist.org
 ! 0.0.0.0 schedule.html
 ! 0.0.0.0 scnlog.me
-! 0.0.0.0 scorezone.cv
+! 0.0.0.0 scorezonetv.cv
 ! 0.0.0.0 screenscape.me
 ! 0.0.0.0 scripts-onscreen.com
 ! 0.0.0.0 scripts.com
@@ -2583,10 +2586,12 @@
 ! 0.0.0.0 shosekiranking.blog.fc2.com
 ! 0.0.0.0 shotonwhat.com
 ! 0.0.0.0 showrss.info
+! 0.0.0.0 shrooms.llc
 ! 0.0.0.0 shuttletv.me
 ! 0.0.0.0 shuttletv.pk
 ! 0.0.0.0 signonscreen.com
 ! 0.0.0.0 silentaperture.gitlab.io
+! 0.0.0.0 sinya.st
 ! 0.0.0.0 siptv.eu
 ! 0.0.0.0 skiley.net
 ! 0.0.0.0 skip-and-loafer.mikeblocky.com
@@ -2668,6 +2673,7 @@
 ! 0.0.0.0 subtitld.org
 ! 0.0.0.0 subtitleone.cc
 ! 0.0.0.0 subtitlist.com
+! 0.0.0.0 subzero.pw
 ! 0.0.0.0 suggestream.com
 ! 0.0.0.0 sugoi.gitbook.io
 ! 0.0.0.0 supernova.to
@@ -2930,7 +2936,7 @@
 ! 0.0.0.0 www.behindthemanga.com
 ! 0.0.0.0 www.best-moviez.ws
 ! 0.0.0.0 www.bingeclock.com
-! 0.0.0.0 www.bintv.cc
+! 0.0.0.0 www.bintv.app
 ! 0.0.0.0 www.brokensilenze.net
 ! 0.0.0.0 www.bumpworthy.com
 ! 0.0.0.0 www.byutv.org
@@ -2968,7 +2974,7 @@
 ! 0.0.0.0 www.eshita.jp
 ! 0.0.0.0 www.eyedex.org
 ! 0.0.0.0 www.fawanews.sc
-! 0.0.0.0 www.fctv33go.beauty
+! 0.0.0.0 www.fctv33go.skin
 ! 0.0.0.0 www.fender.com
 ! 0.0.0.0 www.fileeagle.com
 ! 0.0.0.0 www.filepuma.com
@@ -2994,6 +3000,7 @@
 ! 0.0.0.0 www.globalfreetv.com
 ! 0.0.0.0 www.gomitier.tech
 ! 0.0.0.0 www.goodjobmedia.com
+! 0.0.0.0 www.greyboxtv.stream
 ! 0.0.0.0 www.grindhousedatabase.com
 ! 0.0.0.0 www.hancinema.net
 ! 0.0.0.0 www.hanmoto.com
@@ -3183,6 +3190,7 @@
 ! 0.0.0.0 youshows.org
 ! 0.0.0.0 youtube-music.app
 ! 0.0.0.0 yow.tv
+! 0.0.0.0 yt.vyla.cc
 ! 0.0.0.0 ytch.tv
 ! 0.0.0.0 yts-subs.com
 ! 0.0.0.0 yts-yify-critical.md
