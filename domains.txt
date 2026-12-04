@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1601 domains | updated 2026-12-03T01:48:44Z
+# 1605 domains | updated 2026-12-04T03:59:40Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -628,7 +628,7 @@ manga.madokami.al
 manga.properties
 manga.tumeo.space
 mangabaka.org
-mangaball.com
+mangaball.net
 mangabookshelf.com
 mangacodex.com
 mangadot.net
@@ -857,6 +857,7 @@ primewire.pw
 primewire.zip
 prodlist.php
 projectjust.xyz
+prowlarr.com
 psarips.is
 pstream.site
 psychodownloads.com
@@ -925,6 +926,7 @@ rlsbb.to
 rlsxtvt.icu
 rmz.cr
 rmzmirrors.com
+rokugajigoku.sakura.ne.jp
 roxiestreams.biz
 roxiestreams.cc
 roxiestreams.info
@@ -987,11 +989,13 @@ sinya.st
 siptv.eu
 skiley.net
 skip-and-loafer.mikeblocky.com
+skystream.site
 sleepy.lat
 slow.pics
 smacke.net
 smashystream.xyz
 smoores.gitlab.io
+snugtv.one
 soccerfull.net
 soft.ac
 soft98.ir

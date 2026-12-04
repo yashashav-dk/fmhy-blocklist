@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1601 domains)
-! Last updated: 2026-12-03T01:48:44Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1605 domains)
+! Last updated: 2026-12-04T03:59:40Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -632,7 +632,7 @@
 ||manga.properties^
 ||manga.tumeo.space^
 ||mangabaka.org^
-||mangaball.com^
+||mangaball.net^
 ||mangabookshelf.com^
 ||mangacodex.com^
 ||mangadot.net^
@@ -861,6 +861,7 @@
 ||primewire.zip^
 ||prodlist.php^
 ||projectjust.xyz^
+||prowlarr.com^
 ||psarips.is^
 ||pstream.site^
 ||psychodownloads.com^
@@ -929,6 +930,7 @@
 ||rlsxtvt.icu^
 ||rmz.cr^
 ||rmzmirrors.com^
+||rokugajigoku.sakura.ne.jp^
 ||roxiestreams.biz^
 ||roxiestreams.cc^
 ||roxiestreams.info^
@@ -991,11 +993,13 @@
 ||siptv.eu^
 ||skiley.net^
 ||skip-and-loafer.mikeblocky.com^
+||skystream.site^
 ||sleepy.lat^
 ||slow.pics^
 ||smacke.net^
 ||smashystream.xyz^
 ||smoores.gitlab.io^
+||snugtv.one^
 ||soccerfull.net^
 ||soft.ac^
 ||soft98.ir^
@@ -2236,7 +2240,7 @@
 ! 0.0.0.0 manga.properties
 ! 0.0.0.0 manga.tumeo.space
 ! 0.0.0.0 mangabaka.org
-! 0.0.0.0 mangaball.com
+! 0.0.0.0 mangaball.net
 ! 0.0.0.0 mangabookshelf.com
 ! 0.0.0.0 mangacodex.com
 ! 0.0.0.0 mangadot.net
@@ -2465,6 +2469,7 @@
 ! 0.0.0.0 primewire.zip
 ! 0.0.0.0 prodlist.php
 ! 0.0.0.0 projectjust.xyz
+! 0.0.0.0 prowlarr.com
 ! 0.0.0.0 psarips.is
 ! 0.0.0.0 pstream.site
 ! 0.0.0.0 psychodownloads.com
@@ -2533,6 +2538,7 @@
 ! 0.0.0.0 rlsxtvt.icu
 ! 0.0.0.0 rmz.cr
 ! 0.0.0.0 rmzmirrors.com
+! 0.0.0.0 rokugajigoku.sakura.ne.jp
 ! 0.0.0.0 roxiestreams.biz
 ! 0.0.0.0 roxiestreams.cc
 ! 0.0.0.0 roxiestreams.info
@@ -2595,11 +2601,13 @@
 ! 0.0.0.0 siptv.eu
 ! 0.0.0.0 skiley.net
 ! 0.0.0.0 skip-and-loafer.mikeblocky.com
+! 0.0.0.0 skystream.site
 ! 0.0.0.0 sleepy.lat
 ! 0.0.0.0 slow.pics
 ! 0.0.0.0 smacke.net
 ! 0.0.0.0 smashystream.xyz
 ! 0.0.0.0 smoores.gitlab.io
+! 0.0.0.0 snugtv.one
 ! 0.0.0.0 soccerfull.net
 ! 0.0.0.0 soft.ac
 ! 0.0.0.0 soft98.ir
