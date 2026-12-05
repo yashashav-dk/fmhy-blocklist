@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1605 domains | updated 2026-12-04T03:59:40Z
+# 1606 domains | updated 2026-12-05T11:38:02Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -14,6 +14,7 @@
 143190.xyz
 1ddl.org
 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
+1flow.st
 1max.top
 1vegamovies.baby
 1wave-note.md
@@ -153,7 +154,7 @@ anistream.one
 anitabi.cn
 anitools.koopz.rocks
 anitrendz.net
-anivault.tv
+anivault.moe
 aniwaves.tv
 anixo.cfd
 anixo.live
@@ -213,6 +214,7 @@ beta.cno.to
 beta.way2movies.live
 betterlyrics.org
 bgmlist.com
+bikiniflix.xyz
 bilibili.tv
 bingebang.club
 bingebang.sx
@@ -256,7 +258,7 @@ cinefork.net
 cinefy.cc
 cinehd.vc
 cinejoy.pk
-cinelite.xyz
+cinelite.st
 cinelove.live
 cinema.army
 cinemacity.cc
@@ -368,7 +370,6 @@ election.run
 en.anison.fm
 en.gundam-official.com
 en.kinorium.com
-english-dubbed.com
 english.html
 episodehive.com
 erogemusicquiz.com
@@ -476,6 +477,7 @@ hexa.su
 hi10anime.com
 hianime.help
 hianimes.ru
+hinatatv.site
 hindmoviez.cafe
 hivex.stream
 hkmdb.com
@@ -1085,6 +1087,7 @@ synthv.me
 tachiyomiaz.apk
 tagger.site
 taiga.moe
+taizen.moe
 tap4sport.link
 tap4sport.pw
 tap4sport.st
@@ -1283,7 +1286,6 @@ wotaku.wiki
 wowtopix.com
 ww1.goojara.to
 ww1.yesmovies.ag
-www.1flex.org
 www.1tube.org
 www.90minutes.pro
 www.addic7ed.com
@@ -1603,7 +1605,6 @@ zen-bu.cc
 zenox.lol
 zero1cine.com
 zetmoon.live
-zlive.st
 zoryva.me
 zxcstream.com
 zxpinstaller.com

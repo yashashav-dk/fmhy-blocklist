@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1605 domains)
-! Last updated: 2026-12-04T03:59:40Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1606 domains)
+! Last updated: 2026-12-05T11:38:02Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -18,6 +18,7 @@
 ||143190.xyz^
 ||1ddl.org^
 ||1fe84bc728af-stremio-anime-catalogs.baby-beamup.club^
+||1flow.st^
 ||1max.top^
 ||1vegamovies.baby^
 ||1wave-note.md^
@@ -157,7 +158,7 @@
 ||anitabi.cn^
 ||anitools.koopz.rocks^
 ||anitrendz.net^
-||anivault.tv^
+||anivault.moe^
 ||aniwaves.tv^
 ||anixo.cfd^
 ||anixo.live^
@@ -217,6 +218,7 @@
 ||beta.way2movies.live^
 ||betterlyrics.org^
 ||bgmlist.com^
+||bikiniflix.xyz^
 ||bilibili.tv^
 ||bingebang.club^
 ||bingebang.sx^
@@ -260,7 +262,7 @@
 ||cinefy.cc^
 ||cinehd.vc^
 ||cinejoy.pk^
-||cinelite.xyz^
+||cinelite.st^
 ||cinelove.live^
 ||cinema.army^
 ||cinemacity.cc^
@@ -372,7 +374,6 @@
 ||en.anison.fm^
 ||en.gundam-official.com^
 ||en.kinorium.com^
-||english-dubbed.com^
 ||english.html^
 ||episodehive.com^
 ||erogemusicquiz.com^
@@ -480,6 +481,7 @@
 ||hi10anime.com^
 ||hianime.help^
 ||hianimes.ru^
+||hinatatv.site^
 ||hindmoviez.cafe^
 ||hivex.stream^
 ||hkmdb.com^
@@ -1089,6 +1091,7 @@
 ||tachiyomiaz.apk^
 ||tagger.site^
 ||taiga.moe^
+||taizen.moe^
 ||tap4sport.link^
 ||tap4sport.pw^
 ||tap4sport.st^
@@ -1287,7 +1290,6 @@
 ||wowtopix.com^
 ||ww1.goojara.to^
 ||ww1.yesmovies.ag^
-||www.1flex.org^
 ||www.1tube.org^
 ||www.90minutes.pro^
 ||www.addic7ed.com^
@@ -1607,7 +1609,6 @@
 ||zenox.lol^
 ||zero1cine.com^
 ||zetmoon.live^
-||zlive.st^
 ||zoryva.me^
 ||zxcstream.com^
 ||zxpinstaller.com^
@@ -1626,6 +1627,7 @@
 ! 0.0.0.0 143190.xyz
 ! 0.0.0.0 1ddl.org
 ! 0.0.0.0 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
+! 0.0.0.0 1flow.st
 ! 0.0.0.0 1max.top
 ! 0.0.0.0 1vegamovies.baby
 ! 0.0.0.0 1wave-note.md
@@ -1765,7 +1767,7 @@
 ! 0.0.0.0 anitabi.cn
 ! 0.0.0.0 anitools.koopz.rocks
 ! 0.0.0.0 anitrendz.net
-! 0.0.0.0 anivault.tv
+! 0.0.0.0 anivault.moe
 ! 0.0.0.0 aniwaves.tv
 ! 0.0.0.0 anixo.cfd
 ! 0.0.0.0 anixo.live
@@ -1825,6 +1827,7 @@
 ! 0.0.0.0 beta.way2movies.live
 ! 0.0.0.0 betterlyrics.org
 ! 0.0.0.0 bgmlist.com
+! 0.0.0.0 bikiniflix.xyz
 ! 0.0.0.0 bilibili.tv
 ! 0.0.0.0 bingebang.club
 ! 0.0.0.0 bingebang.sx
@@ -1868,7 +1871,7 @@
 ! 0.0.0.0 cinefy.cc
 ! 0.0.0.0 cinehd.vc
 ! 0.0.0.0 cinejoy.pk
-! 0.0.0.0 cinelite.xyz
+! 0.0.0.0 cinelite.st
 ! 0.0.0.0 cinelove.live
 ! 0.0.0.0 cinema.army
 ! 0.0.0.0 cinemacity.cc
@@ -1980,7 +1983,6 @@
 ! 0.0.0.0 en.anison.fm
 ! 0.0.0.0 en.gundam-official.com
 ! 0.0.0.0 en.kinorium.com
-! 0.0.0.0 english-dubbed.com
 ! 0.0.0.0 english.html
 ! 0.0.0.0 episodehive.com
 ! 0.0.0.0 erogemusicquiz.com
@@ -2088,6 +2090,7 @@
 ! 0.0.0.0 hi10anime.com
 ! 0.0.0.0 hianime.help
 ! 0.0.0.0 hianimes.ru
+! 0.0.0.0 hinatatv.site
 ! 0.0.0.0 hindmoviez.cafe
 ! 0.0.0.0 hivex.stream
 ! 0.0.0.0 hkmdb.com
@@ -2697,6 +2700,7 @@
 ! 0.0.0.0 tachiyomiaz.apk
 ! 0.0.0.0 tagger.site
 ! 0.0.0.0 taiga.moe
+! 0.0.0.0 taizen.moe
 ! 0.0.0.0 tap4sport.link
 ! 0.0.0.0 tap4sport.pw
 ! 0.0.0.0 tap4sport.st
@@ -2895,7 +2899,6 @@
 ! 0.0.0.0 wowtopix.com
 ! 0.0.0.0 ww1.goojara.to
 ! 0.0.0.0 ww1.yesmovies.ag
-! 0.0.0.0 www.1flex.org
 ! 0.0.0.0 www.1tube.org
 ! 0.0.0.0 www.90minutes.pro
 ! 0.0.0.0 www.addic7ed.com
@@ -3215,7 +3218,6 @@
 ! 0.0.0.0 zenox.lol
 ! 0.0.0.0 zero1cine.com
 ! 0.0.0.0 zetmoon.live
-! 0.0.0.0 zlive.st
 ! 0.0.0.0 zoryva.me
 ! 0.0.0.0 zxcstream.com
 ! 0.0.0.0 zxpinstaller.com
