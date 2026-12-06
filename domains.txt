@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1606 domains | updated 2026-12-05T11:38:02Z
+# 1610 domains | updated 2026-12-06T11:32:35Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -239,7 +239,6 @@ cal.syoboi.jp
 calendar.html
 candlestream.xyz
 canibinge.com
-cartooncartoons.thatsoretro.com
 catflix.mov
 cc.edatribe.com
 cd.textfiles
@@ -677,6 +676,7 @@ mirrors.futx.fs.kg
 mirrors.st
 miru.js.org
 miruro.cx
+miruro.to
 mitsukeru.timschneeberger.me
 mixmoose.com
 mizuki.to
@@ -753,6 +753,7 @@ nfl-video.com
 nibl.co.uk
 nipponsei.minglong.org
 nmovies.cc
+nocturne.rip
 nomorflix.cc
 nomorflix.com
 note.com
@@ -786,6 +787,7 @@ oceanveil.net
 odcrawler.xyz
 odesli.co
 officialmoviebox.com
+offside.st
 oha.to
 olamovies.dad
 old.way2movies.vip
@@ -910,6 +912,7 @@ releases.moe
 replay.nontonx.com
 restatus.me
 retroanimechris.blogspot.com
+retroblast.tv
 retroflix.org
 retroshare.cc
 retrostrange.com
@@ -1017,6 +1020,7 @@ spelunkr.tv
 spin.moe
 sportarr.net
 sportontv.stream
+sports4u.st
 sportsbite.org
 sportsurge.st
 sportsurges.st

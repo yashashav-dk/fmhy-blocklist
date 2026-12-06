@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1606 domains)
-! Last updated: 2026-12-05T11:38:02Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1610 domains)
+! Last updated: 2026-12-06T11:32:35Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -243,7 +243,6 @@
 ||calendar.html^
 ||candlestream.xyz^
 ||canibinge.com^
-||cartooncartoons.thatsoretro.com^
 ||catflix.mov^
 ||cc.edatribe.com^
 ||cd.textfiles^
@@ -681,6 +680,7 @@
 ||mirrors.st^
 ||miru.js.org^
 ||miruro.cx^
+||miruro.to^
 ||mitsukeru.timschneeberger.me^
 ||mixmoose.com^
 ||mizuki.to^
@@ -757,6 +757,7 @@
 ||nibl.co.uk^
 ||nipponsei.minglong.org^
 ||nmovies.cc^
+||nocturne.rip^
 ||nomorflix.cc^
 ||nomorflix.com^
 ||note.com^
@@ -790,6 +791,7 @@
 ||odcrawler.xyz^
 ||odesli.co^
 ||officialmoviebox.com^
+||offside.st^
 ||oha.to^
 ||olamovies.dad^
 ||old.way2movies.vip^
@@ -914,6 +916,7 @@
 ||replay.nontonx.com^
 ||restatus.me^
 ||retroanimechris.blogspot.com^
+||retroblast.tv^
 ||retroflix.org^
 ||retroshare.cc^
 ||retrostrange.com^
@@ -1021,6 +1024,7 @@
 ||spin.moe^
 ||sportarr.net^
 ||sportontv.stream^
+||sports4u.st^
 ||sportsbite.org^
 ||sportsurge.st^
 ||sportsurges.st^
@@ -1852,7 +1856,6 @@
 ! 0.0.0.0 calendar.html
 ! 0.0.0.0 candlestream.xyz
 ! 0.0.0.0 canibinge.com
-! 0.0.0.0 cartooncartoons.thatsoretro.com
 ! 0.0.0.0 catflix.mov
 ! 0.0.0.0 cc.edatribe.com
 ! 0.0.0.0 cd.textfiles
@@ -2290,6 +2293,7 @@
 ! 0.0.0.0 mirrors.st
 ! 0.0.0.0 miru.js.org
 ! 0.0.0.0 miruro.cx
+! 0.0.0.0 miruro.to
 ! 0.0.0.0 mitsukeru.timschneeberger.me
 ! 0.0.0.0 mixmoose.com
 ! 0.0.0.0 mizuki.to
@@ -2366,6 +2370,7 @@
 ! 0.0.0.0 nibl.co.uk
 ! 0.0.0.0 nipponsei.minglong.org
 ! 0.0.0.0 nmovies.cc
+! 0.0.0.0 nocturne.rip
 ! 0.0.0.0 nomorflix.cc
 ! 0.0.0.0 nomorflix.com
 ! 0.0.0.0 note.com
@@ -2399,6 +2404,7 @@
 ! 0.0.0.0 odcrawler.xyz
 ! 0.0.0.0 odesli.co
 ! 0.0.0.0 officialmoviebox.com
+! 0.0.0.0 offside.st
 ! 0.0.0.0 oha.to
 ! 0.0.0.0 olamovies.dad
 ! 0.0.0.0 old.way2movies.vip
@@ -2523,6 +2529,7 @@
 ! 0.0.0.0 replay.nontonx.com
 ! 0.0.0.0 restatus.me
 ! 0.0.0.0 retroanimechris.blogspot.com
+! 0.0.0.0 retroblast.tv
 ! 0.0.0.0 retroflix.org
 ! 0.0.0.0 retroshare.cc
 ! 0.0.0.0 retrostrange.com
@@ -2630,6 +2637,7 @@
 ! 0.0.0.0 spin.moe
 ! 0.0.0.0 sportarr.net
 ! 0.0.0.0 sportontv.stream
+! 0.0.0.0 sports4u.st
 ! 0.0.0.0 sportsbite.org
 ! 0.0.0.0 sportsurge.st
 ! 0.0.0.0 sportsurges.st
