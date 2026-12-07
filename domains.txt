@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1610 domains | updated 2026-12-06T11:32:35Z
+# 1609 domains | updated 2026-12-07T12:52:22Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -1324,7 +1324,6 @@ www.animerdle.com
 www.animesonglyrics.com
 www.animotvslash.org
 www.animu.moe
-www.anirena.com
 www.anisil.com
 www.anniversaryjump.com
 www.arcod.xyz

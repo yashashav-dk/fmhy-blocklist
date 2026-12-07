@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1610 domains)
-! Last updated: 2026-12-06T11:32:35Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1609 domains)
+! Last updated: 2026-12-07T12:52:22Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -1328,7 +1328,6 @@
 ||www.animesonglyrics.com^
 ||www.animotvslash.org^
 ||www.animu.moe^
-||www.anirena.com^
 ||www.anisil.com^
 ||www.anniversaryjump.com^
 ||www.arcod.xyz^
@@ -2941,7 +2940,6 @@
 ! 0.0.0.0 www.animesonglyrics.com
 ! 0.0.0.0 www.animotvslash.org
 ! 0.0.0.0 www.animu.moe
-! 0.0.0.0 www.anirena.com
 ! 0.0.0.0 www.anisil.com
 ! 0.0.0.0 www.anniversaryjump.com
 ! 0.0.0.0 www.arcod.xyz
