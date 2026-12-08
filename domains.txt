@@ -1,12 +1,11 @@
 # FMHY Binge Blocker — plain domain list
-# 1609 domains | updated 2026-12-07T12:52:22Z
+# 1605 domains | updated 2026-12-08T14:01:24Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
 0xdb.org
 1024teradl.com
 111flix.net
-123animehub.cc
 123moviesfree.club
 123wrestling.com
 1337x.to
@@ -32,8 +31,7 @@
 735ee7b.html
 7a625ac658ec-animeo.baby-beamup.club
 7domains.fans
-7movies.ac
-7movies.ws
+7movies.mn
 7plus.com.au
 7shows.st
 80s-ova.com
@@ -155,7 +153,6 @@ anitabi.cn
 anitools.koopz.rocks
 anitrendz.net
 anivault.moe
-aniwaves.tv
 anixo.cfd
 anixo.live
 anizone.to
@@ -258,7 +255,7 @@ cinefy.cc
 cinehd.vc
 cinejoy.pk
 cinelite.st
-cinelove.live
+cinelove.top
 cinema.army
 cinemacity.cc
 cinemaos.in
@@ -278,7 +275,6 @@ cli.club
 clients.md
 clipbox.mov
 closet-picks.com
-cmvwd.lovable.app
 cno.to
 com.aimp.player
 com.extreamsd.usbaudioplayerpro
@@ -402,7 +398,6 @@ fli.cx
 flickmetrix.com
 flickystream.mov
 flive.cc.cd
-flixer.cx
 flixer.gd
 flixfusion.cyou
 flixhop.com
@@ -423,7 +418,6 @@ foundfootagecritic.com
 fprime.at
 framextv.fun
 free-movies.to
-freekz.to
 freepopular.htm
 freestreams-live1j.pk
 freesub.live
@@ -444,6 +438,7 @@ getindevice.com
 getlibation.com
 getwacup.com
 ghostflix.st
+ghostflix.top
 git.rebelonion.dev
 global.toptoon.com
 go.aftvnews.com
@@ -475,7 +470,6 @@ henshingrid.blogspot.com
 hexa.su
 hi10anime.com
 hianime.help
-hianimes.ru
 hinatatv.site
 hindmoviez.cafe
 hivex.stream
@@ -564,6 +558,7 @@ kmworks.date
 kodasusaka.com
 koddo.to
 kofi.mov
+koianime.lol
 kontrast.top
 kool.to
 kool.ws
@@ -1073,6 +1068,7 @@ subsl.top
 subslikescript.com
 substital.com
 subtitld.org
+subtitlefixer.com
 subtitleone.cc
 subtitlist.com
 subzero.pw
@@ -1324,6 +1320,7 @@ www.animerdle.com
 www.animesonglyrics.com
 www.animotvslash.org
 www.animu.moe
+www.anirena.com
 www.anisil.com
 www.anniversaryjump.com
 www.arcod.xyz
@@ -1386,7 +1383,6 @@ www.flixwatch.co
 www.fontspring.com
 www.fontsquirrel.com
 www.footballorgin.com
-www.footreplays.com
 www.forgottenworlds.net
 www.freegreatmovies.com
 www.funniermoments.net

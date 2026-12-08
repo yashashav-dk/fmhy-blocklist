@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1609 domains)
-! Last updated: 2026-12-07T12:52:22Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1605 domains)
+! Last updated: 2026-12-08T14:01:24Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -10,7 +10,6 @@
 ||0xdb.org^
 ||1024teradl.com^
 ||111flix.net^
-||123animehub.cc^
 ||123moviesfree.club^
 ||123wrestling.com^
 ||1337x.to^
@@ -36,8 +35,7 @@
 ||735ee7b.html^
 ||7a625ac658ec-animeo.baby-beamup.club^
 ||7domains.fans^
-||7movies.ac^
-||7movies.ws^
+||7movies.mn^
 ||7plus.com.au^
 ||7shows.st^
 ||80s-ova.com^
@@ -159,7 +157,6 @@
 ||anitools.koopz.rocks^
 ||anitrendz.net^
 ||anivault.moe^
-||aniwaves.tv^
 ||anixo.cfd^
 ||anixo.live^
 ||anizone.to^
@@ -262,7 +259,7 @@
 ||cinehd.vc^
 ||cinejoy.pk^
 ||cinelite.st^
-||cinelove.live^
+||cinelove.top^
 ||cinema.army^
 ||cinemacity.cc^
 ||cinemaos.in^
@@ -282,7 +279,6 @@
 ||clients.md^
 ||clipbox.mov^
 ||closet-picks.com^
-||cmvwd.lovable.app^
 ||cno.to^
 ||com.aimp.player^
 ||com.extreamsd.usbaudioplayerpro^
@@ -406,7 +402,6 @@
 ||flickmetrix.com^
 ||flickystream.mov^
 ||flive.cc.cd^
-||flixer.cx^
 ||flixer.gd^
 ||flixfusion.cyou^
 ||flixhop.com^
@@ -427,7 +422,6 @@
 ||fprime.at^
 ||framextv.fun^
 ||free-movies.to^
-||freekz.to^
 ||freepopular.htm^
 ||freestreams-live1j.pk^
 ||freesub.live^
@@ -448,6 +442,7 @@
 ||getlibation.com^
 ||getwacup.com^
 ||ghostflix.st^
+||ghostflix.top^
 ||git.rebelonion.dev^
 ||global.toptoon.com^
 ||go.aftvnews.com^
@@ -479,7 +474,6 @@
 ||hexa.su^
 ||hi10anime.com^
 ||hianime.help^
-||hianimes.ru^
 ||hinatatv.site^
 ||hindmoviez.cafe^
 ||hivex.stream^
@@ -568,6 +562,7 @@
 ||kodasusaka.com^
 ||koddo.to^
 ||kofi.mov^
+||koianime.lol^
 ||kontrast.top^
 ||kool.to^
 ||kool.ws^
@@ -1077,6 +1072,7 @@
 ||subslikescript.com^
 ||substital.com^
 ||subtitld.org^
+||subtitlefixer.com^
 ||subtitleone.cc^
 ||subtitlist.com^
 ||subzero.pw^
@@ -1328,6 +1324,7 @@
 ||www.animesonglyrics.com^
 ||www.animotvslash.org^
 ||www.animu.moe^
+||www.anirena.com^
 ||www.anisil.com^
 ||www.anniversaryjump.com^
 ||www.arcod.xyz^
@@ -1390,7 +1387,6 @@
 ||www.fontspring.com^
 ||www.fontsquirrel.com^
 ||www.footballorgin.com^
-||www.footreplays.com^
 ||www.forgottenworlds.net^
 ||www.freegreatmovies.com^
 ||www.funniermoments.net^
@@ -1622,7 +1618,6 @@
 ! 0.0.0.0 0xdb.org
 ! 0.0.0.0 1024teradl.com
 ! 0.0.0.0 111flix.net
-! 0.0.0.0 123animehub.cc
 ! 0.0.0.0 123moviesfree.club
 ! 0.0.0.0 123wrestling.com
 ! 0.0.0.0 1337x.to
@@ -1648,8 +1643,7 @@
 ! 0.0.0.0 735ee7b.html
 ! 0.0.0.0 7a625ac658ec-animeo.baby-beamup.club
 ! 0.0.0.0 7domains.fans
-! 0.0.0.0 7movies.ac
-! 0.0.0.0 7movies.ws
+! 0.0.0.0 7movies.mn
 ! 0.0.0.0 7plus.com.au
 ! 0.0.0.0 7shows.st
 ! 0.0.0.0 80s-ova.com
@@ -1771,7 +1765,6 @@
 ! 0.0.0.0 anitools.koopz.rocks
 ! 0.0.0.0 anitrendz.net
 ! 0.0.0.0 anivault.moe
-! 0.0.0.0 aniwaves.tv
 ! 0.0.0.0 anixo.cfd
 ! 0.0.0.0 anixo.live
 ! 0.0.0.0 anizone.to
@@ -1874,7 +1867,7 @@
 ! 0.0.0.0 cinehd.vc
 ! 0.0.0.0 cinejoy.pk
 ! 0.0.0.0 cinelite.st
-! 0.0.0.0 cinelove.live
+! 0.0.0.0 cinelove.top
 ! 0.0.0.0 cinema.army
 ! 0.0.0.0 cinemacity.cc
 ! 0.0.0.0 cinemaos.in
@@ -1894,7 +1887,6 @@
 ! 0.0.0.0 clients.md
 ! 0.0.0.0 clipbox.mov
 ! 0.0.0.0 closet-picks.com
-! 0.0.0.0 cmvwd.lovable.app
 ! 0.0.0.0 cno.to
 ! 0.0.0.0 com.aimp.player
 ! 0.0.0.0 com.extreamsd.usbaudioplayerpro
@@ -2018,7 +2010,6 @@
 ! 0.0.0.0 flickmetrix.com
 ! 0.0.0.0 flickystream.mov
 ! 0.0.0.0 flive.cc.cd
-! 0.0.0.0 flixer.cx
 ! 0.0.0.0 flixer.gd
 ! 0.0.0.0 flixfusion.cyou
 ! 0.0.0.0 flixhop.com
@@ -2039,7 +2030,6 @@
 ! 0.0.0.0 fprime.at
 ! 0.0.0.0 framextv.fun
 ! 0.0.0.0 free-movies.to
-! 0.0.0.0 freekz.to
 ! 0.0.0.0 freepopular.htm
 ! 0.0.0.0 freestreams-live1j.pk
 ! 0.0.0.0 freesub.live
@@ -2060,6 +2050,7 @@
 ! 0.0.0.0 getlibation.com
 ! 0.0.0.0 getwacup.com
 ! 0.0.0.0 ghostflix.st
+! 0.0.0.0 ghostflix.top
 ! 0.0.0.0 git.rebelonion.dev
 ! 0.0.0.0 global.toptoon.com
 ! 0.0.0.0 go.aftvnews.com
@@ -2091,7 +2082,6 @@
 ! 0.0.0.0 hexa.su
 ! 0.0.0.0 hi10anime.com
 ! 0.0.0.0 hianime.help
-! 0.0.0.0 hianimes.ru
 ! 0.0.0.0 hinatatv.site
 ! 0.0.0.0 hindmoviez.cafe
 ! 0.0.0.0 hivex.stream
@@ -2180,6 +2170,7 @@
 ! 0.0.0.0 kodasusaka.com
 ! 0.0.0.0 koddo.to
 ! 0.0.0.0 kofi.mov
+! 0.0.0.0 koianime.lol
 ! 0.0.0.0 kontrast.top
 ! 0.0.0.0 kool.to
 ! 0.0.0.0 kool.ws
@@ -2689,6 +2680,7 @@
 ! 0.0.0.0 subslikescript.com
 ! 0.0.0.0 substital.com
 ! 0.0.0.0 subtitld.org
+! 0.0.0.0 subtitlefixer.com
 ! 0.0.0.0 subtitleone.cc
 ! 0.0.0.0 subtitlist.com
 ! 0.0.0.0 subzero.pw
@@ -2940,6 +2932,7 @@
 ! 0.0.0.0 www.animesonglyrics.com
 ! 0.0.0.0 www.animotvslash.org
 ! 0.0.0.0 www.animu.moe
+! 0.0.0.0 www.anirena.com
 ! 0.0.0.0 www.anisil.com
 ! 0.0.0.0 www.anniversaryjump.com
 ! 0.0.0.0 www.arcod.xyz
@@ -3002,7 +2995,6 @@
 ! 0.0.0.0 www.fontspring.com
 ! 0.0.0.0 www.fontsquirrel.com
 ! 0.0.0.0 www.footballorgin.com
-! 0.0.0.0 www.footreplays.com
 ! 0.0.0.0 www.forgottenworlds.net
 ! 0.0.0.0 www.freegreatmovies.com
 ! 0.0.0.0 www.funniermoments.net
