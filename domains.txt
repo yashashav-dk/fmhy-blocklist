@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1605 domains | updated 2026-12-08T14:01:24Z
+# 1602 domains | updated 2026-12-09T16:06:30Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -296,8 +296,7 @@ comichubfree.com
 comics.codes
 comicskingdom.com
 comik.to
-comix.to
-comix.ws
+comix.li
 commodore.software
 comvie.lol
 condensedaudiocatalog.com
@@ -348,7 +347,6 @@ dramacountdown.com
 dramaday.me
 dramafren.org
 dramahood.mom
-dramahq.tv
 dramanice.boo
 driftly.live
 dubolt.com
@@ -424,6 +422,7 @@ freesub.live
 freetvgarden.com
 freetvz.com
 fsharetv.co
+full90.org
 fullfrontal.moe
 fullmatchshows.com
 fullraces.com
@@ -584,8 +583,6 @@ limusic.app
 listen-to-euterpe.eu
 listen.moe
 lists.fun
-livelive24.com
-livelive24.st
 livepush.io
 livetv.sx
 livextv.hybrows.workers.dev
@@ -719,6 +716,7 @@ musichoarders.xyz
 musicorumapp.com
 my9games.com
 myasiantv.com.bz
+mycomix.info
 mydublist.com
 myrunningman.com
 namu.wiki
@@ -1514,7 +1512,6 @@ www.thewutangcollection.com
 www.theyshootpictures.com
 www.todaytvseries1.com
 www.tokyoinsider.com
-www.tokyoinsider.net
 www.tokyotosho.info
 www.tokyvideo.com
 www.toonamiaftermath.com

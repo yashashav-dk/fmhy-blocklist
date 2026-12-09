@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1605 domains)
-! Last updated: 2026-12-08T14:01:24Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1602 domains)
+! Last updated: 2026-12-09T16:06:30Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -300,8 +300,7 @@
 ||comics.codes^
 ||comicskingdom.com^
 ||comik.to^
-||comix.to^
-||comix.ws^
+||comix.li^
 ||commodore.software^
 ||comvie.lol^
 ||condensedaudiocatalog.com^
@@ -352,7 +351,6 @@
 ||dramaday.me^
 ||dramafren.org^
 ||dramahood.mom^
-||dramahq.tv^
 ||dramanice.boo^
 ||driftly.live^
 ||dubolt.com^
@@ -428,6 +426,7 @@
 ||freetvgarden.com^
 ||freetvz.com^
 ||fsharetv.co^
+||full90.org^
 ||fullfrontal.moe^
 ||fullmatchshows.com^
 ||fullraces.com^
@@ -588,8 +587,6 @@
 ||listen-to-euterpe.eu^
 ||listen.moe^
 ||lists.fun^
-||livelive24.com^
-||livelive24.st^
 ||livepush.io^
 ||livetv.sx^
 ||livextv.hybrows.workers.dev^
@@ -723,6 +720,7 @@
 ||musicorumapp.com^
 ||my9games.com^
 ||myasiantv.com.bz^
+||mycomix.info^
 ||mydublist.com^
 ||myrunningman.com^
 ||namu.wiki^
@@ -1518,7 +1516,6 @@
 ||www.theyshootpictures.com^
 ||www.todaytvseries1.com^
 ||www.tokyoinsider.com^
-||www.tokyoinsider.net^
 ||www.tokyotosho.info^
 ||www.tokyvideo.com^
 ||www.toonamiaftermath.com^
@@ -1908,8 +1905,7 @@
 ! 0.0.0.0 comics.codes
 ! 0.0.0.0 comicskingdom.com
 ! 0.0.0.0 comik.to
-! 0.0.0.0 comix.to
-! 0.0.0.0 comix.ws
+! 0.0.0.0 comix.li
 ! 0.0.0.0 commodore.software
 ! 0.0.0.0 comvie.lol
 ! 0.0.0.0 condensedaudiocatalog.com
@@ -1960,7 +1956,6 @@
 ! 0.0.0.0 dramaday.me
 ! 0.0.0.0 dramafren.org
 ! 0.0.0.0 dramahood.mom
-! 0.0.0.0 dramahq.tv
 ! 0.0.0.0 dramanice.boo
 ! 0.0.0.0 driftly.live
 ! 0.0.0.0 dubolt.com
@@ -2036,6 +2031,7 @@
 ! 0.0.0.0 freetvgarden.com
 ! 0.0.0.0 freetvz.com
 ! 0.0.0.0 fsharetv.co
+! 0.0.0.0 full90.org
 ! 0.0.0.0 fullfrontal.moe
 ! 0.0.0.0 fullmatchshows.com
 ! 0.0.0.0 fullraces.com
@@ -2196,8 +2192,6 @@
 ! 0.0.0.0 listen-to-euterpe.eu
 ! 0.0.0.0 listen.moe
 ! 0.0.0.0 lists.fun
-! 0.0.0.0 livelive24.com
-! 0.0.0.0 livelive24.st
 ! 0.0.0.0 livepush.io
 ! 0.0.0.0 livetv.sx
 ! 0.0.0.0 livextv.hybrows.workers.dev
@@ -2331,6 +2325,7 @@
 ! 0.0.0.0 musicorumapp.com
 ! 0.0.0.0 my9games.com
 ! 0.0.0.0 myasiantv.com.bz
+! 0.0.0.0 mycomix.info
 ! 0.0.0.0 mydublist.com
 ! 0.0.0.0 myrunningman.com
 ! 0.0.0.0 namu.wiki
@@ -3126,7 +3121,6 @@
 ! 0.0.0.0 www.theyshootpictures.com
 ! 0.0.0.0 www.todaytvseries1.com
 ! 0.0.0.0 www.tokyoinsider.com
-! 0.0.0.0 www.tokyoinsider.net
 ! 0.0.0.0 www.tokyotosho.info
 ! 0.0.0.0 www.tokyvideo.com
 ! 0.0.0.0 www.toonamiaftermath.com
