@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1602 domains | updated 2026-12-09T16:06:30Z
+# 1608 domains | updated 2026-12-10T17:51:10Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -30,7 +30,7 @@
 720pier.ru
 735ee7b.html
 7a625ac658ec-animeo.baby-beamup.club
-7domains.fans
+7movies.info
 7movies.mn
 7plus.com.au
 7shows.st
@@ -252,7 +252,6 @@ cinebytv.com
 cinecat.eu
 cinefork.net
 cinefy.cc
-cinehd.vc
 cinejoy.pk
 cinelite.st
 cinelove.top
@@ -317,7 +316,6 @@ daddylive.li
 daddylive.mov
 daddylive.pk
 dailycommercials.com
-damitv.st
 danstore.kavangi.co.ke
 daoban.lol
 ddlbase.com
@@ -347,8 +345,8 @@ dramacountdown.com
 dramaday.me
 dramafren.org
 dramahood.mom
+dramahq.tv
 dramanice.boo
-driftly.live
 dubolt.com
 due.moe
 dulo.mov
@@ -398,6 +396,7 @@ flickystream.mov
 flive.cc.cd
 flixer.gd
 flixfusion.cyou
+flixheaven.com
 flixhop.com
 flixhouse.com
 flixtrz.com
@@ -583,6 +582,8 @@ limusic.app
 listen-to-euterpe.eu
 listen.moe
 lists.fun
+livelive24.com
+livelive24.st
 livepush.io
 livetv.sx
 livextv.hybrows.workers.dev
@@ -669,6 +670,7 @@ mirrors.st
 miru.js.org
 miruro.cx
 miruro.to
+misterdonghua.com
 mitsukeru.timschneeberger.me
 mixmoose.com
 mizuki.to
@@ -766,6 +768,7 @@ ntvx.link
 nukkard.com
 nullbeat.thevolecitor.qzz.io
 numb3rs.stream
+nuuh.lat
 nuvio.tv
 nuvio.wiki
 nuviosync.com
@@ -890,12 +893,12 @@ reanime.cz
 reanime.wtf
 redflix.ac
 redflix.fans
-redflix.st
 redsquirrel87.com
 reedstreams.link
 reedstreams.pk
 reedstreams.st
 reeflix.st
+reelby.st
 reelix.ac
 reindex.to
 relatedanime.com
@@ -1136,7 +1139,10 @@ tokyo-tosho.net
 tokyodross.blogspot.com
 tom-moroney.com
 tomeko.net
+tonitrus.live
 tonitrus.online
+tonitrus.site
+tonitrus.stream
 tonkacine.watch
 toomics.com
 toonamisquad.com
@@ -1205,7 +1211,6 @@ vgm.impulseinformatica.com.br
 vgmdb.net
 vgmrips.net
 vgmusic.com
-vidbox.website
 vidbox.wtf
 videa.hu
 videodictionary.kwebpia.net
@@ -1278,6 +1283,7 @@ witchculttranslation.com
 withsubtitles.com
 wiztorrent.com
 wjungle.net
+wolftv.st
 worldnews24.tv
 worldscinema.org
 wotaku.wiki

@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1602 domains)
-! Last updated: 2026-12-09T16:06:30Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1608 domains)
+! Last updated: 2026-12-10T17:51:10Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -34,7 +34,7 @@
 ||720pier.ru^
 ||735ee7b.html^
 ||7a625ac658ec-animeo.baby-beamup.club^
-||7domains.fans^
+||7movies.info^
 ||7movies.mn^
 ||7plus.com.au^
 ||7shows.st^
@@ -256,7 +256,6 @@
 ||cinecat.eu^
 ||cinefork.net^
 ||cinefy.cc^
-||cinehd.vc^
 ||cinejoy.pk^
 ||cinelite.st^
 ||cinelove.top^
@@ -321,7 +320,6 @@
 ||daddylive.mov^
 ||daddylive.pk^
 ||dailycommercials.com^
-||damitv.st^
 ||danstore.kavangi.co.ke^
 ||daoban.lol^
 ||ddlbase.com^
@@ -351,8 +349,8 @@
 ||dramaday.me^
 ||dramafren.org^
 ||dramahood.mom^
+||dramahq.tv^
 ||dramanice.boo^
-||driftly.live^
 ||dubolt.com^
 ||due.moe^
 ||dulo.mov^
@@ -402,6 +400,7 @@
 ||flive.cc.cd^
 ||flixer.gd^
 ||flixfusion.cyou^
+||flixheaven.com^
 ||flixhop.com^
 ||flixhouse.com^
 ||flixtrz.com^
@@ -587,6 +586,8 @@
 ||listen-to-euterpe.eu^
 ||listen.moe^
 ||lists.fun^
+||livelive24.com^
+||livelive24.st^
 ||livepush.io^
 ||livetv.sx^
 ||livextv.hybrows.workers.dev^
@@ -673,6 +674,7 @@
 ||miru.js.org^
 ||miruro.cx^
 ||miruro.to^
+||misterdonghua.com^
 ||mitsukeru.timschneeberger.me^
 ||mixmoose.com^
 ||mizuki.to^
@@ -770,6 +772,7 @@
 ||nukkard.com^
 ||nullbeat.thevolecitor.qzz.io^
 ||numb3rs.stream^
+||nuuh.lat^
 ||nuvio.tv^
 ||nuvio.wiki^
 ||nuviosync.com^
@@ -894,12 +897,12 @@
 ||reanime.wtf^
 ||redflix.ac^
 ||redflix.fans^
-||redflix.st^
 ||redsquirrel87.com^
 ||reedstreams.link^
 ||reedstreams.pk^
 ||reedstreams.st^
 ||reeflix.st^
+||reelby.st^
 ||reelix.ac^
 ||reindex.to^
 ||relatedanime.com^
@@ -1140,7 +1143,10 @@
 ||tokyodross.blogspot.com^
 ||tom-moroney.com^
 ||tomeko.net^
+||tonitrus.live^
 ||tonitrus.online^
+||tonitrus.site^
+||tonitrus.stream^
 ||tonkacine.watch^
 ||toomics.com^
 ||toonamisquad.com^
@@ -1209,7 +1215,6 @@
 ||vgmdb.net^
 ||vgmrips.net^
 ||vgmusic.com^
-||vidbox.website^
 ||vidbox.wtf^
 ||videa.hu^
 ||videodictionary.kwebpia.net^
@@ -1282,6 +1287,7 @@
 ||withsubtitles.com^
 ||wiztorrent.com^
 ||wjungle.net^
+||wolftv.st^
 ||worldnews24.tv^
 ||worldscinema.org^
 ||wotaku.wiki^
@@ -1639,7 +1645,7 @@
 ! 0.0.0.0 720pier.ru
 ! 0.0.0.0 735ee7b.html
 ! 0.0.0.0 7a625ac658ec-animeo.baby-beamup.club
-! 0.0.0.0 7domains.fans
+! 0.0.0.0 7movies.info
 ! 0.0.0.0 7movies.mn
 ! 0.0.0.0 7plus.com.au
 ! 0.0.0.0 7shows.st
@@ -1861,7 +1867,6 @@
 ! 0.0.0.0 cinecat.eu
 ! 0.0.0.0 cinefork.net
 ! 0.0.0.0 cinefy.cc
-! 0.0.0.0 cinehd.vc
 ! 0.0.0.0 cinejoy.pk
 ! 0.0.0.0 cinelite.st
 ! 0.0.0.0 cinelove.top
@@ -1926,7 +1931,6 @@
 ! 0.0.0.0 daddylive.mov
 ! 0.0.0.0 daddylive.pk
 ! 0.0.0.0 dailycommercials.com
-! 0.0.0.0 damitv.st
 ! 0.0.0.0 danstore.kavangi.co.ke
 ! 0.0.0.0 daoban.lol
 ! 0.0.0.0 ddlbase.com
@@ -1956,8 +1960,8 @@
 ! 0.0.0.0 dramaday.me
 ! 0.0.0.0 dramafren.org
 ! 0.0.0.0 dramahood.mom
+! 0.0.0.0 dramahq.tv
 ! 0.0.0.0 dramanice.boo
-! 0.0.0.0 driftly.live
 ! 0.0.0.0 dubolt.com
 ! 0.0.0.0 due.moe
 ! 0.0.0.0 dulo.mov
@@ -2007,6 +2011,7 @@
 ! 0.0.0.0 flive.cc.cd
 ! 0.0.0.0 flixer.gd
 ! 0.0.0.0 flixfusion.cyou
+! 0.0.0.0 flixheaven.com
 ! 0.0.0.0 flixhop.com
 ! 0.0.0.0 flixhouse.com
 ! 0.0.0.0 flixtrz.com
@@ -2192,6 +2197,8 @@
 ! 0.0.0.0 listen-to-euterpe.eu
 ! 0.0.0.0 listen.moe
 ! 0.0.0.0 lists.fun
+! 0.0.0.0 livelive24.com
+! 0.0.0.0 livelive24.st
 ! 0.0.0.0 livepush.io
 ! 0.0.0.0 livetv.sx
 ! 0.0.0.0 livextv.hybrows.workers.dev
@@ -2278,6 +2285,7 @@
 ! 0.0.0.0 miru.js.org
 ! 0.0.0.0 miruro.cx
 ! 0.0.0.0 miruro.to
+! 0.0.0.0 misterdonghua.com
 ! 0.0.0.0 mitsukeru.timschneeberger.me
 ! 0.0.0.0 mixmoose.com
 ! 0.0.0.0 mizuki.to
@@ -2375,6 +2383,7 @@
 ! 0.0.0.0 nukkard.com
 ! 0.0.0.0 nullbeat.thevolecitor.qzz.io
 ! 0.0.0.0 numb3rs.stream
+! 0.0.0.0 nuuh.lat
 ! 0.0.0.0 nuvio.tv
 ! 0.0.0.0 nuvio.wiki
 ! 0.0.0.0 nuviosync.com
@@ -2499,12 +2508,12 @@
 ! 0.0.0.0 reanime.wtf
 ! 0.0.0.0 redflix.ac
 ! 0.0.0.0 redflix.fans
-! 0.0.0.0 redflix.st
 ! 0.0.0.0 redsquirrel87.com
 ! 0.0.0.0 reedstreams.link
 ! 0.0.0.0 reedstreams.pk
 ! 0.0.0.0 reedstreams.st
 ! 0.0.0.0 reeflix.st
+! 0.0.0.0 reelby.st
 ! 0.0.0.0 reelix.ac
 ! 0.0.0.0 reindex.to
 ! 0.0.0.0 relatedanime.com
@@ -2745,7 +2754,10 @@
 ! 0.0.0.0 tokyodross.blogspot.com
 ! 0.0.0.0 tom-moroney.com
 ! 0.0.0.0 tomeko.net
+! 0.0.0.0 tonitrus.live
 ! 0.0.0.0 tonitrus.online
+! 0.0.0.0 tonitrus.site
+! 0.0.0.0 tonitrus.stream
 ! 0.0.0.0 tonkacine.watch
 ! 0.0.0.0 toomics.com
 ! 0.0.0.0 toonamisquad.com
@@ -2814,7 +2826,6 @@
 ! 0.0.0.0 vgmdb.net
 ! 0.0.0.0 vgmrips.net
 ! 0.0.0.0 vgmusic.com
-! 0.0.0.0 vidbox.website
 ! 0.0.0.0 vidbox.wtf
 ! 0.0.0.0 videa.hu
 ! 0.0.0.0 videodictionary.kwebpia.net
@@ -2887,6 +2898,7 @@
 ! 0.0.0.0 withsubtitles.com
 ! 0.0.0.0 wiztorrent.com
 ! 0.0.0.0 wjungle.net
+! 0.0.0.0 wolftv.st
 ! 0.0.0.0 worldnews24.tv
 ! 0.0.0.0 worldscinema.org
 ! 0.0.0.0 wotaku.wiki
