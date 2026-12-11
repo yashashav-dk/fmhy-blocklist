@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1608 domains | updated 2026-12-10T17:51:10Z
+# 1607 domains | updated 2026-12-11T19:09:12Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -306,7 +306,7 @@ countdown.tv
 covers.musichoarders.xyz
 cracksurl.com
 crafty.moe
-crichd.at
+crichd.es
 crimsonfansubs.com
 cringemdb.com
 cyrisia.com
@@ -347,6 +347,7 @@ dramafren.org
 dramahood.mom
 dramahq.tv
 dramanice.boo
+dubmorrow.com
 dubolt.com
 due.moe
 dulo.mov
@@ -393,7 +394,7 @@ find-movie.info
 fli.cx
 flickmetrix.com
 flickystream.mov
-flive.cc.cd
+flive.st
 flixer.gd
 flixfusion.cyou
 flixheaven.com
@@ -416,7 +417,7 @@ fprime.at
 framextv.fun
 free-movies.to
 freepopular.htm
-freestreams-live1j.pk
+freestreams-live1k.pk
 freesub.live
 freetvgarden.com
 freetvz.com
@@ -462,7 +463,6 @@ hayase.watch
 hdclump.com
 hdencode.org
 hdhub4u.fr
-hdmovieshub.fyi
 hdtoday.com.tr
 henshingrid.blogspot.com
 hexa.su
@@ -473,13 +473,14 @@ hindmoviez.cafe
 hivex.stream
 hkmdb.com
 hollymoviehd.cc
+holodex.net
 home.html
 home.php
 hoofoot.net
 huh.xdmovies.wtf
 huhu.to
+hydrahd.app
 hydrahd.com
-hydrahd.gd
 hydrahd.info
 i.wotaku.wiki
 iamscum.wordpress.com
@@ -575,7 +576,6 @@ lastfmstats.com
 lemovie.site
 letsanime.blogspot.com
 libgen.li
-libremdb.iket.me
 lightcone.org
 lightflix.app
 limusic.app
@@ -664,6 +664,7 @@ mikeyguinness.com
 mikudb.moe
 mikuinv.apicalshark.dedyn.io
 milkbox.fyi
+milyom.media
 mindmine.audiobook
 mirrors.futx.fs.kg
 mirrors.st
@@ -695,6 +696,7 @@ movie-web-sources.md
 moviebite.org
 moviebox.co
 movieboxonline.net
+movieclip.co.uk
 movielens.org
 movienerds.site
 movienig.ht
@@ -819,7 +821,6 @@ palanq.win
 partitioned-cookies.md
 paste.to
 pawflix.foo.ng
-pflix.net
 phate.io
 phi-phenomenon.org
 phland.org
@@ -1090,7 +1091,6 @@ tagger.site
 taiga.moe
 taizen.moe
 tap4sport.link
-tap4sport.pw
 tap4sport.st
 taroflix.net
 tatakai.app
@@ -1118,7 +1118,7 @@ thesilentlibrary.com
 thetvapp.plus
 thewiki.moe
 theyshootzombies.com
-thugtv.st
+thugtv.cc
 thwiki.cc
 tidal.odskyler.com
 tiii.me
@@ -1137,6 +1137,7 @@ tokusatsu-fc.jp
 tokusatsunetwork.com
 tokyo-tosho.net
 tokyodross.blogspot.com
+tokyoinsider.com
 tom-moroney.com
 tomeko.net
 tonitrus.live
@@ -1211,7 +1212,6 @@ vgm.impulseinformatica.com.br
 vgmdb.net
 vgmrips.net
 vgmusic.com
-vidbox.wtf
 videa.hu
 videodictionary.kwebpia.net
 vidflix.live
@@ -1235,8 +1235,6 @@ vyla.qzz.io
 vysetv.cc
 warezload.net
 warezomen.com
-warflix.cv
-warflix.im
 warosu.org
 watch-tvseries.net
 watch-wrestling.eu
@@ -1376,7 +1374,7 @@ www.entertainme.fun
 www.eshita.jp
 www.eyedex.org
 www.fawanews.sc
-www.fctv33go.skin
+www.fctv33go.quest
 www.fender.com
 www.fileeagle.com
 www.filepuma.com
@@ -1388,6 +1386,7 @@ www.fontspring.com
 www.fontsquirrel.com
 www.footballorgin.com
 www.forgottenworlds.net
+www.freef1.online
 www.freegreatmovies.com
 www.funniermoments.net
 www.furinkan.com

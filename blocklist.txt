@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1608 domains)
-! Last updated: 2026-12-10T17:51:10Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1607 domains)
+! Last updated: 2026-12-11T19:09:12Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -310,7 +310,7 @@
 ||covers.musichoarders.xyz^
 ||cracksurl.com^
 ||crafty.moe^
-||crichd.at^
+||crichd.es^
 ||crimsonfansubs.com^
 ||cringemdb.com^
 ||cyrisia.com^
@@ -351,6 +351,7 @@
 ||dramahood.mom^
 ||dramahq.tv^
 ||dramanice.boo^
+||dubmorrow.com^
 ||dubolt.com^
 ||due.moe^
 ||dulo.mov^
@@ -397,7 +398,7 @@
 ||fli.cx^
 ||flickmetrix.com^
 ||flickystream.mov^
-||flive.cc.cd^
+||flive.st^
 ||flixer.gd^
 ||flixfusion.cyou^
 ||flixheaven.com^
@@ -420,7 +421,7 @@
 ||framextv.fun^
 ||free-movies.to^
 ||freepopular.htm^
-||freestreams-live1j.pk^
+||freestreams-live1k.pk^
 ||freesub.live^
 ||freetvgarden.com^
 ||freetvz.com^
@@ -466,7 +467,6 @@
 ||hdclump.com^
 ||hdencode.org^
 ||hdhub4u.fr^
-||hdmovieshub.fyi^
 ||hdtoday.com.tr^
 ||henshingrid.blogspot.com^
 ||hexa.su^
@@ -477,13 +477,14 @@
 ||hivex.stream^
 ||hkmdb.com^
 ||hollymoviehd.cc^
+||holodex.net^
 ||home.html^
 ||home.php^
 ||hoofoot.net^
 ||huh.xdmovies.wtf^
 ||huhu.to^
+||hydrahd.app^
 ||hydrahd.com^
-||hydrahd.gd^
 ||hydrahd.info^
 ||i.wotaku.wiki^
 ||iamscum.wordpress.com^
@@ -579,7 +580,6 @@
 ||lemovie.site^
 ||letsanime.blogspot.com^
 ||libgen.li^
-||libremdb.iket.me^
 ||lightcone.org^
 ||lightflix.app^
 ||limusic.app^
@@ -668,6 +668,7 @@
 ||mikudb.moe^
 ||mikuinv.apicalshark.dedyn.io^
 ||milkbox.fyi^
+||milyom.media^
 ||mindmine.audiobook^
 ||mirrors.futx.fs.kg^
 ||mirrors.st^
@@ -699,6 +700,7 @@
 ||moviebite.org^
 ||moviebox.co^
 ||movieboxonline.net^
+||movieclip.co.uk^
 ||movielens.org^
 ||movienerds.site^
 ||movienig.ht^
@@ -823,7 +825,6 @@
 ||partitioned-cookies.md^
 ||paste.to^
 ||pawflix.foo.ng^
-||pflix.net^
 ||phate.io^
 ||phi-phenomenon.org^
 ||phland.org^
@@ -1094,7 +1095,6 @@
 ||taiga.moe^
 ||taizen.moe^
 ||tap4sport.link^
-||tap4sport.pw^
 ||tap4sport.st^
 ||taroflix.net^
 ||tatakai.app^
@@ -1122,7 +1122,7 @@
 ||thetvapp.plus^
 ||thewiki.moe^
 ||theyshootzombies.com^
-||thugtv.st^
+||thugtv.cc^
 ||thwiki.cc^
 ||tidal.odskyler.com^
 ||tiii.me^
@@ -1141,6 +1141,7 @@
 ||tokusatsunetwork.com^
 ||tokyo-tosho.net^
 ||tokyodross.blogspot.com^
+||tokyoinsider.com^
 ||tom-moroney.com^
 ||tomeko.net^
 ||tonitrus.live^
@@ -1215,7 +1216,6 @@
 ||vgmdb.net^
 ||vgmrips.net^
 ||vgmusic.com^
-||vidbox.wtf^
 ||videa.hu^
 ||videodictionary.kwebpia.net^
 ||vidflix.live^
@@ -1239,8 +1239,6 @@
 ||vysetv.cc^
 ||warezload.net^
 ||warezomen.com^
-||warflix.cv^
-||warflix.im^
 ||warosu.org^
 ||watch-tvseries.net^
 ||watch-wrestling.eu^
@@ -1380,7 +1378,7 @@
 ||www.eshita.jp^
 ||www.eyedex.org^
 ||www.fawanews.sc^
-||www.fctv33go.skin^
+||www.fctv33go.quest^
 ||www.fender.com^
 ||www.fileeagle.com^
 ||www.filepuma.com^
@@ -1392,6 +1390,7 @@
 ||www.fontsquirrel.com^
 ||www.footballorgin.com^
 ||www.forgottenworlds.net^
+||www.freef1.online^
 ||www.freegreatmovies.com^
 ||www.funniermoments.net^
 ||www.furinkan.com^
@@ -1921,7 +1920,7 @@
 ! 0.0.0.0 covers.musichoarders.xyz
 ! 0.0.0.0 cracksurl.com
 ! 0.0.0.0 crafty.moe
-! 0.0.0.0 crichd.at
+! 0.0.0.0 crichd.es
 ! 0.0.0.0 crimsonfansubs.com
 ! 0.0.0.0 cringemdb.com
 ! 0.0.0.0 cyrisia.com
@@ -1962,6 +1961,7 @@
 ! 0.0.0.0 dramahood.mom
 ! 0.0.0.0 dramahq.tv
 ! 0.0.0.0 dramanice.boo
+! 0.0.0.0 dubmorrow.com
 ! 0.0.0.0 dubolt.com
 ! 0.0.0.0 due.moe
 ! 0.0.0.0 dulo.mov
@@ -2008,7 +2008,7 @@
 ! 0.0.0.0 fli.cx
 ! 0.0.0.0 flickmetrix.com
 ! 0.0.0.0 flickystream.mov
-! 0.0.0.0 flive.cc.cd
+! 0.0.0.0 flive.st
 ! 0.0.0.0 flixer.gd
 ! 0.0.0.0 flixfusion.cyou
 ! 0.0.0.0 flixheaven.com
@@ -2031,7 +2031,7 @@
 ! 0.0.0.0 framextv.fun
 ! 0.0.0.0 free-movies.to
 ! 0.0.0.0 freepopular.htm
-! 0.0.0.0 freestreams-live1j.pk
+! 0.0.0.0 freestreams-live1k.pk
 ! 0.0.0.0 freesub.live
 ! 0.0.0.0 freetvgarden.com
 ! 0.0.0.0 freetvz.com
@@ -2077,7 +2077,6 @@
 ! 0.0.0.0 hdclump.com
 ! 0.0.0.0 hdencode.org
 ! 0.0.0.0 hdhub4u.fr
-! 0.0.0.0 hdmovieshub.fyi
 ! 0.0.0.0 hdtoday.com.tr
 ! 0.0.0.0 henshingrid.blogspot.com
 ! 0.0.0.0 hexa.su
@@ -2088,13 +2087,14 @@
 ! 0.0.0.0 hivex.stream
 ! 0.0.0.0 hkmdb.com
 ! 0.0.0.0 hollymoviehd.cc
+! 0.0.0.0 holodex.net
 ! 0.0.0.0 home.html
 ! 0.0.0.0 home.php
 ! 0.0.0.0 hoofoot.net
 ! 0.0.0.0 huh.xdmovies.wtf
 ! 0.0.0.0 huhu.to
+! 0.0.0.0 hydrahd.app
 ! 0.0.0.0 hydrahd.com
-! 0.0.0.0 hydrahd.gd
 ! 0.0.0.0 hydrahd.info
 ! 0.0.0.0 i.wotaku.wiki
 ! 0.0.0.0 iamscum.wordpress.com
@@ -2190,7 +2190,6 @@
 ! 0.0.0.0 lemovie.site
 ! 0.0.0.0 letsanime.blogspot.com
 ! 0.0.0.0 libgen.li
-! 0.0.0.0 libremdb.iket.me
 ! 0.0.0.0 lightcone.org
 ! 0.0.0.0 lightflix.app
 ! 0.0.0.0 limusic.app
@@ -2279,6 +2278,7 @@
 ! 0.0.0.0 mikudb.moe
 ! 0.0.0.0 mikuinv.apicalshark.dedyn.io
 ! 0.0.0.0 milkbox.fyi
+! 0.0.0.0 milyom.media
 ! 0.0.0.0 mindmine.audiobook
 ! 0.0.0.0 mirrors.futx.fs.kg
 ! 0.0.0.0 mirrors.st
@@ -2310,6 +2310,7 @@
 ! 0.0.0.0 moviebite.org
 ! 0.0.0.0 moviebox.co
 ! 0.0.0.0 movieboxonline.net
+! 0.0.0.0 movieclip.co.uk
 ! 0.0.0.0 movielens.org
 ! 0.0.0.0 movienerds.site
 ! 0.0.0.0 movienig.ht
@@ -2434,7 +2435,6 @@
 ! 0.0.0.0 partitioned-cookies.md
 ! 0.0.0.0 paste.to
 ! 0.0.0.0 pawflix.foo.ng
-! 0.0.0.0 pflix.net
 ! 0.0.0.0 phate.io
 ! 0.0.0.0 phi-phenomenon.org
 ! 0.0.0.0 phland.org
@@ -2705,7 +2705,6 @@
 ! 0.0.0.0 taiga.moe
 ! 0.0.0.0 taizen.moe
 ! 0.0.0.0 tap4sport.link
-! 0.0.0.0 tap4sport.pw
 ! 0.0.0.0 tap4sport.st
 ! 0.0.0.0 taroflix.net
 ! 0.0.0.0 tatakai.app
@@ -2733,7 +2732,7 @@
 ! 0.0.0.0 thetvapp.plus
 ! 0.0.0.0 thewiki.moe
 ! 0.0.0.0 theyshootzombies.com
-! 0.0.0.0 thugtv.st
+! 0.0.0.0 thugtv.cc
 ! 0.0.0.0 thwiki.cc
 ! 0.0.0.0 tidal.odskyler.com
 ! 0.0.0.0 tiii.me
@@ -2752,6 +2751,7 @@
 ! 0.0.0.0 tokusatsunetwork.com
 ! 0.0.0.0 tokyo-tosho.net
 ! 0.0.0.0 tokyodross.blogspot.com
+! 0.0.0.0 tokyoinsider.com
 ! 0.0.0.0 tom-moroney.com
 ! 0.0.0.0 tomeko.net
 ! 0.0.0.0 tonitrus.live
@@ -2826,7 +2826,6 @@
 ! 0.0.0.0 vgmdb.net
 ! 0.0.0.0 vgmrips.net
 ! 0.0.0.0 vgmusic.com
-! 0.0.0.0 vidbox.wtf
 ! 0.0.0.0 videa.hu
 ! 0.0.0.0 videodictionary.kwebpia.net
 ! 0.0.0.0 vidflix.live
@@ -2850,8 +2849,6 @@
 ! 0.0.0.0 vysetv.cc
 ! 0.0.0.0 warezload.net
 ! 0.0.0.0 warezomen.com
-! 0.0.0.0 warflix.cv
-! 0.0.0.0 warflix.im
 ! 0.0.0.0 warosu.org
 ! 0.0.0.0 watch-tvseries.net
 ! 0.0.0.0 watch-wrestling.eu
@@ -2991,7 +2988,7 @@
 ! 0.0.0.0 www.eshita.jp
 ! 0.0.0.0 www.eyedex.org
 ! 0.0.0.0 www.fawanews.sc
-! 0.0.0.0 www.fctv33go.skin
+! 0.0.0.0 www.fctv33go.quest
 ! 0.0.0.0 www.fender.com
 ! 0.0.0.0 www.fileeagle.com
 ! 0.0.0.0 www.filepuma.com
@@ -3003,6 +3000,7 @@
 ! 0.0.0.0 www.fontsquirrel.com
 ! 0.0.0.0 www.footballorgin.com
 ! 0.0.0.0 www.forgottenworlds.net
+! 0.0.0.0 www.freef1.online
 ! 0.0.0.0 www.freegreatmovies.com
 ! 0.0.0.0 www.funniermoments.net
 ! 0.0.0.0 www.furinkan.com
