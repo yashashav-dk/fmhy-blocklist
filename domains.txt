@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1607 domains | updated 2026-12-11T19:09:12Z
+# 1599 domains | updated 2026-12-12T17:51:36Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -249,7 +249,6 @@ chillflix.lol
 cinebros.net
 cinebytv-note.md
 cinebytv.com
-cinecat.eu
 cinefork.net
 cinefy.cc
 cinejoy.pk
@@ -398,7 +397,6 @@ flive.st
 flixer.gd
 flixfusion.cyou
 flixheaven.com
-flixhop.com
 flixhouse.com
 flixtrz.com
 flixvo.fun
@@ -521,8 +519,6 @@ justanime.to
 justindex.cc
 justsubtitles.com
 kaa.lt
-kagane.moe
-kagane.org
 kaizoku.site
 kaptain.stream
 kara.moe
@@ -905,7 +901,6 @@ reindex.to
 relatedanime.com
 releasefeed.elomatreb.eu
 releasehive.com
-releases.moe
 replay.nontonx.com
 restatus.me
 retroanimechris.blogspot.com
@@ -1033,7 +1028,6 @@ status.stremio-status.com
 stellar.rip
 store.mangamavericks.com
 store.rg
-store.wyzie.io
 stream.gensokyoradio.net
 streamcorner.cloud
 streamcorner.foo
@@ -1206,7 +1200,6 @@ vanillo.tv
 vaughn.live
 vaultplayer.co.uk
 vavoo.to
-vgdensetsu.net
 vgm.hcs64.com
 vgm.impulseinformatica.com.br
 vgmdb.net
@@ -1270,7 +1263,6 @@ whattowatchon.tv
 wheresthejump.com
 wheresthescares.com
 whereyouwatch.com
-wiki-timeline.com
 wiki.bakabt.me
 wiki.d-addicts.com
 wiki.hayase.watch
@@ -1394,7 +1386,6 @@ www.futbol-x.top
 www.futbol-x.xyz
 www.galaxymovies.app
 www.gamingalexandria.com
-www.gestdown.info
 www.getmusicbee.com
 www.gingadaddy.com
 www.globalfreetv.com
@@ -1505,6 +1496,7 @@ www.streameast.fi
 www.sublimemanga.com
 www.subs4free.info
 www.subtitlecat.com
+www.subvault.tv
 www.supercartoons.net
 www.syedgakbar.com
 www.talpasearch.com
@@ -1593,7 +1585,7 @@ yt.vyla.cc
 ytch.tv
 yts-subs.com
 yts-yify-critical.md
-yts.gg
+yts.pw
 ytsproxies.com
 ytsubdl.com
 yukisubs.wordpress.com

@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1607 domains)
-! Last updated: 2026-12-11T19:09:12Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1599 domains)
+! Last updated: 2026-12-12T17:51:36Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -253,7 +253,6 @@
 ||cinebros.net^
 ||cinebytv-note.md^
 ||cinebytv.com^
-||cinecat.eu^
 ||cinefork.net^
 ||cinefy.cc^
 ||cinejoy.pk^
@@ -402,7 +401,6 @@
 ||flixer.gd^
 ||flixfusion.cyou^
 ||flixheaven.com^
-||flixhop.com^
 ||flixhouse.com^
 ||flixtrz.com^
 ||flixvo.fun^
@@ -525,8 +523,6 @@
 ||justindex.cc^
 ||justsubtitles.com^
 ||kaa.lt^
-||kagane.moe^
-||kagane.org^
 ||kaizoku.site^
 ||kaptain.stream^
 ||kara.moe^
@@ -909,7 +905,6 @@
 ||relatedanime.com^
 ||releasefeed.elomatreb.eu^
 ||releasehive.com^
-||releases.moe^
 ||replay.nontonx.com^
 ||restatus.me^
 ||retroanimechris.blogspot.com^
@@ -1037,7 +1032,6 @@
 ||stellar.rip^
 ||store.mangamavericks.com^
 ||store.rg^
-||store.wyzie.io^
 ||stream.gensokyoradio.net^
 ||streamcorner.cloud^
 ||streamcorner.foo^
@@ -1210,7 +1204,6 @@
 ||vaughn.live^
 ||vaultplayer.co.uk^
 ||vavoo.to^
-||vgdensetsu.net^
 ||vgm.hcs64.com^
 ||vgm.impulseinformatica.com.br^
 ||vgmdb.net^
@@ -1274,7 +1267,6 @@
 ||wheresthejump.com^
 ||wheresthescares.com^
 ||whereyouwatch.com^
-||wiki-timeline.com^
 ||wiki.bakabt.me^
 ||wiki.d-addicts.com^
 ||wiki.hayase.watch^
@@ -1398,7 +1390,6 @@
 ||www.futbol-x.xyz^
 ||www.galaxymovies.app^
 ||www.gamingalexandria.com^
-||www.gestdown.info^
 ||www.getmusicbee.com^
 ||www.gingadaddy.com^
 ||www.globalfreetv.com^
@@ -1509,6 +1500,7 @@
 ||www.sublimemanga.com^
 ||www.subs4free.info^
 ||www.subtitlecat.com^
+||www.subvault.tv^
 ||www.supercartoons.net^
 ||www.syedgakbar.com^
 ||www.talpasearch.com^
@@ -1597,7 +1589,7 @@
 ||ytch.tv^
 ||yts-subs.com^
 ||yts-yify-critical.md^
-||yts.gg^
+||yts.pw^
 ||ytsproxies.com^
 ||ytsubdl.com^
 ||yukisubs.wordpress.com^
@@ -1863,7 +1855,6 @@
 ! 0.0.0.0 cinebros.net
 ! 0.0.0.0 cinebytv-note.md
 ! 0.0.0.0 cinebytv.com
-! 0.0.0.0 cinecat.eu
 ! 0.0.0.0 cinefork.net
 ! 0.0.0.0 cinefy.cc
 ! 0.0.0.0 cinejoy.pk
@@ -2012,7 +2003,6 @@
 ! 0.0.0.0 flixer.gd
 ! 0.0.0.0 flixfusion.cyou
 ! 0.0.0.0 flixheaven.com
-! 0.0.0.0 flixhop.com
 ! 0.0.0.0 flixhouse.com
 ! 0.0.0.0 flixtrz.com
 ! 0.0.0.0 flixvo.fun
@@ -2135,8 +2125,6 @@
 ! 0.0.0.0 justindex.cc
 ! 0.0.0.0 justsubtitles.com
 ! 0.0.0.0 kaa.lt
-! 0.0.0.0 kagane.moe
-! 0.0.0.0 kagane.org
 ! 0.0.0.0 kaizoku.site
 ! 0.0.0.0 kaptain.stream
 ! 0.0.0.0 kara.moe
@@ -2519,7 +2507,6 @@
 ! 0.0.0.0 relatedanime.com
 ! 0.0.0.0 releasefeed.elomatreb.eu
 ! 0.0.0.0 releasehive.com
-! 0.0.0.0 releases.moe
 ! 0.0.0.0 replay.nontonx.com
 ! 0.0.0.0 restatus.me
 ! 0.0.0.0 retroanimechris.blogspot.com
@@ -2647,7 +2634,6 @@
 ! 0.0.0.0 stellar.rip
 ! 0.0.0.0 store.mangamavericks.com
 ! 0.0.0.0 store.rg
-! 0.0.0.0 store.wyzie.io
 ! 0.0.0.0 stream.gensokyoradio.net
 ! 0.0.0.0 streamcorner.cloud
 ! 0.0.0.0 streamcorner.foo
@@ -2820,7 +2806,6 @@
 ! 0.0.0.0 vaughn.live
 ! 0.0.0.0 vaultplayer.co.uk
 ! 0.0.0.0 vavoo.to
-! 0.0.0.0 vgdensetsu.net
 ! 0.0.0.0 vgm.hcs64.com
 ! 0.0.0.0 vgm.impulseinformatica.com.br
 ! 0.0.0.0 vgmdb.net
@@ -2884,7 +2869,6 @@
 ! 0.0.0.0 wheresthejump.com
 ! 0.0.0.0 wheresthescares.com
 ! 0.0.0.0 whereyouwatch.com
-! 0.0.0.0 wiki-timeline.com
 ! 0.0.0.0 wiki.bakabt.me
 ! 0.0.0.0 wiki.d-addicts.com
 ! 0.0.0.0 wiki.hayase.watch
@@ -3008,7 +2992,6 @@
 ! 0.0.0.0 www.futbol-x.xyz
 ! 0.0.0.0 www.galaxymovies.app
 ! 0.0.0.0 www.gamingalexandria.com
-! 0.0.0.0 www.gestdown.info
 ! 0.0.0.0 www.getmusicbee.com
 ! 0.0.0.0 www.gingadaddy.com
 ! 0.0.0.0 www.globalfreetv.com
@@ -3119,6 +3102,7 @@
 ! 0.0.0.0 www.sublimemanga.com
 ! 0.0.0.0 www.subs4free.info
 ! 0.0.0.0 www.subtitlecat.com
+! 0.0.0.0 www.subvault.tv
 ! 0.0.0.0 www.supercartoons.net
 ! 0.0.0.0 www.syedgakbar.com
 ! 0.0.0.0 www.talpasearch.com
@@ -3207,7 +3191,7 @@
 ! 0.0.0.0 ytch.tv
 ! 0.0.0.0 yts-subs.com
 ! 0.0.0.0 yts-yify-critical.md
-! 0.0.0.0 yts.gg
+! 0.0.0.0 yts.pw
 ! 0.0.0.0 ytsproxies.com
 ! 0.0.0.0 ytsubdl.com
 ! 0.0.0.0 yukisubs.wordpress.com
