@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1599 domains)
-! Last updated: 2026-12-12T17:51:36Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1601 domains)
+! Last updated: 2026-12-13T17:10:43Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -220,6 +220,7 @@
 ||bingebang.club^
 ||bingebang.sx^
 ||bingebox.st^
+||bingebox24.org^
 ||bingeflix.tv^
 ||bingr.st^
 ||binsearch.info^
@@ -250,6 +251,8 @@
 ||chikianimation.com^
 ||chikianimation.online^
 ||chillflix.lol^
+||chillnight.cc^
+||cine2am.org^
 ||cinebros.net^
 ||cinebytv-note.md^
 ||cinebytv.com^
@@ -270,8 +273,6 @@
 ||cinetaro.to^
 ||cinetimes.org^
 ||cinetrii.com^
-||cinevid.link^
-||cinevid.sbs^
 ||circle.ms^
 ||cli.club^
 ||clients.md^
@@ -1088,6 +1089,7 @@
 ||tagger.site^
 ||taiga.moe^
 ||taizen.moe^
+||take2tv.org^
 ||tap4sport.link^
 ||tap4sport.st^
 ||taroflix.net^
@@ -1822,6 +1824,7 @@
 ! 0.0.0.0 bingebang.club
 ! 0.0.0.0 bingebang.sx
 ! 0.0.0.0 bingebox.st
+! 0.0.0.0 bingebox24.org
 ! 0.0.0.0 bingeflix.tv
 ! 0.0.0.0 bingr.st
 ! 0.0.0.0 binsearch.info
@@ -1852,6 +1855,8 @@
 ! 0.0.0.0 chikianimation.com
 ! 0.0.0.0 chikianimation.online
 ! 0.0.0.0 chillflix.lol
+! 0.0.0.0 chillnight.cc
+! 0.0.0.0 cine2am.org
 ! 0.0.0.0 cinebros.net
 ! 0.0.0.0 cinebytv-note.md
 ! 0.0.0.0 cinebytv.com
@@ -1872,8 +1877,6 @@
 ! 0.0.0.0 cinetaro.to
 ! 0.0.0.0 cinetimes.org
 ! 0.0.0.0 cinetrii.com
-! 0.0.0.0 cinevid.link
-! 0.0.0.0 cinevid.sbs
 ! 0.0.0.0 circle.ms
 ! 0.0.0.0 cli.club
 ! 0.0.0.0 clients.md
@@ -2690,6 +2693,7 @@
 ! 0.0.0.0 tagger.site
 ! 0.0.0.0 taiga.moe
 ! 0.0.0.0 taizen.moe
+! 0.0.0.0 take2tv.org
 ! 0.0.0.0 tap4sport.link
 ! 0.0.0.0 tap4sport.st
 ! 0.0.0.0 taroflix.net

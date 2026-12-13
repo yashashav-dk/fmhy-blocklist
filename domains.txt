@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1599 domains | updated 2026-12-12T17:51:36Z
+# 1601 domains | updated 2026-12-13T17:10:43Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0115765.com
@@ -216,6 +216,7 @@ bilibili.tv
 bingebang.club
 bingebang.sx
 bingebox.st
+bingebox24.org
 bingeflix.tv
 bingr.st
 binsearch.info
@@ -246,6 +247,8 @@ chiikawa.international
 chikianimation.com
 chikianimation.online
 chillflix.lol
+chillnight.cc
+cine2am.org
 cinebros.net
 cinebytv-note.md
 cinebytv.com
@@ -266,8 +269,6 @@ cineshine.org
 cinetaro.to
 cinetimes.org
 cinetrii.com
-cinevid.link
-cinevid.sbs
 circle.ms
 cli.club
 clients.md
@@ -1084,6 +1085,7 @@ tachiyomiaz.apk
 tagger.site
 taiga.moe
 taizen.moe
+take2tv.org
 tap4sport.link
 tap4sport.st
 taroflix.net
