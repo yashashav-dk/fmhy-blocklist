@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-13T17:10:43Z",
-  "total_domains": 1601,
+  "last_updated": "2026-12-14T18:45:37Z",
+  "total_domains": 1081,
   "sources": {
     "FMHY Downloading": 117,
-    "FMHY Streaming": 959,
-    "Wotaku FAQ": 6,
-    "Wotaku Misc": 181,
-    "Wotaku Music": 173,
-    "Wotaku Software": 39,
-    "Wotaku Websites": 126
+    "FMHY Streaming": 964
   }
 }

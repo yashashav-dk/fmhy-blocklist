@@ -1,19 +1,17 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1601 domains)
-! Last updated: 2026-12-13T17:10:43Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1081 domains)
+! Last updated: 2026-12-14T18:45:37Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
 ! ── uBlock Origin filters ──
 !
-||0115765.com^
 ||0xdb.org^
 ||1024teradl.com^
 ||111flix.net^
 ||123moviesfree.club^
 ||123wrestling.com^
 ||1337x.to^
-||13thdimension.com^
 ||143190.xyz^
 ||1ddl.org^
 ||1fe84bc728af-stremio-anime-catalogs.baby-beamup.club^
@@ -28,17 +26,11 @@
 ||3eyedraven.watch^
 ||4khdhub.one^
 ||4movie.in^
-||4search.neocities.org^
-||4stats.io^
-||56bca7d190fc-syncribullet.baby-beamup.club^
 ||720pier.ru^
-||735ee7b.html^
-||7a625ac658ec-animeo.baby-beamup.club^
-||7movies.info^
+||7movies.fyi^
 ||7movies.mn^
 ||7plus.com.au^
 ||7shows.st^
-||80s-ova.com^
 ||9animstv.to^
 ||aaronperris.com^
 ||abibli.com^
@@ -51,33 +43,19 @@
 ||aether.st^
 ||aficatalog.afi.com^
 ||afterdusk.app^
-||aha-music.com^
 ||ahdaf-kooora.net^
-||aidn.jp^
 ||aiostreams.org^
-||aja.gr.jp^
-||ak.alizandro.smartaudiobookplayer^
-||alist.thdisc.tk^
-||allcomic.noor.jp^
-||alldebrid.com^
-||alley.moe^
 ||allmanga.to^
 ||allwrestling24.com^
 ||althub.co.za^
 ||amenzb.moe^
-||amvenfer.fr^
-||amvnews.ru^
 ||ani.nz^
 ||ani.pm^
 ||ani.vg^
-||anianimals.moe^
 ||anibase.net^
-||aniblogtracker.app^
-||anibridge.eliasbenb.dev^
 ||anica.jp^
 ||anichan.to^
 ||anichart.net^
-||anicheck.moe^
 ||anicine.live^
 ||aniclover.cc^
 ||anidap.lol^
@@ -85,7 +63,6 @@
 ||anidream.to^
 ||anify.to^
 ||anigato.lol^
-||aniguessr.com^
 ||anihosts.xyz^
 ||anihq.cc^
 ||anikage.cc^
@@ -93,74 +70,41 @@
 ||anikura.club^
 ||anilight.live^
 ||anilinks.neocities.org^
-||anilist-adaptations.timschneeberger.me^
-||animagarchive.com^
-||anime-bingo.aikats.us^
 ||anime-skip.com^
 ||anime-stats.net^
-||anime-tourism.jp^
 ||anime.ameo.dev^
-||anime.eiga.com^
 ||anime.nexus^
-||anime.plus^
 ||anime.uniquestream.net^
 ||anime.way2movies.vip^
-||anime4i.com^
 ||anime7.download^
-||animeawards.moe^
-||animebathscenewiki.com^
-||animeco.link^
-||animecons.com^
-||animecorner.me^
 ||animecountdown.com^
-||animecube.live^
-||animedb.jp^
 ||animedex.fun^
 ||animekarmalist.com^
 ||animekhor.org^
-||animelistdiff.zerolabs.fyi^
-||animemusicquiz.com^
 ||animeonsen.xyz^
 ||animepahe.pw^
-||animeradio.de^
-||animerss.com^
 ||animesalt.cx^
 ||animeschedule.net^
-||animesongs.org^
 ||animesuge.bid^
 ||animesuge.cz^
-||animethemes.moe^
 ||animetosho.net^
 ||animetoshwu5w2kapugp6y25k3qpwicxwcll6odi2ptumvnh7ybqlfqd.onion^
-||animetudes.com^
-||animetv-jp.net^
 ||animetvplus.xyz^
-||animeuknews.net^
 ||animevilla.org^
 ||animex.one^
 ||animexin.dev^
 ||animey.to^
-||animotv.ru^
 ||animotvslash.org^
-||animusic.moe^
-||aninado.com^
 ||aninzb.moe^
-||aniplaylist.com^
 ||anipm.pk^
 ||anipm.tv^
 ||anisnatch.cz^
 ||anisnatch.site^
-||anison.fm^
-||anisongdb.com^
 ||anistream.one^
-||anitabi.cn^
-||anitools.koopz.rocks^
-||anitrendz.net^
 ||anivault.moe^
 ||anixo.cfd^
 ||anixo.live^
 ||anizone.to^
-||annas-archive.gl^
 ||anonops.com^
 ||anv.to^
 ||anything.rip^
@@ -168,35 +112,19 @@
 ||app.hashtagiptv.com^
 ||app.kosmi.io^
 ||arc018.stream^
-||arch.b4k.dev^
-||archive.4plebs.org^
-||archive.gamehistory.org^
-||archive.palanq.win^
-||archived.moe^
-||archiveofsins.com^
 ||arrowtv.net^
 ||arrowtv.st^
 ||article.olduse.net^
-||artwork.thekvt.eu.org^
 ||arvio.tv^
-||ascii2d.net^
-||asiadreamradio.torontocast.stream^
 ||asiaflix.in^
 ||asiaflix.net^
-||asiaflix.xyz^
-||asiamediablog.com^
-||aside-manga.news^
 ||at4klauncher.com^
-||atisket.pulsewidth.org.uk^
 ||atlantic.bz^
 ||atlas.hls.lol^
-||atsu.moe^
 ||audiovault.net^
 ||aurasports.biz^
 ||aurasports.xyz^
 ||av1core.cyou^
-||avac.moe^
-||avistaz.to^
 ||azmovies.to^
 ||azseries.org^
 ||baechusquad.download^
@@ -204,17 +132,12 @@
 ||baked.live^
 ||banime.top^
 ||basement.rest^
-||basic.pp.ua^
 ||basketball-video.com^
 ||basketballreplays.net^
-||batcave.biz^
 ||bechdeltest.com^
-||bendodson.com^
 ||bestsimilar.com^
 ||beta.cno.to^
 ||beta.way2movies.live^
-||betterlyrics.org^
-||bgmlist.com^
 ||bikiniflix.xyz^
 ||bilibili.tv^
 ||bingebang.club^
@@ -224,32 +147,16 @@
 ||bingeflix.tv^
 ||bingr.st^
 ||binsearch.info^
-||bleh.yuzu.pet^
 ||blog.decryption.net.au^
-||blog.sakugabooru.com^
-||bookplayer.app^
-||booksonic.org^
-||bookwalker.com^
-||bookwalker.jp^
 ||bowdtv.com^
 ||bstsrs.in^
 ||btorrent.xyz^
-||bunko.sumikko.info^
-||bunkoranoberanking.blog.fc2.com^
-||ca.pls^
-||cal.syoboi.jp^
-||calendar.html^
 ||candlestream.xyz^
 ||canibinge.com^
 ||catflix.mov^
-||cc.edatribe.com^
 ||cd.textfiles^
 ||channelsurfer.tv^
-||chauthanh.info^
 ||chiaki.site^
-||chiikawa.international^
-||chikianimation.com^
-||chikianimation.online^
 ||chillflix.lol^
 ||chillnight.cc^
 ||cine2am.org^
@@ -273,47 +180,21 @@
 ||cinetaro.to^
 ||cinetimes.org^
 ||cinetrii.com^
-||circle.ms^
 ||cli.club^
 ||clients.md^
 ||clipbox.mov^
 ||closet-picks.com^
 ||cno.to^
-||com.aimp.player^
-||com.extreamsd.usbaudioplayerpro^
-||com.flyersoft.moonreader^
-||com.maxmpz.equalizer^
-||com.pittvandewitt.wavelet^
-||com.piyush.music^
-||com.progdigy.cdisplay.free^
-||com.rookiestudio.perfectviewer^
-||com.sirin.android^
 ||com.spocky.projengmenu^
-||com.subrotokumar.kurumi^
-||comic-watch.com^
-||comic.sumikko.info^
-||comicbookplus.com^
-||comicbookreadingorders.com^
-||comicbookroundup.com^
-||comichubfree.com^
-||comics.codes^
-||comicskingdom.com^
-||comik.to^
-||comix.li^
 ||commodore.software^
 ||comvie.lol^
 ||condensedaudiocatalog.com^
-||cooljapanportal.com^
-||coolmic.me^
 ||coreflix.tv^
 ||countdown.tv^
-||covers.musichoarders.xyz^
 ||cracksurl.com^
-||crafty.moe^
 ||crichd.es^
 ||crimsonfansubs.com^
 ||cringemdb.com^
-||cyrisia.com^
 ||d3.downloadhub.tw^
 ||daddylive.app^
 ||daddylive.li^
@@ -325,24 +206,16 @@
 ||ddlbase.com^
 ||deaffestonlinecinema.eventive.org^
 ||deafmovie.org^
-||debrid-link.com^
 ||debridmediamanager.com^
 ||debridvault.elfhosted.com^
-||desuarchive.org^
-||digitalcomicmuseum.com^
 ||digitaldreamdoor.com^
 ||digitalfilmarchive.net^
-||digitalworldarchive.wordpress.com^
 ||diostream.cc^
 ||directory.html^
 ||dmtalkies.com^
-||docs.cal.syoboi.jp^
-||docs.squidify.org^
 ||docs.wyzie.io^
 ||donghua4k.net^
 ||donghuastream.org^
-||doujindownloader.com^
-||doujinstyle.com^
 ||download.duafile.com^
 ||dpan.tv^
 ||dramacountdown.com^
@@ -352,36 +225,26 @@
 ||dramahq.tv^
 ||dramanice.boo^
 ||dubmorrow.com^
-||dubolt.com^
-||due.moe^
 ||dulo.mov^
 ||dvdeez.top^
-||dynasty-scans.com^
-||e.html^
 ||easterneuropeanmovies.com^
 ||eddvault.notion.site^
 ||ee3.me^
 ||einthusan.tv^
 ||election.run^
-||en.anison.fm^
-||en.gundam-official.com^
 ||en.kinorium.com^
 ||english.html^
 ||episodehive.com^
-||erogemusicquiz.com^
 ||esp32.nontonx.com^
 ||ev01.ws^
 ||everythingmoe.com^
 ||exp.tv^
 ||ext.to^
 ||extranet.torrentbay.st^
-||extto.com^
 ||eztvx.to^
-||f-droid.org^
 ||falconstreams.st^
 ||fameboxd.com^
 ||famelack.com^
-||fancons.com^
 ||fanedit.org^
 ||fantasticsoda.com^
 ||fbstream.st^
@@ -399,7 +262,9 @@
 ||flickmetrix.com^
 ||flickystream.mov^
 ||flive.st^
+||flixer.cx^
 ||flixer.gd^
+||flixer.su^
 ||flixfusion.cyou^
 ||flixheaven.com^
 ||flixhouse.com^
@@ -410,10 +275,8 @@
 ||flystream.net^
 ||flystream.pk^
 ||fmfau.com^
-||fmstream.org^
 ||footballia.eu^
 ||footballia.net^
-||fooyin.org^
 ||forum.mobilism.org^
 ||foundfootagecritic.com^
 ||fprime.at^
@@ -426,48 +289,30 @@
 ||freetvz.com^
 ||fsharetv.co^
 ||full90.org^
-||fullfrontal.moe^
 ||fullmatchshows.com^
 ||fullraces.com^
-||furaba-animeseichi.blog.jp^
-||futon.wtf^
 ||gadgeteer.co.za^
-||gataket.com^
-||gensokyoradio.net^
 ||get4all.org^
-||getcomics.org^
 ||getindevice.com^
-||getlibation.com^
-||getwacup.com^
 ||ghostflix.st^
 ||ghostflix.top^
-||git.rebelonion.dev^
-||global.toptoon.com^
 ||go.aftvnews.com^
-||goplay.ml^
 ||goplay.su^
 ||gotaku.ch^
 ||gotaku.li^
 ||gotaku.to^
 ||gptsubtitler.com^
-||grids.fun^
 ||gsc.tab^
-||gttradio.com^
-||guesstheopening.com^
-||guide.encode.moe^
 ||guides.htm^
 ||guides.viren070.me^
 ||guidetv.live^
 ||gurux.sportsguru.st^
-||halcyonrealms.com^
-||hardcover.app^
-||harmony.pulsewidth.org.uk^
 ||hayase.watch^
 ||hdclump.com^
 ||hdencode.org^
 ||hdhub4u.fr^
+||hdplay4u.tv^
 ||hdtoday.com.tr^
-||henshingrid.blogspot.com^
 ||hexa.su^
 ||hi10anime.com^
 ||hianime.help^
@@ -477,76 +322,48 @@
 ||hkmdb.com^
 ||hollymoviehd.cc^
 ||holodex.net^
-||home.html^
-||home.php^
 ||hoofoot.net^
 ||huh.xdmovies.wtf^
 ||huhu.to^
 ||hydrahd.app^
 ||hydrahd.com^
 ||hydrahd.info^
-||i.wotaku.wiki^
 ||iamscum.wordpress.com^
 ||igmdb.com^
 ||igotaku.to^
-||iklone.org^
-||in.krosbits.musicolet^
-||inazuma.rl404.com^
-||index.cgi^
 ||index.fansubcar.tel^
 ||index.html^
-||index.jsp^
 ||index.php^
 ||indexsubtitle.cc^
 ||indiancine.ma^
-||interviewfor.red^
-||introduction.html^
 ||iptv-player.me^
 ||iptv-web.app^
 ||iptv.community^
 ||iptv.surf^
 ||iptvplayer.stream^
-||iqdb.org^
 ||itasha.live^
 ||iteraplay.com^
 ||japanesetorrents.wordpress.com^
-||japanradio.de^
-||jcionx.dev^
-||jefusion.blogspot.com^
 ||jjba.lol^
 ||jjba.site^
-||jpfiles.net^
-||jpop.si^
-||jpopsuki-stream.pls^
-||jpopsuki.fm^
-||jukebox.today^
 ||justanime.to^
 ||justindex.cc^
 ||justsubtitles.com^
 ||kaa.lt^
 ||kaizoku.site^
 ||kaptain.stream^
-||kara.moe^
 ||katzddl.net^
 ||kawaiianime.cc^
 ||kayoanime.com^
-||kazemakase.wjg.jp^
 ||kcnawatch.us^
 ||kdesa.app^
 ||kdesa.stream^
-||ketto.com^
-||keyframe-staff-list.com^
-||keygenmusic.tk^
-||kibo.fm^
-||kid3.kde.org^
 ||kids-in-mind.com^
 ||kimoitv.com^
-||kindlemodding.org^
 ||kinohd.app^
 ||kissasian.com.gr^
 ||kissbae.com^
 ||kisskh.club^
-||kisskh.co^
 ||kisskh.dk^
 ||kisskh.id^
 ||kisskh.is^
@@ -554,7 +371,6 @@
 ||kissneo.co^
 ||kitsunekko.net^
 ||kmmovies.shop^
-||kmworks.date^
 ||kodasusaka.com^
 ||koddo.to^
 ||kofi.mov^
@@ -565,46 +381,29 @@
 ||koryo.tv^
 ||kotoplay.to^
 ||kototv.to^
-||krdl.moe^
 ||kuroiru.co^
 ||kuroko.cc^
-||kurotoshiro.dev^
-||kurozora.app^
 ||kyren.moe^
-||lama.watch^
-||last.timer^
-||lastfmstats.com^
 ||lemovie.site^
-||letsanime.blogspot.com^
-||libgen.li^
 ||lightcone.org^
 ||lightflix.app^
-||limusic.app^
-||listen-to-euterpe.eu^
-||listen.moe^
-||lists.fun^
 ||livelive24.com^
 ||livelive24.st^
 ||livepush.io^
 ||livetv.sx^
 ||livextv.hybrows.workers.dev^
 ||lmanime.com^
-||lnori.com^
 ||log.rlsbb.ru^
-||logs.musichoarders.xyz^
 ||lookmovie0.to^
 ||lookmovie2.la^
 ||lookmovie2.to^
 ||lookmovie4.to^
 ||lookmovie5.to^
 ||lookmovie6.to^
-||lrclib.net^
 ||lrepacks.net^
-||lucida.to^
 ||luciferdonghua.in^
 ||lumotv.co.uk^
 ||lunarx.to^
-||m-p.sakura.ne.jp^
 ||m-zone.cc^
 ||m-zone.org^
 ||m2box.org^
@@ -612,69 +411,29 @@
 ||m3u4u.com^
 ||m4uhd.vip^
 ||main.jart^
-||main.mp^
 ||mainportal66.com^
-||malscraper.azurewebsites.net^
-||malsync.moe^
-||malupdaterosx.moe^
-||manba.co.jp^
-||manga-bookshelf.com^
-||manga.madokami.al^
-||manga.properties^
-||manga.tumeo.space^
-||mangabaka.org^
-||mangaball.net^
-||mangabookshelf.com^
-||mangacodex.com^
-||mangadot.net^
-||mangadot.to^
-||mangafire.to^
-||mangafonts.carrd.co^
-||mangahub.io^
-||mangak.io^
-||mangakatana.com^
-||mangaplaza.com^
-||mangaseek.net^
-||mangavyvy.com^
-||mangavyvy.net^
-||mannavi.net^
-||manta.net^
 ||mapple.fun^
-||martinbarker.me^
-||marvelguides.com^
-||marvelreading.com^
 ||matchora.st^
 ||max-rls.com^
 ||mdblist.com^
-||me.timschneeberger.jdsp^
 ||medeberiya.net^
+||media.tung.download^
 ||mediafiretrend.com^
 ||mega.archive^
 ||meguanime.com^
 ||meowly.qzz.io^
 ||meowtv.ru^
-||meramifan.wordpress.com^
 ||merlinwz.com^
-||metrolist.meowery.eu^
-||metron.cloud^
 ||mgdb.himitsukichi.com^
-||michaelsapps.dk^
 ||midloop.net^
-||mightyavengers.net^
 ||mikeyguinness.com^
-||mikudb.moe^
 ||mikuinv.apicalshark.dedyn.io^
 ||milkbox.fyi^
-||milyom.media^
-||mindmine.audiobook^
 ||mirrors.futx.fs.kg^
 ||mirrors.st^
 ||miru.js.org^
 ||miruro.cx^
 ||miruro.to^
-||misterdonghua.com^
-||mitsukeru.timschneeberger.me^
-||mixmoose.com^
 ||mizuki.to^
 ||mkissa.to^
 ||mkvbase.site^
@@ -685,13 +444,11 @@
 ||moanatv.live^
 ||mobilism-ranks.md^
 ||modlist.in^
-||moe.emi.aluminium^
 ||moonflix.com^
 ||moonflix.website^
-||moriyashrine.org^
-||morphinlegacy.com^
 ||motomundo.net^
 ||moum.top^
+||movi47.site^
 ||movie-home.html^
 ||movie-web-sources.md^
 ||moviebite.org^
@@ -706,64 +463,41 @@
 ||moviepire.ru^
 ||movieplex.online^
 ||moviepooper.com^
-||movies.php^
 ||moviescenemap.com^
 ||moviescountdown.com^
 ||moviesfoundonline.com^
 ||moviesnipipay.me^
 ||movy.fyi^
 ||msft-store.tplant.com.au^
-||mugen.karaokes.moe^
-||multiending.carrd.co^
 ||multishows.top^
-||musicalyst.com^
-||musichoarders.xyz^
-||musicorumapp.com^
-||my9games.com^
 ||myasiantv.com.bz^
-||mycomix.info^
-||mydublist.com^
 ||myrunningman.com^
-||namu.wiki^
-||narjomusic.com^
-||naruldonghua.com^
-||navic.app^
 ||nbamonster.com^
 ||nekobt.to^
 ||nekowatch.xyz^
-||neoapo.com^
 ||nepu.app^
 ||nepu.io^
 ||nepu.is^
-||net.yumicoradio.android^
 ||netnaija.film^
 ||netplayz.icu^
 ||netshows.xyz^
 ||netsplit.de^
 ||new.katmoviehd.top^
-||news.animenomics.com^
-||news.tokunation.com^
-||news.xml^
-||newstream.html^
 ||nexa.mov^
 ||nfl-replays.com^
 ||nfl-video.com^
 ||nibl.co.uk^
-||nipponsei.minglong.org^
 ||nmovies.cc^
 ||nocturne.rip^
 ||nomorflix.cc^
 ||nomorflix.com^
-||note.com^
 ||notebin.de^
 ||nothing-to-watch.port80.ch^
 ||notscare.me^
 ||novahd.cc^
 ||novamovie.net^
 ||novanon.net^
-||novel.sumikko.info^
 ||noxx.gg^
-||nsk.sh^
 ||ntv.cx^
 ||ntv.st^
 ||ntvs.cx^
@@ -782,47 +516,30 @@
 ||nzbking.com^
 ||nzbplanet.net^
 ||nzbstars.com^
-||oceanveil.net^
 ||odcrawler.xyz^
-||odesli.co^
 ||officialmoviebox.com^
 ||offside.st^
 ||oha.to^
 ||olamovies.dad^
 ||old.way2movies.vip^
-||oldcomicsworld.blogspot.com^
-||oldgamemags.tumblr.com^
 ||olympiclive.me^
 ||omega.gg^
 ||ondemand.st^
-||one.plaza.nightwaveplaza^
-||onepace.co^
-||onepace.net^
-||onepiecetracklist.com^
-||onetouchtv.xyz^
 ||onhockey.tv^
 ||onionplay.ae^
-||onisaga.com^
-||open-slum.org^
-||openscrobbler.com^
 ||opensourcealternative.to^
-||org.readera^
 ||orga.cat^
 ||orionoid.com^
-||osanime.com^
 ||oss.gallery^
 ||osssoftware.org^
 ||osvault.weebly.com^
-||otakucalendar.com^
 ||otcs.minuspoint.com^
 ||overtakefans.com^
 ||pahe.ink^
 ||pahenime.com^
-||palanq.win^
 ||partitioned-cookies.md^
 ||paste.to^
 ||pawflix.foo.ng^
-||phate.io^
 ||phi-phenomenon.org^
 ||phland.org^
 ||phonofilm.cc^
@@ -832,18 +549,12 @@
 ||pitsport.st^
 ||pixeldrain-bypass.gamedrive.org^
 ||pixeldrain.md^
-||plappa.me^
 ||play4u.org^
 ||playlists.at^
-||plaza.one^
-||plezy.app^
-||plugin.audio.subsonic^
 ||plyx.cc^
-||pop.dnslc.net^
 ||popcornflix.com^
 ||popcornmovies.st^
 ||portableappz.blogspot.com^
-||portal.circle.ms^
 ||portapps.io^
 ||powder.media^
 ||ppv.bi^
@@ -863,30 +574,14 @@
 ||psarips.is^
 ||pstream.site^
 ||psychodownloads.com^
-||pulsedmedia.com^
 ||pwrestling.com^
 ||q62flix.ws^
-||quicksandscans.wordpress.com^
-||quiz.animesongs.org^
 ||quiz.wyzie.io^
-||r-a-d.io^
 ||racinglap.net^
-||radio-anime24.pls^
-||radio.animenexus.net^
-||radio.nogi46.me^
-||rainwave.cc^
-||randime.moe^
-||random-song.com^
-||randomanga.wordpress.com^
-||ranobe-mori.net^
-||ranobedb.org^
-||ranobes.top^
-||rapidgators.net^
 ||rar.to^
 ||rarefilmm.com^
 ||ravencentri.cc^
 ||react.tv^
-||readcomicsonline.ru^
 ||readme.en.md^
 ||real-debrid.com^
 ||realfight.top^
@@ -895,7 +590,6 @@
 ||reanime.wtf^
 ||redflix.ac^
 ||redflix.fans^
-||redsquirrel87.com^
 ||reedstreams.link^
 ||reedstreams.pk^
 ||reedstreams.st^
@@ -904,12 +598,9 @@
 ||reelix.ac^
 ||reindex.to^
 ||relatedanime.com^
-||releasefeed.elomatreb.eu^
 ||releasehive.com^
 ||replay.nontonx.com^
 ||restatus.me^
-||retroanimechris.blogspot.com^
-||retroblast.tv^
 ||retroflix.org^
 ||retroshare.cc^
 ||retrostrange.com^
@@ -928,31 +619,22 @@
 ||rlsxtvt.icu^
 ||rmz.cr^
 ||rmzmirrors.com^
-||rokugajigoku.sakura.ne.jp^
 ||roxiestreams.biz^
 ||roxiestreams.cc^
 ||roxiestreams.info^
 ||roxiestreams.su^
-||rss.php^
-||rss.xml^
 ||rstream.app^
 ||rugby24.net^
 ||russianfilmhub.com^
 ||rutracker.org^
 ||rutube.ru^
-||saavn.odskyler.com^
 ||sakusaku.to^
-||sambl.lioncat6.com^
 ||sanet-critical.md^
 ||sanet.lc^
 ||sanet.sb^
 ||sanet.st^
 ||sanet.ws^
 ||sastatus.com^
-||saucenao.com^
-||sbystream.com^
-||scatter.fm^
-||scatterfm.markhansen.co.nz^
 ||scenelist.org^
 ||schedule.html^
 ||scnlog.me^
@@ -967,54 +649,34 @@
 ||search.extto.com^
 ||search.php^
 ||search.streamcheck.pro^
-||seed.musichoarders.xyz^
-||sekai.rl404.com^
 ||seriesgraph.com^
 ||seriesvault.org^
 ||seriesvault.win^
-||server.elsci.one^
-||server.elscione.com^
 ||sharebb.me^
-||shimeken.com^
-||shmuplations.com^
-||shokoanime.com^
 ||shonen.to^
-||shosekiranking.blog.fc2.com^
 ||shotonwhat.com^
 ||showrss.info^
 ||shrooms.llc^
 ||shuttletv.me^
 ||shuttletv.pk^
 ||signonscreen.com^
-||silentaperture.gitlab.io^
 ||sinya.st^
 ||siptv.eu^
-||skiley.net^
-||skip-and-loafer.mikeblocky.com^
 ||skystream.site^
 ||sleepy.lat^
-||slow.pics^
 ||smacke.net^
 ||smashystream.xyz^
-||smoores.gitlab.io^
 ||snugtv.one^
 ||soccerfull.net^
 ||soft.ac^
 ||soft98.ir^
 ||softarchive.download^
 ||softarchive.is^
-||some-guy.org^
-||song-bottle.app^
-||songle.jp^
-||songstats.com^
-||soniczone.net^
 ||sotproxy.ext.io^
-||soundbound.app^
 ||sozo.azamov.me^
 ||space.olamovies.dad^
 ||spacedom.live^
 ||spelunkr.tv^
-||spin.moe^
 ||sportarr.net^
 ||sportontv.stream^
 ||sports4u.st^
@@ -1023,17 +685,11 @@
 ||sportsurges.st^
 ||srstop.link^
 ||ssrmovies.blue^
-||staff.iklone.org^
-||staging.ranobe.app^
-||static.sneedex.moe^
 ||status.banime.top^
 ||status.miruro.com^
 ||status.streamea.st^
-||status.stremio-status.com^
 ||stellar.rip^
-||store.mangamavericks.com^
 ||store.rg^
-||stream.gensokyoradio.net^
 ||streamcorner.cloud^
 ||streamcorner.foo^
 ||streamcorner.fun^
@@ -1062,8 +718,6 @@
 ||sub-scene.com^
 ||sub.wyzie.io^
 ||subconverter.com^
-||sublimemusic.app^
-||submarinerapp.com^
 ||subshifter.bitsnbites.eu^
 ||subsl.top^
 ||subslikescript.com^
@@ -1074,19 +728,14 @@
 ||subtitlist.com^
 ||subzero.pw^
 ||suggestream.com^
-||sugoi.gitbook.io^
 ||supernova.to^
 ||sushi.net^
-||suwatte.app^
 ||sv-archive.surge.sh^
 ||svstream.cc^
 ||sweetfox.app^
 ||sweetfox.st^
 ||sync.coconono.org^
 ||syncler.net^
-||synthv.me^
-||tachiyomiaz.apk^
-||tagger.site^
 ||taiga.moe^
 ||taizen.moe^
 ||take2tv.org^
@@ -1095,21 +744,16 @@
 ||taroflix.net^
 ||tatakai.app^
 ||tatakai.me^
-||tauonmusicbox.rocks^
 ||taylor.fyi^
 ||terabox.hnn.workers.dev^
 ||terafetch.com^
 ||tfpdl.se^
 ||tfpdl.to^
-||thebarchive.com^
 ||thecriterioncloset.com^
 ||thedaddy.li^
 ||thedigitaltheater.com^
 ||theindex.moe^
 ||theintrodb.org^
-||thejadednetwork.com^
-||thelongbox.net^
-||themes.moe^
 ||themoviespoiler.com^
 ||thenkiri.com^
 ||thepiratebay.org^
@@ -1119,43 +763,25 @@
 ||thewiki.moe^
 ||theyshootzombies.com^
 ||thugtv.cc^
-||thwiki.cc^
-||tidal.odskyler.com^
 ||tiii.me^
 ||tim-streams.com^
-||timeldred.com^
-||times.abema.tv^
 ||timesoccertv.com^
 ||timstreams.co.rw^
 ||tivimate.com^
 ||tiz-cycling.tv^
 ||tizentube.app^
-||tlmc.pf-n.co^
-||tmkk.undo.jp^
 ||toflix.co^
-||tokusatsu-fc.jp^
-||tokusatsunetwork.com^
-||tokyo-tosho.net^
-||tokyodross.blogspot.com^
-||tokyoinsider.com^
 ||tom-moroney.com^
-||tomeko.net^
 ||tonitrus.live^
 ||tonitrus.online^
 ||tonitrus.site^
 ||tonitrus.stream^
 ||tonkacine.watch^
-||toomics.com^
-||toonamisquad.com^
-||toonkotsu.com^
 ||topsrs.day^
-||topsters.org^
 ||torbox.app^
 ||torlink.bairon.dev^
 ||torrentsurf.to^
 ||totalsport-ek.st^
-||touhou.kuukunen.net^
-||touhoudb.com^
 ||trace.moe^
 ||trailerpunk.com^
 ||transcripts.foreverdreaming.org^
@@ -1165,11 +791,8 @@
 ||treasure-maps.com^
 ||tria.ge^
 ||troypoint.com^
-||trueharem.carrd.co^
-||tsquareplaza.blogspot.com^
 ||tsukihime.org^
 ||tsukuyomi.tv^
-||tundra.moe^
 ||tv.html^
 ||tv.jest^
 ||tv.jest.one^
@@ -1183,22 +806,13 @@
 ||tvshows.ac^
 ||tvshows4mobile.org^
 ||twcclassics.com^
-||typer.hayasaku.fr^
 ||typetype.video^
 ||ubu.com^
-||ultra.cc^
-||ultrasonic.gitlab.io^
-||uncannyxmen.net^
 ||unogs.com^
 ||unpackerr.zip^
 ||up-next.dontwanttos.top^
-||upcomingcons.com^
 ||uptime.ibbylabs.dev^
-||urajp.se^
 ||usenet.rexum.space^
-||utaite-key.info^
-||utaitedb.net^
-||utaten.com^
 ||v2.sportsurge.net^
 ||v2.streameast.ga^
 ||v5.gostreameast.link^
@@ -1206,11 +820,6 @@
 ||vaughn.live^
 ||vaultplayer.co.uk^
 ||vavoo.to^
-||vgm.hcs64.com^
-||vgm.impulseinformatica.com.br^
-||vgmdb.net^
-||vgmrips.net^
-||vgmusic.com^
 ||videa.hu^
 ||videodictionary.kwebpia.net^
 ||vidflix.live^
@@ -1220,13 +829,9 @@
 ||virgil.samidy.com^
 ||vivarium.cx^
 ||vivarium.st^
-||vk.ru^
 ||vknext.net^
 ||vkvideo.ru^
-||vocadb.net^
-||vocaloid.radioca.st^
 ||vole.wtf^
-||vrx.piro.moe^
 ||vuflix.co^
 ||vumeto.live^
 ||vyla.cc^
@@ -1234,7 +839,6 @@
 ||vysetv.cc^
 ||warezload.net^
 ||warezomen.com^
-||warosu.org^
 ||watch-tvseries.net^
 ||watch-wrestling.eu^
 ||watch.cinewave.qzz.io^
@@ -1260,8 +864,6 @@
 ||way2movies.vip^
 ||web.nxsha.app^
 ||web.watchargo.com^
-||webcomicsapp.com^
-||weebcentral.com^
 ||weebtube.cc^
 ||wetrakr.com^
 ||whatsatmovie.com^
@@ -1273,9 +875,7 @@
 ||wiki.d-addicts.com^
 ||wiki.hayase.watch^
 ||wiki.servarr.com^
-||wikizilla.org^
 ||willowmovies.com^
-||witchculttranslation.com^
 ||withsubtitles.com^
 ||wiztorrent.com^
 ||wjungle.net^
@@ -1283,7 +883,6 @@
 ||worldnews24.tv^
 ||worldscinema.org^
 ||wotaku.wiki^
-||wowtopix.com^
 ||ww1.goojara.to^
 ||ww1.yesmovies.ag^
 ||www.1tube.org^
@@ -1292,143 +891,76 @@
 ||www.adit-hd.com^
 ||www.aftvnews.com^
 ||www.ageratingjuju.com^
-||www.aimp.ru^
-||www.akaboo.jp^
-||www.akross.ru^
-||www.alienbooks.com^
-||www.allcinema.net^
 ||www.allthebestfights.com^
-||www.amvhell.com^
 ||www.androidtv-guide.com^
-||www.anianimals.moe^
-||www.animatetimes.com^
 ||www.anime-sharing.com^
 ||www.anime2enjoy.com^
 ||www.animecharactersdatabase.com^
 ||www.animechiby.com^
 ||www.animefillerguide.com^
 ||www.animefillerlist.com^
-||www.animeguess.moe^
-||www.animeherald.com^
-||www.animemusicvideos.org^
-||www.animenano.com^
-||www.animenexus.net^
 ||www.animeout.xyz^
 ||www.animeparadise.moe^
-||www.animeradio.de^
-||www.animerdle.com^
-||www.animesonglyrics.com^
-||www.animotvslash.org^
-||www.animu.moe^
 ||www.anirena.com^
-||www.anisil.com^
-||www.anniversaryjump.com^
-||www.arcod.xyz^
 ||www.atlasofwonders.com^
 ||www.atomcentral.com^
 ||www.aurorascreen.mov^
 ||www.aurorascreen.org^
 ||www.b98.tv^
 ||www.backwhentv.com^
-||www.baka-tsuki.org^
-||www.behindthemanga.com^
 ||www.best-moviez.ws^
 ||www.bingeclock.com^
 ||www.bintv.app^
 ||www.brokensilenze.net^
-||www.bumpworthy.com^
 ||www.byutv.org^
 ||www.cagematch.net^
 ||www.cclm.cl^
-||www.cdisplayex.com^
-||www.chil-chil.net^
-||www.chosic.com^
 ||www.cinezo.st^
 ||www.classreal.com^
-||www.comicbookherald.com^
-||www.comicbooktreasury.com^
-||www.comichron.com^
-||www.comiket.co.jp^
-||www.comitia.co.jp^
-||www.continuityguide.net^
-||www.crossinfworld.com^
 ||www.cxtvlive.com^
 ||www.dailyscript.com^
 ||www.darkroom.film^
 ||www.ddlspot.com^
 ||www.deafvideo.tv^
-||www.dojin-music.info^
-||www.dongsub.net^
 ||www.downloadha.com^
 ||www.downloads-anymovies.co^
 ||www.downturk.net^
-||www.ebookrenta.com^
-||www.edrlab.org^
-||www.eiren.org^
 ||www.elsubtitle.com^
 ||www.emule-project.com^
 ||www.enma.lol^
 ||www.entertainme.fun^
-||www.eshita.jp^
 ||www.eyedex.org^
 ||www.fawanews.sc^
 ||www.fctv33go.quest^
-||www.fender.com^
 ||www.fileeagle.com^
 ||www.filepuma.com^
 ||www.filmgo.live^
 ||www.flickchart.com^
 ||www.flikhub.net^
 ||www.flixwatch.co^
-||www.fontspring.com^
-||www.fontsquirrel.com^
 ||www.footballorgin.com^
-||www.forgottenworlds.net^
 ||www.freef1.online^
 ||www.freegreatmovies.com^
 ||www.funniermoments.net^
-||www.furinkan.com^
 ||www.futbol-x.top^
 ||www.futbol-x.xyz^
 ||www.galaxymovies.app^
-||www.gamingalexandria.com^
-||www.getmusicbee.com^
 ||www.gingadaddy.com^
 ||www.globalfreetv.com^
-||www.gomitier.tech^
-||www.goodjobmedia.com^
 ||www.greyboxtv.stream^
 ||www.grindhousedatabase.com^
 ||www.hancinema.net^
-||www.hanmoto.com^
 ||www.homemovies100.it^
-||www.howtolovecomics.com^
 ||www.icheckmovies.com^
 ||www.imcdb.org^
 ||www.imfdb.org^
-||www.insidescanlation.com^
-||www.instafest.app^
-||www.j1fm.tokyo^
-||www.jajanken.net^
-||www.jame-world.com^
-||www.kansou.me^
-||www.kanzenshuu.com^
-||www.kogyotsushin.com^
-||www.konsumr.com^
-||www.koodoreader.com^
 ||www.koreandrama.org^
 ||www.lecinemaclub.com^
-||www.lesbonscomptes.com^
 ||www.levidia.ch^
 ||www.li-ma.nl^
 ||www.limetorrents.fun^
 ||www.listal.com^
 ||www.lo4d.com^
-||www.mal-badges.com^
-||www.mangacodex.com^
-||www.mangago.me^
-||www.mangasplaining.com^
-||www.mau2.com^
 ||www.megacartoons.net^
 ||www.mmnt.net^
 ||www.mmnt.ru^
@@ -1439,24 +971,14 @@
 ||www.moviestowatch.top^
 ||www.movy.sx^
 ||www.mrqe.com^
-||www.music-map.com^
-||www.musicbutler.io^
 ||www.myepisodes.com^
-||www.myfonts.com^
-||www.myshinytoyrobots.com^
 ||www.naijavault.com^
 ||www.newznab.com^
 ||www.nextpvr.com^
 ||www.notion.so^
-||www.novelupdates.com^
 ||www.nsaneforums.com^
 ||www.nzbindex.com^
 ||www.nzbindex.nl^
-||www.omoi.com^
-||www.openutau.com^
-||www.otakunews.com^
-||www.ourstarblazers.com^
-||www.panels.app^
 ||www.panix.com^
 ||www.playary.com^
 ||www.primeshows.org^
@@ -1464,8 +986,6 @@
 ||www.publicdomaintorrents.info^
 ||www.quodb.com^
 ||www.racz.to^
-||www.radioanime24.pl^
-||www.rapidseedbox.com^
 ||www.raredoramas.com^
 ||www.ratingraph.com^
 ||www.redbull.tv^
@@ -1473,7 +993,6 @@
 ||www.releases.com^
 ||www.rerace.lol^
 ||www.rivestream.app^
-||www.rpgamers.net^
 ||www.savesubs.com^
 ||www.scenesource.me^
 ||www.scnsrc.me^
@@ -1483,34 +1002,25 @@
 ||www.shortverse.com^
 ||www.showbox.media^
 ||www.simplyscripts.com^
-||www.sittingonclouds.net^
 ||www.softwareok.com^
 ||www.solidaritycinema.com^
 ||www.spaghetti-western.net^
 ||www.sport-video.org.ua^
-||www.squid-board.org^
-||www.squidify.net^
-||www.squidify.org^
 ||www.squidtv.net^
 ||www.stagatv.com^
 ||www.starringthecomputer.com^
-||www.stillwellaudio.com^
-||www.strawberrymusicplayer.org^
 ||www.streameast.cf^
 ||www.streameast.ch^
 ||www.streameast.fi^
-||www.sublimemanga.com^
 ||www.subs4free.info^
 ||www.subtitlecat.com^
 ||www.subvault.tv^
 ||www.supercartoons.net^
 ||www.syedgakbar.com^
 ||www.talpasearch.com^
-||www.tcj.com^
 ||www.tehparadox.net^
 ||www.the-classic-movies.com^
 ||www.the-numbers.com^
-||www.theoasg.com^
 ||www.thewutangcollection.com^
 ||www.theyshootpictures.com^
 ||www.todaytvseries1.com^
@@ -1518,28 +1028,16 @@
 ||www.tokyotosho.info^
 ||www.tokyvideo.com^
 ||www.toonamiaftermath.com^
-||www.toonamiremastered.com^
 ||www.toontales.net^
-||www.turnipsoft.com^
-||www.tuxedounmasked.com^
 ||www.tvchannellists.com^
-||www.tvdrama-db.com^
 ||www.tvids.net^
 ||www.tvids.to^
 ||www.ukgameshows.com^
 ||www.ultimedia.com^
 ||www.unrealircd.org^
 ||www.uruworks.net^
-||www.usagi.org^
 ||www.usenet-crawler.com^
-||www.uta-net.com^
-||www.utatime.com^
 ||www.uwe-sieber.de^
-||www.vgmpf.com^
-||www.viki.com^
-||www.vipvgm.net^
-||www.vn-meido.com^
-||www.vocaloidradio.com^
 ||www.wco.tv^
 ||www.wcoanimedub.tv^
 ||www.wcoanimesub.tv^
@@ -1547,7 +1045,6 @@
 ||www.wcoforever.net^
 ||www.wcostatus.com^
 ||www.wcostream.tv^
-||www.whatfontis.com^
 ||www.whatismymovie.com^
 ||www.whenjumpscare.com^
 ||www.whentostream.com^
@@ -1555,27 +1052,14 @@
 ||www.wintools.info^
 ||www.worldsrc.net^
 ||www.xdcc.eu^
-||www.xdlab.ru^
-||www.xmanagerapp.com^
 ||www.yfanefa.com^
-||www.yomu-reader.com^
-||www.youyou.co.jp^
-||www.zazamanga.com^
-||www.zimmerit.moe^
-||www.zinmanga.net^
-||www.zophar.net^
 ||www4.fusionmovies.to^
 ||x27.html^
-||xcomic.me^
 ||xdcc.eu^
 ||xdmovies.com^
-||xoxocomic.com^
 ||xtreme-wrestling-downloads.com^
-||yaoi.me^
-||yattatachi.com^
 ||yenime.net^
 ||yeshd.net^
-||yggdrasilradio.com^
 ||yifymovies.xyz^
 ||yifystatus.com^
 ||yifysubtitles.ch^
@@ -1585,7 +1069,6 @@
 ||youplex.site^
 ||yourcountdown.to^
 ||youshows.org^
-||youtube-music.app^
 ||yow.tv^
 ||yt.vyla.cc^
 ||ytch.tv^
@@ -1595,10 +1078,7 @@
 ||ytsproxies.com^
 ||ytsubdl.com^
 ||yukisubs.wordpress.com^
-||yumemi.moe^
 ||yumezone.live^
-||yumicoradio.net^
-||z-lib.sk^
 ||zanix.tr^
 ||zen-bu.cc^
 ||zenox.lol^
@@ -1610,14 +1090,12 @@
 !
 ! ── /etc/hosts format (for apply-hosts.sh) ──
 !
-! 0.0.0.0 0115765.com
 ! 0.0.0.0 0xdb.org
 ! 0.0.0.0 1024teradl.com
 ! 0.0.0.0 111flix.net
 ! 0.0.0.0 123moviesfree.club
 ! 0.0.0.0 123wrestling.com
 ! 0.0.0.0 1337x.to
-! 0.0.0.0 13thdimension.com
 ! 0.0.0.0 143190.xyz
 ! 0.0.0.0 1ddl.org
 ! 0.0.0.0 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
@@ -1632,17 +1110,11 @@
 ! 0.0.0.0 3eyedraven.watch
 ! 0.0.0.0 4khdhub.one
 ! 0.0.0.0 4movie.in
-! 0.0.0.0 4search.neocities.org
-! 0.0.0.0 4stats.io
-! 0.0.0.0 56bca7d190fc-syncribullet.baby-beamup.club
 ! 0.0.0.0 720pier.ru
-! 0.0.0.0 735ee7b.html
-! 0.0.0.0 7a625ac658ec-animeo.baby-beamup.club
-! 0.0.0.0 7movies.info
+! 0.0.0.0 7movies.fyi
 ! 0.0.0.0 7movies.mn
 ! 0.0.0.0 7plus.com.au
 ! 0.0.0.0 7shows.st
-! 0.0.0.0 80s-ova.com
 ! 0.0.0.0 9animstv.to
 ! 0.0.0.0 aaronperris.com
 ! 0.0.0.0 abibli.com
@@ -1655,33 +1127,19 @@
 ! 0.0.0.0 aether.st
 ! 0.0.0.0 aficatalog.afi.com
 ! 0.0.0.0 afterdusk.app
-! 0.0.0.0 aha-music.com
 ! 0.0.0.0 ahdaf-kooora.net
-! 0.0.0.0 aidn.jp
 ! 0.0.0.0 aiostreams.org
-! 0.0.0.0 aja.gr.jp
-! 0.0.0.0 ak.alizandro.smartaudiobookplayer
-! 0.0.0.0 alist.thdisc.tk
-! 0.0.0.0 allcomic.noor.jp
-! 0.0.0.0 alldebrid.com
-! 0.0.0.0 alley.moe
 ! 0.0.0.0 allmanga.to
 ! 0.0.0.0 allwrestling24.com
 ! 0.0.0.0 althub.co.za
 ! 0.0.0.0 amenzb.moe
-! 0.0.0.0 amvenfer.fr
-! 0.0.0.0 amvnews.ru
 ! 0.0.0.0 ani.nz
 ! 0.0.0.0 ani.pm
 ! 0.0.0.0 ani.vg
-! 0.0.0.0 anianimals.moe
 ! 0.0.0.0 anibase.net
-! 0.0.0.0 aniblogtracker.app
-! 0.0.0.0 anibridge.eliasbenb.dev
 ! 0.0.0.0 anica.jp
 ! 0.0.0.0 anichan.to
 ! 0.0.0.0 anichart.net
-! 0.0.0.0 anicheck.moe
 ! 0.0.0.0 anicine.live
 ! 0.0.0.0 aniclover.cc
 ! 0.0.0.0 anidap.lol
@@ -1689,7 +1147,6 @@
 ! 0.0.0.0 anidream.to
 ! 0.0.0.0 anify.to
 ! 0.0.0.0 anigato.lol
-! 0.0.0.0 aniguessr.com
 ! 0.0.0.0 anihosts.xyz
 ! 0.0.0.0 anihq.cc
 ! 0.0.0.0 anikage.cc
@@ -1697,74 +1154,41 @@
 ! 0.0.0.0 anikura.club
 ! 0.0.0.0 anilight.live
 ! 0.0.0.0 anilinks.neocities.org
-! 0.0.0.0 anilist-adaptations.timschneeberger.me
-! 0.0.0.0 animagarchive.com
-! 0.0.0.0 anime-bingo.aikats.us
 ! 0.0.0.0 anime-skip.com
 ! 0.0.0.0 anime-stats.net
-! 0.0.0.0 anime-tourism.jp
 ! 0.0.0.0 anime.ameo.dev
-! 0.0.0.0 anime.eiga.com
 ! 0.0.0.0 anime.nexus
-! 0.0.0.0 anime.plus
 ! 0.0.0.0 anime.uniquestream.net
 ! 0.0.0.0 anime.way2movies.vip
-! 0.0.0.0 anime4i.com
 ! 0.0.0.0 anime7.download
-! 0.0.0.0 animeawards.moe
-! 0.0.0.0 animebathscenewiki.com
-! 0.0.0.0 animeco.link
-! 0.0.0.0 animecons.com
-! 0.0.0.0 animecorner.me
 ! 0.0.0.0 animecountdown.com
-! 0.0.0.0 animecube.live
-! 0.0.0.0 animedb.jp
 ! 0.0.0.0 animedex.fun
 ! 0.0.0.0 animekarmalist.com
 ! 0.0.0.0 animekhor.org
-! 0.0.0.0 animelistdiff.zerolabs.fyi
-! 0.0.0.0 animemusicquiz.com
 ! 0.0.0.0 animeonsen.xyz
 ! 0.0.0.0 animepahe.pw
-! 0.0.0.0 animeradio.de
-! 0.0.0.0 animerss.com
 ! 0.0.0.0 animesalt.cx
 ! 0.0.0.0 animeschedule.net
-! 0.0.0.0 animesongs.org
 ! 0.0.0.0 animesuge.bid
 ! 0.0.0.0 animesuge.cz
-! 0.0.0.0 animethemes.moe
 ! 0.0.0.0 animetosho.net
 ! 0.0.0.0 animetoshwu5w2kapugp6y25k3qpwicxwcll6odi2ptumvnh7ybqlfqd.onion
-! 0.0.0.0 animetudes.com
-! 0.0.0.0 animetv-jp.net
 ! 0.0.0.0 animetvplus.xyz
-! 0.0.0.0 animeuknews.net
 ! 0.0.0.0 animevilla.org
 ! 0.0.0.0 animex.one
 ! 0.0.0.0 animexin.dev
 ! 0.0.0.0 animey.to
-! 0.0.0.0 animotv.ru
 ! 0.0.0.0 animotvslash.org
-! 0.0.0.0 animusic.moe
-! 0.0.0.0 aninado.com
 ! 0.0.0.0 aninzb.moe
-! 0.0.0.0 aniplaylist.com
 ! 0.0.0.0 anipm.pk
 ! 0.0.0.0 anipm.tv
 ! 0.0.0.0 anisnatch.cz
 ! 0.0.0.0 anisnatch.site
-! 0.0.0.0 anison.fm
-! 0.0.0.0 anisongdb.com
 ! 0.0.0.0 anistream.one
-! 0.0.0.0 anitabi.cn
-! 0.0.0.0 anitools.koopz.rocks
-! 0.0.0.0 anitrendz.net
 ! 0.0.0.0 anivault.moe
 ! 0.0.0.0 anixo.cfd
 ! 0.0.0.0 anixo.live
 ! 0.0.0.0 anizone.to
-! 0.0.0.0 annas-archive.gl
 ! 0.0.0.0 anonops.com
 ! 0.0.0.0 anv.to
 ! 0.0.0.0 anything.rip
@@ -1772,35 +1196,19 @@
 ! 0.0.0.0 app.hashtagiptv.com
 ! 0.0.0.0 app.kosmi.io
 ! 0.0.0.0 arc018.stream
-! 0.0.0.0 arch.b4k.dev
-! 0.0.0.0 archive.4plebs.org
-! 0.0.0.0 archive.gamehistory.org
-! 0.0.0.0 archive.palanq.win
-! 0.0.0.0 archived.moe
-! 0.0.0.0 archiveofsins.com
 ! 0.0.0.0 arrowtv.net
 ! 0.0.0.0 arrowtv.st
 ! 0.0.0.0 article.olduse.net
-! 0.0.0.0 artwork.thekvt.eu.org
 ! 0.0.0.0 arvio.tv
-! 0.0.0.0 ascii2d.net
-! 0.0.0.0 asiadreamradio.torontocast.stream
 ! 0.0.0.0 asiaflix.in
 ! 0.0.0.0 asiaflix.net
-! 0.0.0.0 asiaflix.xyz
-! 0.0.0.0 asiamediablog.com
-! 0.0.0.0 aside-manga.news
 ! 0.0.0.0 at4klauncher.com
-! 0.0.0.0 atisket.pulsewidth.org.uk
 ! 0.0.0.0 atlantic.bz
 ! 0.0.0.0 atlas.hls.lol
-! 0.0.0.0 atsu.moe
 ! 0.0.0.0 audiovault.net
 ! 0.0.0.0 aurasports.biz
 ! 0.0.0.0 aurasports.xyz
 ! 0.0.0.0 av1core.cyou
-! 0.0.0.0 avac.moe
-! 0.0.0.0 avistaz.to
 ! 0.0.0.0 azmovies.to
 ! 0.0.0.0 azseries.org
 ! 0.0.0.0 baechusquad.download
@@ -1808,17 +1216,12 @@
 ! 0.0.0.0 baked.live
 ! 0.0.0.0 banime.top
 ! 0.0.0.0 basement.rest
-! 0.0.0.0 basic.pp.ua
 ! 0.0.0.0 basketball-video.com
 ! 0.0.0.0 basketballreplays.net
-! 0.0.0.0 batcave.biz
 ! 0.0.0.0 bechdeltest.com
-! 0.0.0.0 bendodson.com
 ! 0.0.0.0 bestsimilar.com
 ! 0.0.0.0 beta.cno.to
 ! 0.0.0.0 beta.way2movies.live
-! 0.0.0.0 betterlyrics.org
-! 0.0.0.0 bgmlist.com
 ! 0.0.0.0 bikiniflix.xyz
 ! 0.0.0.0 bilibili.tv
 ! 0.0.0.0 bingebang.club
@@ -1828,32 +1231,16 @@
 ! 0.0.0.0 bingeflix.tv
 ! 0.0.0.0 bingr.st
 ! 0.0.0.0 binsearch.info
-! 0.0.0.0 bleh.yuzu.pet
 ! 0.0.0.0 blog.decryption.net.au
-! 0.0.0.0 blog.sakugabooru.com
-! 0.0.0.0 bookplayer.app
-! 0.0.0.0 booksonic.org
-! 0.0.0.0 bookwalker.com
-! 0.0.0.0 bookwalker.jp
 ! 0.0.0.0 bowdtv.com
 ! 0.0.0.0 bstsrs.in
 ! 0.0.0.0 btorrent.xyz
-! 0.0.0.0 bunko.sumikko.info
-! 0.0.0.0 bunkoranoberanking.blog.fc2.com
-! 0.0.0.0 ca.pls
-! 0.0.0.0 cal.syoboi.jp
-! 0.0.0.0 calendar.html
 ! 0.0.0.0 candlestream.xyz
 ! 0.0.0.0 canibinge.com
 ! 0.0.0.0 catflix.mov
-! 0.0.0.0 cc.edatribe.com
 ! 0.0.0.0 cd.textfiles
 ! 0.0.0.0 channelsurfer.tv
-! 0.0.0.0 chauthanh.info
 ! 0.0.0.0 chiaki.site
-! 0.0.0.0 chiikawa.international
-! 0.0.0.0 chikianimation.com
-! 0.0.0.0 chikianimation.online
 ! 0.0.0.0 chillflix.lol
 ! 0.0.0.0 chillnight.cc
 ! 0.0.0.0 cine2am.org
@@ -1877,47 +1264,21 @@
 ! 0.0.0.0 cinetaro.to
 ! 0.0.0.0 cinetimes.org
 ! 0.0.0.0 cinetrii.com
-! 0.0.0.0 circle.ms
 ! 0.0.0.0 cli.club
 ! 0.0.0.0 clients.md
 ! 0.0.0.0 clipbox.mov
 ! 0.0.0.0 closet-picks.com
 ! 0.0.0.0 cno.to
-! 0.0.0.0 com.aimp.player
-! 0.0.0.0 com.extreamsd.usbaudioplayerpro
-! 0.0.0.0 com.flyersoft.moonreader
-! 0.0.0.0 com.maxmpz.equalizer
-! 0.0.0.0 com.pittvandewitt.wavelet
-! 0.0.0.0 com.piyush.music
-! 0.0.0.0 com.progdigy.cdisplay.free
-! 0.0.0.0 com.rookiestudio.perfectviewer
-! 0.0.0.0 com.sirin.android
 ! 0.0.0.0 com.spocky.projengmenu
-! 0.0.0.0 com.subrotokumar.kurumi
-! 0.0.0.0 comic-watch.com
-! 0.0.0.0 comic.sumikko.info
-! 0.0.0.0 comicbookplus.com
-! 0.0.0.0 comicbookreadingorders.com
-! 0.0.0.0 comicbookroundup.com
-! 0.0.0.0 comichubfree.com
-! 0.0.0.0 comics.codes
-! 0.0.0.0 comicskingdom.com
-! 0.0.0.0 comik.to
-! 0.0.0.0 comix.li
 ! 0.0.0.0 commodore.software
 ! 0.0.0.0 comvie.lol
 ! 0.0.0.0 condensedaudiocatalog.com
-! 0.0.0.0 cooljapanportal.com
-! 0.0.0.0 coolmic.me
 ! 0.0.0.0 coreflix.tv
 ! 0.0.0.0 countdown.tv
-! 0.0.0.0 covers.musichoarders.xyz
 ! 0.0.0.0 cracksurl.com
-! 0.0.0.0 crafty.moe
 ! 0.0.0.0 crichd.es
 ! 0.0.0.0 crimsonfansubs.com
 ! 0.0.0.0 cringemdb.com
-! 0.0.0.0 cyrisia.com
 ! 0.0.0.0 d3.downloadhub.tw
 ! 0.0.0.0 daddylive.app
 ! 0.0.0.0 daddylive.li
@@ -1929,24 +1290,16 @@
 ! 0.0.0.0 ddlbase.com
 ! 0.0.0.0 deaffestonlinecinema.eventive.org
 ! 0.0.0.0 deafmovie.org
-! 0.0.0.0 debrid-link.com
 ! 0.0.0.0 debridmediamanager.com
 ! 0.0.0.0 debridvault.elfhosted.com
-! 0.0.0.0 desuarchive.org
-! 0.0.0.0 digitalcomicmuseum.com
 ! 0.0.0.0 digitaldreamdoor.com
 ! 0.0.0.0 digitalfilmarchive.net
-! 0.0.0.0 digitalworldarchive.wordpress.com
 ! 0.0.0.0 diostream.cc
 ! 0.0.0.0 directory.html
 ! 0.0.0.0 dmtalkies.com
-! 0.0.0.0 docs.cal.syoboi.jp
-! 0.0.0.0 docs.squidify.org
 ! 0.0.0.0 docs.wyzie.io
 ! 0.0.0.0 donghua4k.net
 ! 0.0.0.0 donghuastream.org
-! 0.0.0.0 doujindownloader.com
-! 0.0.0.0 doujinstyle.com
 ! 0.0.0.0 download.duafile.com
 ! 0.0.0.0 dpan.tv
 ! 0.0.0.0 dramacountdown.com
@@ -1956,36 +1309,26 @@
 ! 0.0.0.0 dramahq.tv
 ! 0.0.0.0 dramanice.boo
 ! 0.0.0.0 dubmorrow.com
-! 0.0.0.0 dubolt.com
-! 0.0.0.0 due.moe
 ! 0.0.0.0 dulo.mov
 ! 0.0.0.0 dvdeez.top
-! 0.0.0.0 dynasty-scans.com
-! 0.0.0.0 e.html
 ! 0.0.0.0 easterneuropeanmovies.com
 ! 0.0.0.0 eddvault.notion.site
 ! 0.0.0.0 ee3.me
 ! 0.0.0.0 einthusan.tv
 ! 0.0.0.0 election.run
-! 0.0.0.0 en.anison.fm
-! 0.0.0.0 en.gundam-official.com
 ! 0.0.0.0 en.kinorium.com
 ! 0.0.0.0 english.html
 ! 0.0.0.0 episodehive.com
-! 0.0.0.0 erogemusicquiz.com
 ! 0.0.0.0 esp32.nontonx.com
 ! 0.0.0.0 ev01.ws
 ! 0.0.0.0 everythingmoe.com
 ! 0.0.0.0 exp.tv
 ! 0.0.0.0 ext.to
 ! 0.0.0.0 extranet.torrentbay.st
-! 0.0.0.0 extto.com
 ! 0.0.0.0 eztvx.to
-! 0.0.0.0 f-droid.org
 ! 0.0.0.0 falconstreams.st
 ! 0.0.0.0 fameboxd.com
 ! 0.0.0.0 famelack.com
-! 0.0.0.0 fancons.com
 ! 0.0.0.0 fanedit.org
 ! 0.0.0.0 fantasticsoda.com
 ! 0.0.0.0 fbstream.st
@@ -2003,7 +1346,9 @@
 ! 0.0.0.0 flickmetrix.com
 ! 0.0.0.0 flickystream.mov
 ! 0.0.0.0 flive.st
+! 0.0.0.0 flixer.cx
 ! 0.0.0.0 flixer.gd
+! 0.0.0.0 flixer.su
 ! 0.0.0.0 flixfusion.cyou
 ! 0.0.0.0 flixheaven.com
 ! 0.0.0.0 flixhouse.com
@@ -2014,10 +1359,8 @@
 ! 0.0.0.0 flystream.net
 ! 0.0.0.0 flystream.pk
 ! 0.0.0.0 fmfau.com
-! 0.0.0.0 fmstream.org
 ! 0.0.0.0 footballia.eu
 ! 0.0.0.0 footballia.net
-! 0.0.0.0 fooyin.org
 ! 0.0.0.0 forum.mobilism.org
 ! 0.0.0.0 foundfootagecritic.com
 ! 0.0.0.0 fprime.at
@@ -2030,48 +1373,30 @@
 ! 0.0.0.0 freetvz.com
 ! 0.0.0.0 fsharetv.co
 ! 0.0.0.0 full90.org
-! 0.0.0.0 fullfrontal.moe
 ! 0.0.0.0 fullmatchshows.com
 ! 0.0.0.0 fullraces.com
-! 0.0.0.0 furaba-animeseichi.blog.jp
-! 0.0.0.0 futon.wtf
 ! 0.0.0.0 gadgeteer.co.za
-! 0.0.0.0 gataket.com
-! 0.0.0.0 gensokyoradio.net
 ! 0.0.0.0 get4all.org
-! 0.0.0.0 getcomics.org
 ! 0.0.0.0 getindevice.com
-! 0.0.0.0 getlibation.com
-! 0.0.0.0 getwacup.com
 ! 0.0.0.0 ghostflix.st
 ! 0.0.0.0 ghostflix.top
-! 0.0.0.0 git.rebelonion.dev
-! 0.0.0.0 global.toptoon.com
 ! 0.0.0.0 go.aftvnews.com
-! 0.0.0.0 goplay.ml
 ! 0.0.0.0 goplay.su
 ! 0.0.0.0 gotaku.ch
 ! 0.0.0.0 gotaku.li
 ! 0.0.0.0 gotaku.to
 ! 0.0.0.0 gptsubtitler.com
-! 0.0.0.0 grids.fun
 ! 0.0.0.0 gsc.tab
-! 0.0.0.0 gttradio.com
-! 0.0.0.0 guesstheopening.com
-! 0.0.0.0 guide.encode.moe
 ! 0.0.0.0 guides.htm
 ! 0.0.0.0 guides.viren070.me
 ! 0.0.0.0 guidetv.live
 ! 0.0.0.0 gurux.sportsguru.st
-! 0.0.0.0 halcyonrealms.com
-! 0.0.0.0 hardcover.app
-! 0.0.0.0 harmony.pulsewidth.org.uk
 ! 0.0.0.0 hayase.watch
 ! 0.0.0.0 hdclump.com
 ! 0.0.0.0 hdencode.org
 ! 0.0.0.0 hdhub4u.fr
+! 0.0.0.0 hdplay4u.tv
 ! 0.0.0.0 hdtoday.com.tr
-! 0.0.0.0 henshingrid.blogspot.com
 ! 0.0.0.0 hexa.su
 ! 0.0.0.0 hi10anime.com
 ! 0.0.0.0 hianime.help
@@ -2081,76 +1406,48 @@
 ! 0.0.0.0 hkmdb.com
 ! 0.0.0.0 hollymoviehd.cc
 ! 0.0.0.0 holodex.net
-! 0.0.0.0 home.html
-! 0.0.0.0 home.php
 ! 0.0.0.0 hoofoot.net
 ! 0.0.0.0 huh.xdmovies.wtf
 ! 0.0.0.0 huhu.to
 ! 0.0.0.0 hydrahd.app
 ! 0.0.0.0 hydrahd.com
 ! 0.0.0.0 hydrahd.info
-! 0.0.0.0 i.wotaku.wiki
 ! 0.0.0.0 iamscum.wordpress.com
 ! 0.0.0.0 igmdb.com
 ! 0.0.0.0 igotaku.to
-! 0.0.0.0 iklone.org
-! 0.0.0.0 in.krosbits.musicolet
-! 0.0.0.0 inazuma.rl404.com
-! 0.0.0.0 index.cgi
 ! 0.0.0.0 index.fansubcar.tel
 ! 0.0.0.0 index.html
-! 0.0.0.0 index.jsp
 ! 0.0.0.0 index.php
 ! 0.0.0.0 indexsubtitle.cc
 ! 0.0.0.0 indiancine.ma
-! 0.0.0.0 interviewfor.red
-! 0.0.0.0 introduction.html
 ! 0.0.0.0 iptv-player.me
 ! 0.0.0.0 iptv-web.app
 ! 0.0.0.0 iptv.community
 ! 0.0.0.0 iptv.surf
 ! 0.0.0.0 iptvplayer.stream
-! 0.0.0.0 iqdb.org
 ! 0.0.0.0 itasha.live
 ! 0.0.0.0 iteraplay.com
 ! 0.0.0.0 japanesetorrents.wordpress.com
-! 0.0.0.0 japanradio.de
-! 0.0.0.0 jcionx.dev
-! 0.0.0.0 jefusion.blogspot.com
 ! 0.0.0.0 jjba.lol
 ! 0.0.0.0 jjba.site
-! 0.0.0.0 jpfiles.net
-! 0.0.0.0 jpop.si
-! 0.0.0.0 jpopsuki-stream.pls
-! 0.0.0.0 jpopsuki.fm
-! 0.0.0.0 jukebox.today
 ! 0.0.0.0 justanime.to
 ! 0.0.0.0 justindex.cc
 ! 0.0.0.0 justsubtitles.com
 ! 0.0.0.0 kaa.lt
 ! 0.0.0.0 kaizoku.site
 ! 0.0.0.0 kaptain.stream
-! 0.0.0.0 kara.moe
 ! 0.0.0.0 katzddl.net
 ! 0.0.0.0 kawaiianime.cc
 ! 0.0.0.0 kayoanime.com
-! 0.0.0.0 kazemakase.wjg.jp
 ! 0.0.0.0 kcnawatch.us
 ! 0.0.0.0 kdesa.app
 ! 0.0.0.0 kdesa.stream
-! 0.0.0.0 ketto.com
-! 0.0.0.0 keyframe-staff-list.com
-! 0.0.0.0 keygenmusic.tk
-! 0.0.0.0 kibo.fm
-! 0.0.0.0 kid3.kde.org
 ! 0.0.0.0 kids-in-mind.com
 ! 0.0.0.0 kimoitv.com
-! 0.0.0.0 kindlemodding.org
 ! 0.0.0.0 kinohd.app
 ! 0.0.0.0 kissasian.com.gr
 ! 0.0.0.0 kissbae.com
 ! 0.0.0.0 kisskh.club
-! 0.0.0.0 kisskh.co
 ! 0.0.0.0 kisskh.dk
 ! 0.0.0.0 kisskh.id
 ! 0.0.0.0 kisskh.is
@@ -2158,7 +1455,6 @@
 ! 0.0.0.0 kissneo.co
 ! 0.0.0.0 kitsunekko.net
 ! 0.0.0.0 kmmovies.shop
-! 0.0.0.0 kmworks.date
 ! 0.0.0.0 kodasusaka.com
 ! 0.0.0.0 koddo.to
 ! 0.0.0.0 kofi.mov
@@ -2169,46 +1465,29 @@
 ! 0.0.0.0 koryo.tv
 ! 0.0.0.0 kotoplay.to
 ! 0.0.0.0 kototv.to
-! 0.0.0.0 krdl.moe
 ! 0.0.0.0 kuroiru.co
 ! 0.0.0.0 kuroko.cc
-! 0.0.0.0 kurotoshiro.dev
-! 0.0.0.0 kurozora.app
 ! 0.0.0.0 kyren.moe
-! 0.0.0.0 lama.watch
-! 0.0.0.0 last.timer
-! 0.0.0.0 lastfmstats.com
 ! 0.0.0.0 lemovie.site
-! 0.0.0.0 letsanime.blogspot.com
-! 0.0.0.0 libgen.li
 ! 0.0.0.0 lightcone.org
 ! 0.0.0.0 lightflix.app
-! 0.0.0.0 limusic.app
-! 0.0.0.0 listen-to-euterpe.eu
-! 0.0.0.0 listen.moe
-! 0.0.0.0 lists.fun
 ! 0.0.0.0 livelive24.com
 ! 0.0.0.0 livelive24.st
 ! 0.0.0.0 livepush.io
 ! 0.0.0.0 livetv.sx
 ! 0.0.0.0 livextv.hybrows.workers.dev
 ! 0.0.0.0 lmanime.com
-! 0.0.0.0 lnori.com
 ! 0.0.0.0 log.rlsbb.ru
-! 0.0.0.0 logs.musichoarders.xyz
 ! 0.0.0.0 lookmovie0.to
 ! 0.0.0.0 lookmovie2.la
 ! 0.0.0.0 lookmovie2.to
 ! 0.0.0.0 lookmovie4.to
 ! 0.0.0.0 lookmovie5.to
 ! 0.0.0.0 lookmovie6.to
-! 0.0.0.0 lrclib.net
 ! 0.0.0.0 lrepacks.net
-! 0.0.0.0 lucida.to
 ! 0.0.0.0 luciferdonghua.in
 ! 0.0.0.0 lumotv.co.uk
 ! 0.0.0.0 lunarx.to
-! 0.0.0.0 m-p.sakura.ne.jp
 ! 0.0.0.0 m-zone.cc
 ! 0.0.0.0 m-zone.org
 ! 0.0.0.0 m2box.org
@@ -2216,69 +1495,29 @@
 ! 0.0.0.0 m3u4u.com
 ! 0.0.0.0 m4uhd.vip
 ! 0.0.0.0 main.jart
-! 0.0.0.0 main.mp
 ! 0.0.0.0 mainportal66.com
-! 0.0.0.0 malscraper.azurewebsites.net
-! 0.0.0.0 malsync.moe
-! 0.0.0.0 malupdaterosx.moe
-! 0.0.0.0 manba.co.jp
-! 0.0.0.0 manga-bookshelf.com
-! 0.0.0.0 manga.madokami.al
-! 0.0.0.0 manga.properties
-! 0.0.0.0 manga.tumeo.space
-! 0.0.0.0 mangabaka.org
-! 0.0.0.0 mangaball.net
-! 0.0.0.0 mangabookshelf.com
-! 0.0.0.0 mangacodex.com
-! 0.0.0.0 mangadot.net
-! 0.0.0.0 mangadot.to
-! 0.0.0.0 mangafire.to
-! 0.0.0.0 mangafonts.carrd.co
-! 0.0.0.0 mangahub.io
-! 0.0.0.0 mangak.io
-! 0.0.0.0 mangakatana.com
-! 0.0.0.0 mangaplaza.com
-! 0.0.0.0 mangaseek.net
-! 0.0.0.0 mangavyvy.com
-! 0.0.0.0 mangavyvy.net
-! 0.0.0.0 mannavi.net
-! 0.0.0.0 manta.net
 ! 0.0.0.0 mapple.fun
-! 0.0.0.0 martinbarker.me
-! 0.0.0.0 marvelguides.com
-! 0.0.0.0 marvelreading.com
 ! 0.0.0.0 matchora.st
 ! 0.0.0.0 max-rls.com
 ! 0.0.0.0 mdblist.com
-! 0.0.0.0 me.timschneeberger.jdsp
 ! 0.0.0.0 medeberiya.net
+! 0.0.0.0 media.tung.download
 ! 0.0.0.0 mediafiretrend.com
 ! 0.0.0.0 mega.archive
 ! 0.0.0.0 meguanime.com
 ! 0.0.0.0 meowly.qzz.io
 ! 0.0.0.0 meowtv.ru
-! 0.0.0.0 meramifan.wordpress.com
 ! 0.0.0.0 merlinwz.com
-! 0.0.0.0 metrolist.meowery.eu
-! 0.0.0.0 metron.cloud
 ! 0.0.0.0 mgdb.himitsukichi.com
-! 0.0.0.0 michaelsapps.dk
 ! 0.0.0.0 midloop.net
-! 0.0.0.0 mightyavengers.net
 ! 0.0.0.0 mikeyguinness.com
-! 0.0.0.0 mikudb.moe
 ! 0.0.0.0 mikuinv.apicalshark.dedyn.io
 ! 0.0.0.0 milkbox.fyi
-! 0.0.0.0 milyom.media
-! 0.0.0.0 mindmine.audiobook
 ! 0.0.0.0 mirrors.futx.fs.kg
 ! 0.0.0.0 mirrors.st
 ! 0.0.0.0 miru.js.org
 ! 0.0.0.0 miruro.cx
 ! 0.0.0.0 miruro.to
-! 0.0.0.0 misterdonghua.com
-! 0.0.0.0 mitsukeru.timschneeberger.me
-! 0.0.0.0 mixmoose.com
 ! 0.0.0.0 mizuki.to
 ! 0.0.0.0 mkissa.to
 ! 0.0.0.0 mkvbase.site
@@ -2289,13 +1528,11 @@
 ! 0.0.0.0 moanatv.live
 ! 0.0.0.0 mobilism-ranks.md
 ! 0.0.0.0 modlist.in
-! 0.0.0.0 moe.emi.aluminium
 ! 0.0.0.0 moonflix.com
 ! 0.0.0.0 moonflix.website
-! 0.0.0.0 moriyashrine.org
-! 0.0.0.0 morphinlegacy.com
 ! 0.0.0.0 motomundo.net
 ! 0.0.0.0 moum.top
+! 0.0.0.0 movi47.site
 ! 0.0.0.0 movie-home.html
 ! 0.0.0.0 movie-web-sources.md
 ! 0.0.0.0 moviebite.org
@@ -2310,64 +1547,41 @@
 ! 0.0.0.0 moviepire.ru
 ! 0.0.0.0 movieplex.online
 ! 0.0.0.0 moviepooper.com
-! 0.0.0.0 movies.php
 ! 0.0.0.0 moviescenemap.com
 ! 0.0.0.0 moviescountdown.com
 ! 0.0.0.0 moviesfoundonline.com
 ! 0.0.0.0 moviesnipipay.me
 ! 0.0.0.0 movy.fyi
 ! 0.0.0.0 msft-store.tplant.com.au
-! 0.0.0.0 mugen.karaokes.moe
-! 0.0.0.0 multiending.carrd.co
 ! 0.0.0.0 multishows.top
-! 0.0.0.0 musicalyst.com
-! 0.0.0.0 musichoarders.xyz
-! 0.0.0.0 musicorumapp.com
-! 0.0.0.0 my9games.com
 ! 0.0.0.0 myasiantv.com.bz
-! 0.0.0.0 mycomix.info
-! 0.0.0.0 mydublist.com
 ! 0.0.0.0 myrunningman.com
-! 0.0.0.0 namu.wiki
-! 0.0.0.0 narjomusic.com
-! 0.0.0.0 naruldonghua.com
-! 0.0.0.0 navic.app
 ! 0.0.0.0 nbamonster.com
 ! 0.0.0.0 nekobt.to
 ! 0.0.0.0 nekowatch.xyz
-! 0.0.0.0 neoapo.com
 ! 0.0.0.0 nepu.app
 ! 0.0.0.0 nepu.io
 ! 0.0.0.0 nepu.is
-! 0.0.0.0 net.yumicoradio.android
 ! 0.0.0.0 netnaija.film
 ! 0.0.0.0 netplayz.icu
 ! 0.0.0.0 netshows.xyz
 ! 0.0.0.0 netsplit.de
 ! 0.0.0.0 new.katmoviehd.top
-! 0.0.0.0 news.animenomics.com
-! 0.0.0.0 news.tokunation.com
-! 0.0.0.0 news.xml
-! 0.0.0.0 newstream.html
 ! 0.0.0.0 nexa.mov
 ! 0.0.0.0 nfl-replays.com
 ! 0.0.0.0 nfl-video.com
 ! 0.0.0.0 nibl.co.uk
-! 0.0.0.0 nipponsei.minglong.org
 ! 0.0.0.0 nmovies.cc
 ! 0.0.0.0 nocturne.rip
 ! 0.0.0.0 nomorflix.cc
 ! 0.0.0.0 nomorflix.com
-! 0.0.0.0 note.com
 ! 0.0.0.0 notebin.de
 ! 0.0.0.0 nothing-to-watch.port80.ch
 ! 0.0.0.0 notscare.me
 ! 0.0.0.0 novahd.cc
 ! 0.0.0.0 novamovie.net
 ! 0.0.0.0 novanon.net
-! 0.0.0.0 novel.sumikko.info
 ! 0.0.0.0 noxx.gg
-! 0.0.0.0 nsk.sh
 ! 0.0.0.0 ntv.cx
 ! 0.0.0.0 ntv.st
 ! 0.0.0.0 ntvs.cx
@@ -2386,47 +1600,30 @@
 ! 0.0.0.0 nzbking.com
 ! 0.0.0.0 nzbplanet.net
 ! 0.0.0.0 nzbstars.com
-! 0.0.0.0 oceanveil.net
 ! 0.0.0.0 odcrawler.xyz
-! 0.0.0.0 odesli.co
 ! 0.0.0.0 officialmoviebox.com
 ! 0.0.0.0 offside.st
 ! 0.0.0.0 oha.to
 ! 0.0.0.0 olamovies.dad
 ! 0.0.0.0 old.way2movies.vip
-! 0.0.0.0 oldcomicsworld.blogspot.com
-! 0.0.0.0 oldgamemags.tumblr.com
 ! 0.0.0.0 olympiclive.me
 ! 0.0.0.0 omega.gg
 ! 0.0.0.0 ondemand.st
-! 0.0.0.0 one.plaza.nightwaveplaza
-! 0.0.0.0 onepace.co
-! 0.0.0.0 onepace.net
-! 0.0.0.0 onepiecetracklist.com
-! 0.0.0.0 onetouchtv.xyz
 ! 0.0.0.0 onhockey.tv
 ! 0.0.0.0 onionplay.ae
-! 0.0.0.0 onisaga.com
-! 0.0.0.0 open-slum.org
-! 0.0.0.0 openscrobbler.com
 ! 0.0.0.0 opensourcealternative.to
-! 0.0.0.0 org.readera
 ! 0.0.0.0 orga.cat
 ! 0.0.0.0 orionoid.com
-! 0.0.0.0 osanime.com
 ! 0.0.0.0 oss.gallery
 ! 0.0.0.0 osssoftware.org
 ! 0.0.0.0 osvault.weebly.com
-! 0.0.0.0 otakucalendar.com
 ! 0.0.0.0 otcs.minuspoint.com
 ! 0.0.0.0 overtakefans.com
 ! 0.0.0.0 pahe.ink
 ! 0.0.0.0 pahenime.com
-! 0.0.0.0 palanq.win
 ! 0.0.0.0 partitioned-cookies.md
 ! 0.0.0.0 paste.to
 ! 0.0.0.0 pawflix.foo.ng
-! 0.0.0.0 phate.io
 ! 0.0.0.0 phi-phenomenon.org
 ! 0.0.0.0 phland.org
 ! 0.0.0.0 phonofilm.cc
@@ -2436,18 +1633,12 @@
 ! 0.0.0.0 pitsport.st
 ! 0.0.0.0 pixeldrain-bypass.gamedrive.org
 ! 0.0.0.0 pixeldrain.md
-! 0.0.0.0 plappa.me
 ! 0.0.0.0 play4u.org
 ! 0.0.0.0 playlists.at
-! 0.0.0.0 plaza.one
-! 0.0.0.0 plezy.app
-! 0.0.0.0 plugin.audio.subsonic
 ! 0.0.0.0 plyx.cc
-! 0.0.0.0 pop.dnslc.net
 ! 0.0.0.0 popcornflix.com
 ! 0.0.0.0 popcornmovies.st
 ! 0.0.0.0 portableappz.blogspot.com
-! 0.0.0.0 portal.circle.ms
 ! 0.0.0.0 portapps.io
 ! 0.0.0.0 powder.media
 ! 0.0.0.0 ppv.bi
@@ -2467,30 +1658,14 @@
 ! 0.0.0.0 psarips.is
 ! 0.0.0.0 pstream.site
 ! 0.0.0.0 psychodownloads.com
-! 0.0.0.0 pulsedmedia.com
 ! 0.0.0.0 pwrestling.com
 ! 0.0.0.0 q62flix.ws
-! 0.0.0.0 quicksandscans.wordpress.com
-! 0.0.0.0 quiz.animesongs.org
 ! 0.0.0.0 quiz.wyzie.io
-! 0.0.0.0 r-a-d.io
 ! 0.0.0.0 racinglap.net
-! 0.0.0.0 radio-anime24.pls
-! 0.0.0.0 radio.animenexus.net
-! 0.0.0.0 radio.nogi46.me
-! 0.0.0.0 rainwave.cc
-! 0.0.0.0 randime.moe
-! 0.0.0.0 random-song.com
-! 0.0.0.0 randomanga.wordpress.com
-! 0.0.0.0 ranobe-mori.net
-! 0.0.0.0 ranobedb.org
-! 0.0.0.0 ranobes.top
-! 0.0.0.0 rapidgators.net
 ! 0.0.0.0 rar.to
 ! 0.0.0.0 rarefilmm.com
 ! 0.0.0.0 ravencentri.cc
 ! 0.0.0.0 react.tv
-! 0.0.0.0 readcomicsonline.ru
 ! 0.0.0.0 readme.en.md
 ! 0.0.0.0 real-debrid.com
 ! 0.0.0.0 realfight.top
@@ -2499,7 +1674,6 @@
 ! 0.0.0.0 reanime.wtf
 ! 0.0.0.0 redflix.ac
 ! 0.0.0.0 redflix.fans
-! 0.0.0.0 redsquirrel87.com
 ! 0.0.0.0 reedstreams.link
 ! 0.0.0.0 reedstreams.pk
 ! 0.0.0.0 reedstreams.st
@@ -2508,12 +1682,9 @@
 ! 0.0.0.0 reelix.ac
 ! 0.0.0.0 reindex.to
 ! 0.0.0.0 relatedanime.com
-! 0.0.0.0 releasefeed.elomatreb.eu
 ! 0.0.0.0 releasehive.com
 ! 0.0.0.0 replay.nontonx.com
 ! 0.0.0.0 restatus.me
-! 0.0.0.0 retroanimechris.blogspot.com
-! 0.0.0.0 retroblast.tv
 ! 0.0.0.0 retroflix.org
 ! 0.0.0.0 retroshare.cc
 ! 0.0.0.0 retrostrange.com
@@ -2532,31 +1703,22 @@
 ! 0.0.0.0 rlsxtvt.icu
 ! 0.0.0.0 rmz.cr
 ! 0.0.0.0 rmzmirrors.com
-! 0.0.0.0 rokugajigoku.sakura.ne.jp
 ! 0.0.0.0 roxiestreams.biz
 ! 0.0.0.0 roxiestreams.cc
 ! 0.0.0.0 roxiestreams.info
 ! 0.0.0.0 roxiestreams.su
-! 0.0.0.0 rss.php
-! 0.0.0.0 rss.xml
 ! 0.0.0.0 rstream.app
 ! 0.0.0.0 rugby24.net
 ! 0.0.0.0 russianfilmhub.com
 ! 0.0.0.0 rutracker.org
 ! 0.0.0.0 rutube.ru
-! 0.0.0.0 saavn.odskyler.com
 ! 0.0.0.0 sakusaku.to
-! 0.0.0.0 sambl.lioncat6.com
 ! 0.0.0.0 sanet-critical.md
 ! 0.0.0.0 sanet.lc
 ! 0.0.0.0 sanet.sb
 ! 0.0.0.0 sanet.st
 ! 0.0.0.0 sanet.ws
 ! 0.0.0.0 sastatus.com
-! 0.0.0.0 saucenao.com
-! 0.0.0.0 sbystream.com
-! 0.0.0.0 scatter.fm
-! 0.0.0.0 scatterfm.markhansen.co.nz
 ! 0.0.0.0 scenelist.org
 ! 0.0.0.0 schedule.html
 ! 0.0.0.0 scnlog.me
@@ -2571,54 +1733,34 @@
 ! 0.0.0.0 search.extto.com
 ! 0.0.0.0 search.php
 ! 0.0.0.0 search.streamcheck.pro
-! 0.0.0.0 seed.musichoarders.xyz
-! 0.0.0.0 sekai.rl404.com
 ! 0.0.0.0 seriesgraph.com
 ! 0.0.0.0 seriesvault.org
 ! 0.0.0.0 seriesvault.win
-! 0.0.0.0 server.elsci.one
-! 0.0.0.0 server.elscione.com
 ! 0.0.0.0 sharebb.me
-! 0.0.0.0 shimeken.com
-! 0.0.0.0 shmuplations.com
-! 0.0.0.0 shokoanime.com
 ! 0.0.0.0 shonen.to
-! 0.0.0.0 shosekiranking.blog.fc2.com
 ! 0.0.0.0 shotonwhat.com
 ! 0.0.0.0 showrss.info
 ! 0.0.0.0 shrooms.llc
 ! 0.0.0.0 shuttletv.me
 ! 0.0.0.0 shuttletv.pk
 ! 0.0.0.0 signonscreen.com
-! 0.0.0.0 silentaperture.gitlab.io
 ! 0.0.0.0 sinya.st
 ! 0.0.0.0 siptv.eu
-! 0.0.0.0 skiley.net
-! 0.0.0.0 skip-and-loafer.mikeblocky.com
 ! 0.0.0.0 skystream.site
 ! 0.0.0.0 sleepy.lat
-! 0.0.0.0 slow.pics
 ! 0.0.0.0 smacke.net
 ! 0.0.0.0 smashystream.xyz
-! 0.0.0.0 smoores.gitlab.io
 ! 0.0.0.0 snugtv.one
 ! 0.0.0.0 soccerfull.net
 ! 0.0.0.0 soft.ac
 ! 0.0.0.0 soft98.ir
 ! 0.0.0.0 softarchive.download
 ! 0.0.0.0 softarchive.is
-! 0.0.0.0 some-guy.org
-! 0.0.0.0 song-bottle.app
-! 0.0.0.0 songle.jp
-! 0.0.0.0 songstats.com
-! 0.0.0.0 soniczone.net
 ! 0.0.0.0 sotproxy.ext.io
-! 0.0.0.0 soundbound.app
 ! 0.0.0.0 sozo.azamov.me
 ! 0.0.0.0 space.olamovies.dad
 ! 0.0.0.0 spacedom.live
 ! 0.0.0.0 spelunkr.tv
-! 0.0.0.0 spin.moe
 ! 0.0.0.0 sportarr.net
 ! 0.0.0.0 sportontv.stream
 ! 0.0.0.0 sports4u.st
@@ -2627,17 +1769,11 @@
 ! 0.0.0.0 sportsurges.st
 ! 0.0.0.0 srstop.link
 ! 0.0.0.0 ssrmovies.blue
-! 0.0.0.0 staff.iklone.org
-! 0.0.0.0 staging.ranobe.app
-! 0.0.0.0 static.sneedex.moe
 ! 0.0.0.0 status.banime.top
 ! 0.0.0.0 status.miruro.com
 ! 0.0.0.0 status.streamea.st
-! 0.0.0.0 status.stremio-status.com
 ! 0.0.0.0 stellar.rip
-! 0.0.0.0 store.mangamavericks.com
 ! 0.0.0.0 store.rg
-! 0.0.0.0 stream.gensokyoradio.net
 ! 0.0.0.0 streamcorner.cloud
 ! 0.0.0.0 streamcorner.foo
 ! 0.0.0.0 streamcorner.fun
@@ -2666,8 +1802,6 @@
 ! 0.0.0.0 sub-scene.com
 ! 0.0.0.0 sub.wyzie.io
 ! 0.0.0.0 subconverter.com
-! 0.0.0.0 sublimemusic.app
-! 0.0.0.0 submarinerapp.com
 ! 0.0.0.0 subshifter.bitsnbites.eu
 ! 0.0.0.0 subsl.top
 ! 0.0.0.0 subslikescript.com
@@ -2678,19 +1812,14 @@
 ! 0.0.0.0 subtitlist.com
 ! 0.0.0.0 subzero.pw
 ! 0.0.0.0 suggestream.com
-! 0.0.0.0 sugoi.gitbook.io
 ! 0.0.0.0 supernova.to
 ! 0.0.0.0 sushi.net
-! 0.0.0.0 suwatte.app
 ! 0.0.0.0 sv-archive.surge.sh
 ! 0.0.0.0 svstream.cc
 ! 0.0.0.0 sweetfox.app
 ! 0.0.0.0 sweetfox.st
 ! 0.0.0.0 sync.coconono.org
 ! 0.0.0.0 syncler.net
-! 0.0.0.0 synthv.me
-! 0.0.0.0 tachiyomiaz.apk
-! 0.0.0.0 tagger.site
 ! 0.0.0.0 taiga.moe
 ! 0.0.0.0 taizen.moe
 ! 0.0.0.0 take2tv.org
@@ -2699,21 +1828,16 @@
 ! 0.0.0.0 taroflix.net
 ! 0.0.0.0 tatakai.app
 ! 0.0.0.0 tatakai.me
-! 0.0.0.0 tauonmusicbox.rocks
 ! 0.0.0.0 taylor.fyi
 ! 0.0.0.0 terabox.hnn.workers.dev
 ! 0.0.0.0 terafetch.com
 ! 0.0.0.0 tfpdl.se
 ! 0.0.0.0 tfpdl.to
-! 0.0.0.0 thebarchive.com
 ! 0.0.0.0 thecriterioncloset.com
 ! 0.0.0.0 thedaddy.li
 ! 0.0.0.0 thedigitaltheater.com
 ! 0.0.0.0 theindex.moe
 ! 0.0.0.0 theintrodb.org
-! 0.0.0.0 thejadednetwork.com
-! 0.0.0.0 thelongbox.net
-! 0.0.0.0 themes.moe
 ! 0.0.0.0 themoviespoiler.com
 ! 0.0.0.0 thenkiri.com
 ! 0.0.0.0 thepiratebay.org
@@ -2723,43 +1847,25 @@
 ! 0.0.0.0 thewiki.moe
 ! 0.0.0.0 theyshootzombies.com
 ! 0.0.0.0 thugtv.cc
-! 0.0.0.0 thwiki.cc
-! 0.0.0.0 tidal.odskyler.com
 ! 0.0.0.0 tiii.me
 ! 0.0.0.0 tim-streams.com
-! 0.0.0.0 timeldred.com
-! 0.0.0.0 times.abema.tv
 ! 0.0.0.0 timesoccertv.com
 ! 0.0.0.0 timstreams.co.rw
 ! 0.0.0.0 tivimate.com
 ! 0.0.0.0 tiz-cycling.tv
 ! 0.0.0.0 tizentube.app
-! 0.0.0.0 tlmc.pf-n.co
-! 0.0.0.0 tmkk.undo.jp
 ! 0.0.0.0 toflix.co
-! 0.0.0.0 tokusatsu-fc.jp
-! 0.0.0.0 tokusatsunetwork.com
-! 0.0.0.0 tokyo-tosho.net
-! 0.0.0.0 tokyodross.blogspot.com
-! 0.0.0.0 tokyoinsider.com
 ! 0.0.0.0 tom-moroney.com
-! 0.0.0.0 tomeko.net
 ! 0.0.0.0 tonitrus.live
 ! 0.0.0.0 tonitrus.online
 ! 0.0.0.0 tonitrus.site
 ! 0.0.0.0 tonitrus.stream
 ! 0.0.0.0 tonkacine.watch
-! 0.0.0.0 toomics.com
-! 0.0.0.0 toonamisquad.com
-! 0.0.0.0 toonkotsu.com
 ! 0.0.0.0 topsrs.day
-! 0.0.0.0 topsters.org
 ! 0.0.0.0 torbox.app
 ! 0.0.0.0 torlink.bairon.dev
 ! 0.0.0.0 torrentsurf.to
 ! 0.0.0.0 totalsport-ek.st
-! 0.0.0.0 touhou.kuukunen.net
-! 0.0.0.0 touhoudb.com
 ! 0.0.0.0 trace.moe
 ! 0.0.0.0 trailerpunk.com
 ! 0.0.0.0 transcripts.foreverdreaming.org
@@ -2769,11 +1875,8 @@
 ! 0.0.0.0 treasure-maps.com
 ! 0.0.0.0 tria.ge
 ! 0.0.0.0 troypoint.com
-! 0.0.0.0 trueharem.carrd.co
-! 0.0.0.0 tsquareplaza.blogspot.com
 ! 0.0.0.0 tsukihime.org
 ! 0.0.0.0 tsukuyomi.tv
-! 0.0.0.0 tundra.moe
 ! 0.0.0.0 tv.html
 ! 0.0.0.0 tv.jest
 ! 0.0.0.0 tv.jest.one
@@ -2787,22 +1890,13 @@
 ! 0.0.0.0 tvshows.ac
 ! 0.0.0.0 tvshows4mobile.org
 ! 0.0.0.0 twcclassics.com
-! 0.0.0.0 typer.hayasaku.fr
 ! 0.0.0.0 typetype.video
 ! 0.0.0.0 ubu.com
-! 0.0.0.0 ultra.cc
-! 0.0.0.0 ultrasonic.gitlab.io
-! 0.0.0.0 uncannyxmen.net
 ! 0.0.0.0 unogs.com
 ! 0.0.0.0 unpackerr.zip
 ! 0.0.0.0 up-next.dontwanttos.top
-! 0.0.0.0 upcomingcons.com
 ! 0.0.0.0 uptime.ibbylabs.dev
-! 0.0.0.0 urajp.se
 ! 0.0.0.0 usenet.rexum.space
-! 0.0.0.0 utaite-key.info
-! 0.0.0.0 utaitedb.net
-! 0.0.0.0 utaten.com
 ! 0.0.0.0 v2.sportsurge.net
 ! 0.0.0.0 v2.streameast.ga
 ! 0.0.0.0 v5.gostreameast.link
@@ -2810,11 +1904,6 @@
 ! 0.0.0.0 vaughn.live
 ! 0.0.0.0 vaultplayer.co.uk
 ! 0.0.0.0 vavoo.to
-! 0.0.0.0 vgm.hcs64.com
-! 0.0.0.0 vgm.impulseinformatica.com.br
-! 0.0.0.0 vgmdb.net
-! 0.0.0.0 vgmrips.net
-! 0.0.0.0 vgmusic.com
 ! 0.0.0.0 videa.hu
 ! 0.0.0.0 videodictionary.kwebpia.net
 ! 0.0.0.0 vidflix.live
@@ -2824,13 +1913,9 @@
 ! 0.0.0.0 virgil.samidy.com
 ! 0.0.0.0 vivarium.cx
 ! 0.0.0.0 vivarium.st
-! 0.0.0.0 vk.ru
 ! 0.0.0.0 vknext.net
 ! 0.0.0.0 vkvideo.ru
-! 0.0.0.0 vocadb.net
-! 0.0.0.0 vocaloid.radioca.st
 ! 0.0.0.0 vole.wtf
-! 0.0.0.0 vrx.piro.moe
 ! 0.0.0.0 vuflix.co
 ! 0.0.0.0 vumeto.live
 ! 0.0.0.0 vyla.cc
@@ -2838,7 +1923,6 @@
 ! 0.0.0.0 vysetv.cc
 ! 0.0.0.0 warezload.net
 ! 0.0.0.0 warezomen.com
-! 0.0.0.0 warosu.org
 ! 0.0.0.0 watch-tvseries.net
 ! 0.0.0.0 watch-wrestling.eu
 ! 0.0.0.0 watch.cinewave.qzz.io
@@ -2864,8 +1948,6 @@
 ! 0.0.0.0 way2movies.vip
 ! 0.0.0.0 web.nxsha.app
 ! 0.0.0.0 web.watchargo.com
-! 0.0.0.0 webcomicsapp.com
-! 0.0.0.0 weebcentral.com
 ! 0.0.0.0 weebtube.cc
 ! 0.0.0.0 wetrakr.com
 ! 0.0.0.0 whatsatmovie.com
@@ -2877,9 +1959,7 @@
 ! 0.0.0.0 wiki.d-addicts.com
 ! 0.0.0.0 wiki.hayase.watch
 ! 0.0.0.0 wiki.servarr.com
-! 0.0.0.0 wikizilla.org
 ! 0.0.0.0 willowmovies.com
-! 0.0.0.0 witchculttranslation.com
 ! 0.0.0.0 withsubtitles.com
 ! 0.0.0.0 wiztorrent.com
 ! 0.0.0.0 wjungle.net
@@ -2887,7 +1967,6 @@
 ! 0.0.0.0 worldnews24.tv
 ! 0.0.0.0 worldscinema.org
 ! 0.0.0.0 wotaku.wiki
-! 0.0.0.0 wowtopix.com
 ! 0.0.0.0 ww1.goojara.to
 ! 0.0.0.0 ww1.yesmovies.ag
 ! 0.0.0.0 www.1tube.org
@@ -2896,143 +1975,76 @@
 ! 0.0.0.0 www.adit-hd.com
 ! 0.0.0.0 www.aftvnews.com
 ! 0.0.0.0 www.ageratingjuju.com
-! 0.0.0.0 www.aimp.ru
-! 0.0.0.0 www.akaboo.jp
-! 0.0.0.0 www.akross.ru
-! 0.0.0.0 www.alienbooks.com
-! 0.0.0.0 www.allcinema.net
 ! 0.0.0.0 www.allthebestfights.com
-! 0.0.0.0 www.amvhell.com
 ! 0.0.0.0 www.androidtv-guide.com
-! 0.0.0.0 www.anianimals.moe
-! 0.0.0.0 www.animatetimes.com
 ! 0.0.0.0 www.anime-sharing.com
 ! 0.0.0.0 www.anime2enjoy.com
 ! 0.0.0.0 www.animecharactersdatabase.com
 ! 0.0.0.0 www.animechiby.com
 ! 0.0.0.0 www.animefillerguide.com
 ! 0.0.0.0 www.animefillerlist.com
-! 0.0.0.0 www.animeguess.moe
-! 0.0.0.0 www.animeherald.com
-! 0.0.0.0 www.animemusicvideos.org
-! 0.0.0.0 www.animenano.com
-! 0.0.0.0 www.animenexus.net
 ! 0.0.0.0 www.animeout.xyz
 ! 0.0.0.0 www.animeparadise.moe
-! 0.0.0.0 www.animeradio.de
-! 0.0.0.0 www.animerdle.com
-! 0.0.0.0 www.animesonglyrics.com
-! 0.0.0.0 www.animotvslash.org
-! 0.0.0.0 www.animu.moe
 ! 0.0.0.0 www.anirena.com
-! 0.0.0.0 www.anisil.com
-! 0.0.0.0 www.anniversaryjump.com
-! 0.0.0.0 www.arcod.xyz
 ! 0.0.0.0 www.atlasofwonders.com
 ! 0.0.0.0 www.atomcentral.com
 ! 0.0.0.0 www.aurorascreen.mov
 ! 0.0.0.0 www.aurorascreen.org
 ! 0.0.0.0 www.b98.tv
 ! 0.0.0.0 www.backwhentv.com
-! 0.0.0.0 www.baka-tsuki.org
-! 0.0.0.0 www.behindthemanga.com
 ! 0.0.0.0 www.best-moviez.ws
 ! 0.0.0.0 www.bingeclock.com
 ! 0.0.0.0 www.bintv.app
 ! 0.0.0.0 www.brokensilenze.net
-! 0.0.0.0 www.bumpworthy.com
 ! 0.0.0.0 www.byutv.org
 ! 0.0.0.0 www.cagematch.net
 ! 0.0.0.0 www.cclm.cl
-! 0.0.0.0 www.cdisplayex.com
-! 0.0.0.0 www.chil-chil.net
-! 0.0.0.0 www.chosic.com
 ! 0.0.0.0 www.cinezo.st
 ! 0.0.0.0 www.classreal.com
-! 0.0.0.0 www.comicbookherald.com
-! 0.0.0.0 www.comicbooktreasury.com
-! 0.0.0.0 www.comichron.com
-! 0.0.0.0 www.comiket.co.jp
-! 0.0.0.0 www.comitia.co.jp
-! 0.0.0.0 www.continuityguide.net
-! 0.0.0.0 www.crossinfworld.com
 ! 0.0.0.0 www.cxtvlive.com
 ! 0.0.0.0 www.dailyscript.com
 ! 0.0.0.0 www.darkroom.film
 ! 0.0.0.0 www.ddlspot.com
 ! 0.0.0.0 www.deafvideo.tv
-! 0.0.0.0 www.dojin-music.info
-! 0.0.0.0 www.dongsub.net
 ! 0.0.0.0 www.downloadha.com
 ! 0.0.0.0 www.downloads-anymovies.co
 ! 0.0.0.0 www.downturk.net
-! 0.0.0.0 www.ebookrenta.com
-! 0.0.0.0 www.edrlab.org
-! 0.0.0.0 www.eiren.org
 ! 0.0.0.0 www.elsubtitle.com
 ! 0.0.0.0 www.emule-project.com
 ! 0.0.0.0 www.enma.lol
 ! 0.0.0.0 www.entertainme.fun
-! 0.0.0.0 www.eshita.jp
 ! 0.0.0.0 www.eyedex.org
 ! 0.0.0.0 www.fawanews.sc
 ! 0.0.0.0 www.fctv33go.quest
-! 0.0.0.0 www.fender.com
 ! 0.0.0.0 www.fileeagle.com
 ! 0.0.0.0 www.filepuma.com
 ! 0.0.0.0 www.filmgo.live
 ! 0.0.0.0 www.flickchart.com
 ! 0.0.0.0 www.flikhub.net
 ! 0.0.0.0 www.flixwatch.co
-! 0.0.0.0 www.fontspring.com
-! 0.0.0.0 www.fontsquirrel.com
 ! 0.0.0.0 www.footballorgin.com
-! 0.0.0.0 www.forgottenworlds.net
 ! 0.0.0.0 www.freef1.online
 ! 0.0.0.0 www.freegreatmovies.com
 ! 0.0.0.0 www.funniermoments.net
-! 0.0.0.0 www.furinkan.com
 ! 0.0.0.0 www.futbol-x.top
 ! 0.0.0.0 www.futbol-x.xyz
 ! 0.0.0.0 www.galaxymovies.app
-! 0.0.0.0 www.gamingalexandria.com
-! 0.0.0.0 www.getmusicbee.com
 ! 0.0.0.0 www.gingadaddy.com
 ! 0.0.0.0 www.globalfreetv.com
-! 0.0.0.0 www.gomitier.tech
-! 0.0.0.0 www.goodjobmedia.com
 ! 0.0.0.0 www.greyboxtv.stream
 ! 0.0.0.0 www.grindhousedatabase.com
 ! 0.0.0.0 www.hancinema.net
-! 0.0.0.0 www.hanmoto.com
 ! 0.0.0.0 www.homemovies100.it
-! 0.0.0.0 www.howtolovecomics.com
 ! 0.0.0.0 www.icheckmovies.com
 ! 0.0.0.0 www.imcdb.org
 ! 0.0.0.0 www.imfdb.org
-! 0.0.0.0 www.insidescanlation.com
-! 0.0.0.0 www.instafest.app
-! 0.0.0.0 www.j1fm.tokyo
-! 0.0.0.0 www.jajanken.net
-! 0.0.0.0 www.jame-world.com
-! 0.0.0.0 www.kansou.me
-! 0.0.0.0 www.kanzenshuu.com
-! 0.0.0.0 www.kogyotsushin.com
-! 0.0.0.0 www.konsumr.com
-! 0.0.0.0 www.koodoreader.com
 ! 0.0.0.0 www.koreandrama.org
 ! 0.0.0.0 www.lecinemaclub.com
-! 0.0.0.0 www.lesbonscomptes.com
 ! 0.0.0.0 www.levidia.ch
 ! 0.0.0.0 www.li-ma.nl
 ! 0.0.0.0 www.limetorrents.fun
 ! 0.0.0.0 www.listal.com
 ! 0.0.0.0 www.lo4d.com
-! 0.0.0.0 www.mal-badges.com
-! 0.0.0.0 www.mangacodex.com
-! 0.0.0.0 www.mangago.me
-! 0.0.0.0 www.mangasplaining.com
-! 0.0.0.0 www.mau2.com
 ! 0.0.0.0 www.megacartoons.net
 ! 0.0.0.0 www.mmnt.net
 ! 0.0.0.0 www.mmnt.ru
@@ -3043,24 +2055,14 @@
 ! 0.0.0.0 www.moviestowatch.top
 ! 0.0.0.0 www.movy.sx
 ! 0.0.0.0 www.mrqe.com
-! 0.0.0.0 www.music-map.com
-! 0.0.0.0 www.musicbutler.io
 ! 0.0.0.0 www.myepisodes.com
-! 0.0.0.0 www.myfonts.com
-! 0.0.0.0 www.myshinytoyrobots.com
 ! 0.0.0.0 www.naijavault.com
 ! 0.0.0.0 www.newznab.com
 ! 0.0.0.0 www.nextpvr.com
 ! 0.0.0.0 www.notion.so
-! 0.0.0.0 www.novelupdates.com
 ! 0.0.0.0 www.nsaneforums.com
 ! 0.0.0.0 www.nzbindex.com
 ! 0.0.0.0 www.nzbindex.nl
-! 0.0.0.0 www.omoi.com
-! 0.0.0.0 www.openutau.com
-! 0.0.0.0 www.otakunews.com
-! 0.0.0.0 www.ourstarblazers.com
-! 0.0.0.0 www.panels.app
 ! 0.0.0.0 www.panix.com
 ! 0.0.0.0 www.playary.com
 ! 0.0.0.0 www.primeshows.org
@@ -3068,8 +2070,6 @@
 ! 0.0.0.0 www.publicdomaintorrents.info
 ! 0.0.0.0 www.quodb.com
 ! 0.0.0.0 www.racz.to
-! 0.0.0.0 www.radioanime24.pl
-! 0.0.0.0 www.rapidseedbox.com
 ! 0.0.0.0 www.raredoramas.com
 ! 0.0.0.0 www.ratingraph.com
 ! 0.0.0.0 www.redbull.tv
@@ -3077,7 +2077,6 @@
 ! 0.0.0.0 www.releases.com
 ! 0.0.0.0 www.rerace.lol
 ! 0.0.0.0 www.rivestream.app
-! 0.0.0.0 www.rpgamers.net
 ! 0.0.0.0 www.savesubs.com
 ! 0.0.0.0 www.scenesource.me
 ! 0.0.0.0 www.scnsrc.me
@@ -3087,34 +2086,25 @@
 ! 0.0.0.0 www.shortverse.com
 ! 0.0.0.0 www.showbox.media
 ! 0.0.0.0 www.simplyscripts.com
-! 0.0.0.0 www.sittingonclouds.net
 ! 0.0.0.0 www.softwareok.com
 ! 0.0.0.0 www.solidaritycinema.com
 ! 0.0.0.0 www.spaghetti-western.net
 ! 0.0.0.0 www.sport-video.org.ua
-! 0.0.0.0 www.squid-board.org
-! 0.0.0.0 www.squidify.net
-! 0.0.0.0 www.squidify.org
 ! 0.0.0.0 www.squidtv.net
 ! 0.0.0.0 www.stagatv.com
 ! 0.0.0.0 www.starringthecomputer.com
-! 0.0.0.0 www.stillwellaudio.com
-! 0.0.0.0 www.strawberrymusicplayer.org
 ! 0.0.0.0 www.streameast.cf
 ! 0.0.0.0 www.streameast.ch
 ! 0.0.0.0 www.streameast.fi
-! 0.0.0.0 www.sublimemanga.com
 ! 0.0.0.0 www.subs4free.info
 ! 0.0.0.0 www.subtitlecat.com
 ! 0.0.0.0 www.subvault.tv
 ! 0.0.0.0 www.supercartoons.net
 ! 0.0.0.0 www.syedgakbar.com
 ! 0.0.0.0 www.talpasearch.com
-! 0.0.0.0 www.tcj.com
 ! 0.0.0.0 www.tehparadox.net
 ! 0.0.0.0 www.the-classic-movies.com
 ! 0.0.0.0 www.the-numbers.com
-! 0.0.0.0 www.theoasg.com
 ! 0.0.0.0 www.thewutangcollection.com
 ! 0.0.0.0 www.theyshootpictures.com
 ! 0.0.0.0 www.todaytvseries1.com
@@ -3122,28 +2112,16 @@
 ! 0.0.0.0 www.tokyotosho.info
 ! 0.0.0.0 www.tokyvideo.com
 ! 0.0.0.0 www.toonamiaftermath.com
-! 0.0.0.0 www.toonamiremastered.com
 ! 0.0.0.0 www.toontales.net
-! 0.0.0.0 www.turnipsoft.com
-! 0.0.0.0 www.tuxedounmasked.com
 ! 0.0.0.0 www.tvchannellists.com
-! 0.0.0.0 www.tvdrama-db.com
 ! 0.0.0.0 www.tvids.net
 ! 0.0.0.0 www.tvids.to
 ! 0.0.0.0 www.ukgameshows.com
 ! 0.0.0.0 www.ultimedia.com
 ! 0.0.0.0 www.unrealircd.org
 ! 0.0.0.0 www.uruworks.net
-! 0.0.0.0 www.usagi.org
 ! 0.0.0.0 www.usenet-crawler.com
-! 0.0.0.0 www.uta-net.com
-! 0.0.0.0 www.utatime.com
 ! 0.0.0.0 www.uwe-sieber.de
-! 0.0.0.0 www.vgmpf.com
-! 0.0.0.0 www.viki.com
-! 0.0.0.0 www.vipvgm.net
-! 0.0.0.0 www.vn-meido.com
-! 0.0.0.0 www.vocaloidradio.com
 ! 0.0.0.0 www.wco.tv
 ! 0.0.0.0 www.wcoanimedub.tv
 ! 0.0.0.0 www.wcoanimesub.tv
@@ -3151,7 +2129,6 @@
 ! 0.0.0.0 www.wcoforever.net
 ! 0.0.0.0 www.wcostatus.com
 ! 0.0.0.0 www.wcostream.tv
-! 0.0.0.0 www.whatfontis.com
 ! 0.0.0.0 www.whatismymovie.com
 ! 0.0.0.0 www.whenjumpscare.com
 ! 0.0.0.0 www.whentostream.com
@@ -3159,27 +2136,14 @@
 ! 0.0.0.0 www.wintools.info
 ! 0.0.0.0 www.worldsrc.net
 ! 0.0.0.0 www.xdcc.eu
-! 0.0.0.0 www.xdlab.ru
-! 0.0.0.0 www.xmanagerapp.com
 ! 0.0.0.0 www.yfanefa.com
-! 0.0.0.0 www.yomu-reader.com
-! 0.0.0.0 www.youyou.co.jp
-! 0.0.0.0 www.zazamanga.com
-! 0.0.0.0 www.zimmerit.moe
-! 0.0.0.0 www.zinmanga.net
-! 0.0.0.0 www.zophar.net
 ! 0.0.0.0 www4.fusionmovies.to
 ! 0.0.0.0 x27.html
-! 0.0.0.0 xcomic.me
 ! 0.0.0.0 xdcc.eu
 ! 0.0.0.0 xdmovies.com
-! 0.0.0.0 xoxocomic.com
 ! 0.0.0.0 xtreme-wrestling-downloads.com
-! 0.0.0.0 yaoi.me
-! 0.0.0.0 yattatachi.com
 ! 0.0.0.0 yenime.net
 ! 0.0.0.0 yeshd.net
-! 0.0.0.0 yggdrasilradio.com
 ! 0.0.0.0 yifymovies.xyz
 ! 0.0.0.0 yifystatus.com
 ! 0.0.0.0 yifysubtitles.ch
@@ -3189,7 +2153,6 @@
 ! 0.0.0.0 youplex.site
 ! 0.0.0.0 yourcountdown.to
 ! 0.0.0.0 youshows.org
-! 0.0.0.0 youtube-music.app
 ! 0.0.0.0 yow.tv
 ! 0.0.0.0 yt.vyla.cc
 ! 0.0.0.0 ytch.tv
@@ -3199,10 +2162,7 @@
 ! 0.0.0.0 ytsproxies.com
 ! 0.0.0.0 ytsubdl.com
 ! 0.0.0.0 yukisubs.wordpress.com
-! 0.0.0.0 yumemi.moe
 ! 0.0.0.0 yumezone.live
-! 0.0.0.0 yumicoradio.net
-! 0.0.0.0 z-lib.sk
 ! 0.0.0.0 zanix.tr
 ! 0.0.0.0 zen-bu.cc
 ! 0.0.0.0 zenox.lol
