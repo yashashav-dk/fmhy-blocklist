@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1081 domains | updated 2026-12-14T18:45:37Z
+# 1084 domains | updated 2026-12-15T22:46:51Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -173,7 +173,7 @@ cinemaos.tech
 cinemata.org
 cineruv.website
 cineshine.org
-cinetaro.to
+cinetaro.mov
 cinetimes.org
 cinetrii.com
 cli.club
@@ -185,12 +185,13 @@ com.spocky.projengmenu
 commodore.software
 comvie.lol
 condensedaudiocatalog.com
-coreflix.tv
 countdown.tv
 cracksurl.com
 crichd.es
 crimsonfansubs.com
 cringemdb.com
+cuebox.tv
+cyneva.space
 d3.downloadhub.tw
 daddylive.app
 daddylive.li
@@ -487,6 +488,7 @@ nmovies.cc
 nocturne.rip
 nomorflix.cc
 nomorflix.com
+nontonflix.com
 notebin.de
 nothing-to-watch.port80.ch
 notscare.me
@@ -547,7 +549,6 @@ pixeldrain-bypass.gamedrive.org
 pixeldrain.md
 play4u.org
 playlists.at
-plyx.cc
 popcornflix.com
 popcornmovies.st
 portableappz.blogspot.com
@@ -722,7 +723,6 @@ subtitld.org
 subtitlefixer.com
 subtitleone.cc
 subtitlist.com
-subzero.pw
 suggestream.com
 supernova.to
 sushi.net
@@ -772,7 +772,6 @@ tonitrus.live
 tonitrus.online
 tonitrus.site
 tonitrus.stream
-tonkacine.watch
 topsrs.day
 torbox.app
 torlink.bairon.dev
@@ -816,6 +815,8 @@ vanillo.tv
 vaughn.live
 vaultplayer.co.uk
 vavoo.to
+vegaplay.im
+vidbox.wtf
 videa.hu
 videodictionary.kwebpia.net
 vidflix.live
@@ -971,6 +972,7 @@ www.myepisodes.com
 www.naijavault.com
 www.newznab.com
 www.nextpvr.com
+www.notflixtv.com
 www.notion.so
 www.nsaneforums.com
 www.nzbindex.com
@@ -1075,6 +1077,7 @@ ytsproxies.com
 ytsubdl.com
 yukisubs.wordpress.com
 yumezone.live
+zangetsu.online
 zanix.tr
 zen-bu.cc
 zenox.lol

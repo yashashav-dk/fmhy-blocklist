@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1081 domains)
-! Last updated: 2026-12-14T18:45:37Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1084 domains)
+! Last updated: 2026-12-15T22:46:51Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -177,7 +177,7 @@
 ||cinemata.org^
 ||cineruv.website^
 ||cineshine.org^
-||cinetaro.to^
+||cinetaro.mov^
 ||cinetimes.org^
 ||cinetrii.com^
 ||cli.club^
@@ -189,12 +189,13 @@
 ||commodore.software^
 ||comvie.lol^
 ||condensedaudiocatalog.com^
-||coreflix.tv^
 ||countdown.tv^
 ||cracksurl.com^
 ||crichd.es^
 ||crimsonfansubs.com^
 ||cringemdb.com^
+||cuebox.tv^
+||cyneva.space^
 ||d3.downloadhub.tw^
 ||daddylive.app^
 ||daddylive.li^
@@ -491,6 +492,7 @@
 ||nocturne.rip^
 ||nomorflix.cc^
 ||nomorflix.com^
+||nontonflix.com^
 ||notebin.de^
 ||nothing-to-watch.port80.ch^
 ||notscare.me^
@@ -551,7 +553,6 @@
 ||pixeldrain.md^
 ||play4u.org^
 ||playlists.at^
-||plyx.cc^
 ||popcornflix.com^
 ||popcornmovies.st^
 ||portableappz.blogspot.com^
@@ -726,7 +727,6 @@
 ||subtitlefixer.com^
 ||subtitleone.cc^
 ||subtitlist.com^
-||subzero.pw^
 ||suggestream.com^
 ||supernova.to^
 ||sushi.net^
@@ -776,7 +776,6 @@
 ||tonitrus.online^
 ||tonitrus.site^
 ||tonitrus.stream^
-||tonkacine.watch^
 ||topsrs.day^
 ||torbox.app^
 ||torlink.bairon.dev^
@@ -820,6 +819,8 @@
 ||vaughn.live^
 ||vaultplayer.co.uk^
 ||vavoo.to^
+||vegaplay.im^
+||vidbox.wtf^
 ||videa.hu^
 ||videodictionary.kwebpia.net^
 ||vidflix.live^
@@ -975,6 +976,7 @@
 ||www.naijavault.com^
 ||www.newznab.com^
 ||www.nextpvr.com^
+||www.notflixtv.com^
 ||www.notion.so^
 ||www.nsaneforums.com^
 ||www.nzbindex.com^
@@ -1079,6 +1081,7 @@
 ||ytsubdl.com^
 ||yukisubs.wordpress.com^
 ||yumezone.live^
+||zangetsu.online^
 ||zanix.tr^
 ||zen-bu.cc^
 ||zenox.lol^
@@ -1261,7 +1264,7 @@
 ! 0.0.0.0 cinemata.org
 ! 0.0.0.0 cineruv.website
 ! 0.0.0.0 cineshine.org
-! 0.0.0.0 cinetaro.to
+! 0.0.0.0 cinetaro.mov
 ! 0.0.0.0 cinetimes.org
 ! 0.0.0.0 cinetrii.com
 ! 0.0.0.0 cli.club
@@ -1273,12 +1276,13 @@
 ! 0.0.0.0 commodore.software
 ! 0.0.0.0 comvie.lol
 ! 0.0.0.0 condensedaudiocatalog.com
-! 0.0.0.0 coreflix.tv
 ! 0.0.0.0 countdown.tv
 ! 0.0.0.0 cracksurl.com
 ! 0.0.0.0 crichd.es
 ! 0.0.0.0 crimsonfansubs.com
 ! 0.0.0.0 cringemdb.com
+! 0.0.0.0 cuebox.tv
+! 0.0.0.0 cyneva.space
 ! 0.0.0.0 d3.downloadhub.tw
 ! 0.0.0.0 daddylive.app
 ! 0.0.0.0 daddylive.li
@@ -1575,6 +1579,7 @@
 ! 0.0.0.0 nocturne.rip
 ! 0.0.0.0 nomorflix.cc
 ! 0.0.0.0 nomorflix.com
+! 0.0.0.0 nontonflix.com
 ! 0.0.0.0 notebin.de
 ! 0.0.0.0 nothing-to-watch.port80.ch
 ! 0.0.0.0 notscare.me
@@ -1635,7 +1640,6 @@
 ! 0.0.0.0 pixeldrain.md
 ! 0.0.0.0 play4u.org
 ! 0.0.0.0 playlists.at
-! 0.0.0.0 plyx.cc
 ! 0.0.0.0 popcornflix.com
 ! 0.0.0.0 popcornmovies.st
 ! 0.0.0.0 portableappz.blogspot.com
@@ -1810,7 +1814,6 @@
 ! 0.0.0.0 subtitlefixer.com
 ! 0.0.0.0 subtitleone.cc
 ! 0.0.0.0 subtitlist.com
-! 0.0.0.0 subzero.pw
 ! 0.0.0.0 suggestream.com
 ! 0.0.0.0 supernova.to
 ! 0.0.0.0 sushi.net
@@ -1860,7 +1863,6 @@
 ! 0.0.0.0 tonitrus.online
 ! 0.0.0.0 tonitrus.site
 ! 0.0.0.0 tonitrus.stream
-! 0.0.0.0 tonkacine.watch
 ! 0.0.0.0 topsrs.day
 ! 0.0.0.0 torbox.app
 ! 0.0.0.0 torlink.bairon.dev
@@ -1904,6 +1906,8 @@
 ! 0.0.0.0 vaughn.live
 ! 0.0.0.0 vaultplayer.co.uk
 ! 0.0.0.0 vavoo.to
+! 0.0.0.0 vegaplay.im
+! 0.0.0.0 vidbox.wtf
 ! 0.0.0.0 videa.hu
 ! 0.0.0.0 videodictionary.kwebpia.net
 ! 0.0.0.0 vidflix.live
@@ -2059,6 +2063,7 @@
 ! 0.0.0.0 www.naijavault.com
 ! 0.0.0.0 www.newznab.com
 ! 0.0.0.0 www.nextpvr.com
+! 0.0.0.0 www.notflixtv.com
 ! 0.0.0.0 www.notion.so
 ! 0.0.0.0 www.nsaneforums.com
 ! 0.0.0.0 www.nzbindex.com
@@ -2163,6 +2168,7 @@
 ! 0.0.0.0 ytsubdl.com
 ! 0.0.0.0 yukisubs.wordpress.com
 ! 0.0.0.0 yumezone.live
+! 0.0.0.0 zangetsu.online
 ! 0.0.0.0 zanix.tr
 ! 0.0.0.0 zen-bu.cc
 ! 0.0.0.0 zenox.lol
