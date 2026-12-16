@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1084 domains | updated 2026-12-15T22:46:51Z
+# 1086 domains | updated 2026-12-16T14:01:38Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -119,6 +119,7 @@ atlantic.bz
 atlas.hls.lol
 audiovault.net
 aurasports.biz
+aurasports.live
 aurasports.xyz
 av1core.cyou
 azmovies.to
@@ -164,7 +165,6 @@ cinefy.cc
 cinejoy.pk
 cinelite.st
 cinelove.top
-cinema.army
 cinemacity.cc
 cinemaos.in
 cinemaos.live
@@ -328,6 +328,7 @@ hydrahd.info
 iamscum.wordpress.com
 igmdb.com
 igotaku.to
+imovies.st
 index.fansubcar.tel
 index.html
 index.php
@@ -704,6 +705,7 @@ streamtim.com
 streamwatch.online
 stremio-addons.net
 stremio.ar0.eu
+stremioorigin.com
 strexoplayer.onrender.com
 strims24.st
 strmcrnr.st

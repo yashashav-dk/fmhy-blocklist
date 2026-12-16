@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1084 domains)
-! Last updated: 2026-12-15T22:46:51Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1086 domains)
+! Last updated: 2026-12-16T14:01:38Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -123,6 +123,7 @@
 ||atlas.hls.lol^
 ||audiovault.net^
 ||aurasports.biz^
+||aurasports.live^
 ||aurasports.xyz^
 ||av1core.cyou^
 ||azmovies.to^
@@ -168,7 +169,6 @@
 ||cinejoy.pk^
 ||cinelite.st^
 ||cinelove.top^
-||cinema.army^
 ||cinemacity.cc^
 ||cinemaos.in^
 ||cinemaos.live^
@@ -332,6 +332,7 @@
 ||iamscum.wordpress.com^
 ||igmdb.com^
 ||igotaku.to^
+||imovies.st^
 ||index.fansubcar.tel^
 ||index.html^
 ||index.php^
@@ -708,6 +709,7 @@
 ||streamwatch.online^
 ||stremio-addons.net^
 ||stremio.ar0.eu^
+||stremioorigin.com^
 ||strexoplayer.onrender.com^
 ||strims24.st^
 ||strmcrnr.st^
@@ -1210,6 +1212,7 @@
 ! 0.0.0.0 atlas.hls.lol
 ! 0.0.0.0 audiovault.net
 ! 0.0.0.0 aurasports.biz
+! 0.0.0.0 aurasports.live
 ! 0.0.0.0 aurasports.xyz
 ! 0.0.0.0 av1core.cyou
 ! 0.0.0.0 azmovies.to
@@ -1255,7 +1258,6 @@
 ! 0.0.0.0 cinejoy.pk
 ! 0.0.0.0 cinelite.st
 ! 0.0.0.0 cinelove.top
-! 0.0.0.0 cinema.army
 ! 0.0.0.0 cinemacity.cc
 ! 0.0.0.0 cinemaos.in
 ! 0.0.0.0 cinemaos.live
@@ -1419,6 +1421,7 @@
 ! 0.0.0.0 iamscum.wordpress.com
 ! 0.0.0.0 igmdb.com
 ! 0.0.0.0 igotaku.to
+! 0.0.0.0 imovies.st
 ! 0.0.0.0 index.fansubcar.tel
 ! 0.0.0.0 index.html
 ! 0.0.0.0 index.php
@@ -1795,6 +1798,7 @@
 ! 0.0.0.0 streamwatch.online
 ! 0.0.0.0 stremio-addons.net
 ! 0.0.0.0 stremio.ar0.eu
+! 0.0.0.0 stremioorigin.com
 ! 0.0.0.0 strexoplayer.onrender.com
 ! 0.0.0.0 strims24.st
 ! 0.0.0.0 strmcrnr.st
