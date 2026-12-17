@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1086 domains)
-! Last updated: 2026-12-16T14:01:38Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1088 domains)
+! Last updated: 2026-12-17T09:24:36Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -104,6 +104,7 @@
 ||anivault.moe^
 ||anixo.cfd^
 ||anixo.live^
+||aniyan.to^
 ||anizone.to^
 ||anonops.com^
 ||anv.to^
@@ -119,7 +120,7 @@
 ||asiaflix.in^
 ||asiaflix.net^
 ||at4klauncher.com^
-||atlantic.bz^
+||atlantic.st^
 ||atlas.hls.lol^
 ||audiovault.net^
 ||aurasports.biz^
@@ -274,7 +275,6 @@
 ||flixvo.pro^
 ||flyflix.app^
 ||flystream.net^
-||flystream.pk^
 ||fmfau.com^
 ||footballia.eu^
 ||footballia.net^
@@ -381,7 +381,6 @@
 ||kool.to^
 ||kool.ws^
 ||koryo.tv^
-||kotoplay.to^
 ||kototv.to^
 ||kuroiru.co^
 ||kuroko.cc^
@@ -488,6 +487,7 @@
 ||nexa.mov^
 ||nfl-replays.com^
 ||nfl-video.com^
+||nflixtv.cc^
 ||nibl.co.uk^
 ||nmovies.cc^
 ||nocturne.rip^
@@ -904,6 +904,7 @@
 ||www.animefillerlist.com^
 ||www.animeout.xyz^
 ||www.animeparadise.moe^
+||www.aniraku.tech^
 ||www.anirena.com^
 ||www.atlasofwonders.com^
 ||www.atomcentral.com^
@@ -925,6 +926,7 @@
 ||www.darkroom.film^
 ||www.ddlspot.com^
 ||www.deafvideo.tv^
+||www.donkey.to^
 ||www.downloadha.com^
 ||www.downloads-anymovies.co^
 ||www.downturk.net^
@@ -1193,6 +1195,7 @@
 ! 0.0.0.0 anivault.moe
 ! 0.0.0.0 anixo.cfd
 ! 0.0.0.0 anixo.live
+! 0.0.0.0 aniyan.to
 ! 0.0.0.0 anizone.to
 ! 0.0.0.0 anonops.com
 ! 0.0.0.0 anv.to
@@ -1208,7 +1211,7 @@
 ! 0.0.0.0 asiaflix.in
 ! 0.0.0.0 asiaflix.net
 ! 0.0.0.0 at4klauncher.com
-! 0.0.0.0 atlantic.bz
+! 0.0.0.0 atlantic.st
 ! 0.0.0.0 atlas.hls.lol
 ! 0.0.0.0 audiovault.net
 ! 0.0.0.0 aurasports.biz
@@ -1363,7 +1366,6 @@
 ! 0.0.0.0 flixvo.pro
 ! 0.0.0.0 flyflix.app
 ! 0.0.0.0 flystream.net
-! 0.0.0.0 flystream.pk
 ! 0.0.0.0 fmfau.com
 ! 0.0.0.0 footballia.eu
 ! 0.0.0.0 footballia.net
@@ -1470,7 +1472,6 @@
 ! 0.0.0.0 kool.to
 ! 0.0.0.0 kool.ws
 ! 0.0.0.0 koryo.tv
-! 0.0.0.0 kotoplay.to
 ! 0.0.0.0 kototv.to
 ! 0.0.0.0 kuroiru.co
 ! 0.0.0.0 kuroko.cc
@@ -1577,6 +1578,7 @@
 ! 0.0.0.0 nexa.mov
 ! 0.0.0.0 nfl-replays.com
 ! 0.0.0.0 nfl-video.com
+! 0.0.0.0 nflixtv.cc
 ! 0.0.0.0 nibl.co.uk
 ! 0.0.0.0 nmovies.cc
 ! 0.0.0.0 nocturne.rip
@@ -1993,6 +1995,7 @@
 ! 0.0.0.0 www.animefillerlist.com
 ! 0.0.0.0 www.animeout.xyz
 ! 0.0.0.0 www.animeparadise.moe
+! 0.0.0.0 www.aniraku.tech
 ! 0.0.0.0 www.anirena.com
 ! 0.0.0.0 www.atlasofwonders.com
 ! 0.0.0.0 www.atomcentral.com
@@ -2014,6 +2017,7 @@
 ! 0.0.0.0 www.darkroom.film
 ! 0.0.0.0 www.ddlspot.com
 ! 0.0.0.0 www.deafvideo.tv
+! 0.0.0.0 www.donkey.to
 ! 0.0.0.0 www.downloadha.com
 ! 0.0.0.0 www.downloads-anymovies.co
 ! 0.0.0.0 www.downturk.net

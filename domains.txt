@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1086 domains | updated 2026-12-16T14:01:38Z
+# 1088 domains | updated 2026-12-17T09:24:36Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -100,6 +100,7 @@ anistream.one
 anivault.moe
 anixo.cfd
 anixo.live
+aniyan.to
 anizone.to
 anonops.com
 anv.to
@@ -115,7 +116,7 @@ arvio.tv
 asiaflix.in
 asiaflix.net
 at4klauncher.com
-atlantic.bz
+atlantic.st
 atlas.hls.lol
 audiovault.net
 aurasports.biz
@@ -270,7 +271,6 @@ flixvo.fun
 flixvo.pro
 flyflix.app
 flystream.net
-flystream.pk
 fmfau.com
 footballia.eu
 footballia.net
@@ -377,7 +377,6 @@ kontrast.top
 kool.to
 kool.ws
 koryo.tv
-kotoplay.to
 kototv.to
 kuroiru.co
 kuroko.cc
@@ -484,6 +483,7 @@ new.katmoviehd.top
 nexa.mov
 nfl-replays.com
 nfl-video.com
+nflixtv.cc
 nibl.co.uk
 nmovies.cc
 nocturne.rip
@@ -900,6 +900,7 @@ www.animefillerguide.com
 www.animefillerlist.com
 www.animeout.xyz
 www.animeparadise.moe
+www.aniraku.tech
 www.anirena.com
 www.atlasofwonders.com
 www.atomcentral.com
@@ -921,6 +922,7 @@ www.dailyscript.com
 www.darkroom.film
 www.ddlspot.com
 www.deafvideo.tv
+www.donkey.to
 www.downloadha.com
 www.downloads-anymovies.co
 www.downturk.net
