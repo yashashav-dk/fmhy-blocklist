@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1088 domains | updated 2026-12-17T09:24:36Z
+# 1094 domains | updated 2026-12-18T09:16:39Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -277,7 +277,10 @@ footballia.net
 forum.mobilism.org
 foundfootagecritic.com
 fprime.at
+framextv.cc
 framextv.fun
+framextv.tech
+framextv.xyz
 free-movies.to
 freepopular.htm
 freestreams-live1k.pk
@@ -299,6 +302,7 @@ gotaku.ch
 gotaku.li
 gotaku.to
 gptsubtitler.com
+grand.spacedom.vip
 gsc.tab
 guides.htm
 guides.viren070.me
@@ -359,6 +363,7 @@ kdesa.stream
 kids-in-mind.com
 kimoitv.com
 kinohd.app
+kinora.lol
 kissasian.com.gr
 kissbae.com
 kisskh.club
@@ -674,6 +679,7 @@ sotproxy.ext.io
 sozo.azamov.me
 space.olamovies.dad
 spacedom.live
+spacedom.vip
 spelunkr.tv
 sportarr.net
 sportontv.stream

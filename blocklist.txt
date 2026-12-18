@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1088 domains)
-! Last updated: 2026-12-17T09:24:36Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1094 domains)
+! Last updated: 2026-12-18T09:16:39Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -281,7 +281,10 @@
 ||forum.mobilism.org^
 ||foundfootagecritic.com^
 ||fprime.at^
+||framextv.cc^
 ||framextv.fun^
+||framextv.tech^
+||framextv.xyz^
 ||free-movies.to^
 ||freepopular.htm^
 ||freestreams-live1k.pk^
@@ -303,6 +306,7 @@
 ||gotaku.li^
 ||gotaku.to^
 ||gptsubtitler.com^
+||grand.spacedom.vip^
 ||gsc.tab^
 ||guides.htm^
 ||guides.viren070.me^
@@ -363,6 +367,7 @@
 ||kids-in-mind.com^
 ||kimoitv.com^
 ||kinohd.app^
+||kinora.lol^
 ||kissasian.com.gr^
 ||kissbae.com^
 ||kisskh.club^
@@ -678,6 +683,7 @@
 ||sozo.azamov.me^
 ||space.olamovies.dad^
 ||spacedom.live^
+||spacedom.vip^
 ||spelunkr.tv^
 ||sportarr.net^
 ||sportontv.stream^
@@ -1372,7 +1378,10 @@
 ! 0.0.0.0 forum.mobilism.org
 ! 0.0.0.0 foundfootagecritic.com
 ! 0.0.0.0 fprime.at
+! 0.0.0.0 framextv.cc
 ! 0.0.0.0 framextv.fun
+! 0.0.0.0 framextv.tech
+! 0.0.0.0 framextv.xyz
 ! 0.0.0.0 free-movies.to
 ! 0.0.0.0 freepopular.htm
 ! 0.0.0.0 freestreams-live1k.pk
@@ -1394,6 +1403,7 @@
 ! 0.0.0.0 gotaku.li
 ! 0.0.0.0 gotaku.to
 ! 0.0.0.0 gptsubtitler.com
+! 0.0.0.0 grand.spacedom.vip
 ! 0.0.0.0 gsc.tab
 ! 0.0.0.0 guides.htm
 ! 0.0.0.0 guides.viren070.me
@@ -1454,6 +1464,7 @@
 ! 0.0.0.0 kids-in-mind.com
 ! 0.0.0.0 kimoitv.com
 ! 0.0.0.0 kinohd.app
+! 0.0.0.0 kinora.lol
 ! 0.0.0.0 kissasian.com.gr
 ! 0.0.0.0 kissbae.com
 ! 0.0.0.0 kisskh.club
@@ -1769,6 +1780,7 @@
 ! 0.0.0.0 sozo.azamov.me
 ! 0.0.0.0 space.olamovies.dad
 ! 0.0.0.0 spacedom.live
+! 0.0.0.0 spacedom.vip
 ! 0.0.0.0 spelunkr.tv
 ! 0.0.0.0 sportarr.net
 ! 0.0.0.0 sportontv.stream
