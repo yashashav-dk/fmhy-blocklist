@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
 ! Description: Auto-generated blocklist from FMHY + Wotaku (1094 domains)
-! Last updated: 2026-12-18T09:16:39Z
+! Last updated: 2026-12-19T08:57:49Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
