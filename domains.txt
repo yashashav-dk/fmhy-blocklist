@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1094 domains | updated 2026-12-19T08:57:49Z
+# 1091 domains | updated 2026-12-20T09:06:42Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -129,7 +129,7 @@ baechusquad.download
 bakabt.me
 baked.live
 banime.top
-basement.rest
+basementx.pro
 basketball-video.com
 basketballreplays.net
 bechdeltest.com
@@ -343,6 +343,7 @@ iptv-web.app
 iptv.community
 iptv.surf
 iptvplayer.stream
+isliberty.org
 itasha.live
 iteraplay.com
 japanesetorrents.wordpress.com
@@ -413,7 +414,6 @@ m3u-ip.tv
 m3u4u.com
 m4uhd.vip
 main.jart
-mainportal66.com
 mapple.fun
 matchora.st
 max-rls.com
@@ -427,7 +427,6 @@ meowly.qzz.io
 meowtv.ru
 merlinwz.com
 mgdb.himitsukichi.com
-midloop.net
 mikeyguinness.com
 mikuinv.apicalshark.dedyn.io
 milkbox.fyi
@@ -578,7 +577,6 @@ psarips.is
 pstream.site
 psychodownloads.com
 pwrestling.com
-q62flix.ws
 quiz.wyzie.io
 racinglap.net
 rar.to
@@ -736,7 +734,6 @@ supernova.to
 sushi.net
 sv-archive.surge.sh
 svstream.cc
-sweetfox.app
 sweetfox.st
 sync.coconono.org
 syncler.net
