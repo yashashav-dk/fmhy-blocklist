@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1088 domains)
-! Last updated: 2026-12-21T10:13:56Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1079 domains)
+! Last updated: 2026-12-22T09:55:42Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -33,7 +33,6 @@
 ||7shows.st^
 ||9animstv.to^
 ||aaronperris.com^
-||abibli.com^
 ||addon-manager.viren070.me^
 ||addonsfortheweebs.midnightignite.me^
 ||adrama.app^
@@ -281,10 +280,7 @@
 ||forum.mobilism.org^
 ||foundfootagecritic.com^
 ||fprime.at^
-||framextv.cc^
-||framextv.fun^
-||framextv.tech^
-||framextv.xyz^
+||framextv.app^
 ||free-movies.to^
 ||freepopular.htm^
 ||freestreams-live1k.pk^
@@ -318,6 +314,7 @@
 ||hdhub4u.fr^
 ||hdplay4u.tv^
 ||hdtoday.com.tr^
+||heartive.watch^
 ||hexa.su^
 ||hi10anime.com^
 ||hianime.help^
@@ -356,7 +353,7 @@
 ||justanime.to^
 ||justindex.cc^
 ||justsubtitles.com^
-||kaa.lt^
+||kaa.al^
 ||kaizoku.site^
 ||kaptain.stream^
 ||katzddl.net^
@@ -410,7 +407,7 @@
 ||lrepacks.net^
 ||luciferdonghua.in^
 ||lumotv.co.uk^
-||lunarx.to^
+||lunarx.cz^
 ||m-zone.cc^
 ||m-zone.org^
 ||m2box.org^
@@ -466,7 +463,6 @@
 ||movienig.ht^
 ||movieo.me^
 ||movieparadise.org^
-||moviepire.ru^
 ||movieplex.online^
 ||moviepooper.com^
 ||moviescenemap.com^
@@ -474,6 +470,7 @@
 ||moviesfoundonline.com^
 ||moviesnipipay.me^
 ||movy.fyi^
+||movy.sc^
 ||msft-store.tplant.com.au^
 ||multishows.top^
 ||myasiantv.com.bz^
@@ -492,7 +489,7 @@
 ||nexa.mov^
 ||nfl-replays.com^
 ||nfl-video.com^
-||nflixtv.cc^
+||nflixtv.eu^
 ||nibl.co.uk^
 ||nmovies.cc^
 ||nomorflix.cc^
@@ -776,10 +773,6 @@
 ||tizentube.app^
 ||toflix.co^
 ||tom-moroney.com^
-||tonitrus.live^
-||tonitrus.online^
-||tonitrus.site^
-||tonitrus.stream^
 ||topsrs.day^
 ||torbox.app^
 ||torlink.bairon.dev^
@@ -937,7 +930,7 @@
 ||www.entertainme.fun^
 ||www.eyedex.org^
 ||www.fawanews.sc^
-||www.fctv33go.quest^
+||www.fctv33go.rest^
 ||www.fileeagle.com^
 ||www.filepuma.com^
 ||www.filmgo.live^
@@ -975,7 +968,6 @@
 ||www.movieloci.com^
 ||www.moviemistakes.com^
 ||www.moviestowatch.top^
-||www.movy.sx^
 ||www.mrqe.com^
 ||www.myepisodes.com^
 ||www.naijavault.com^
@@ -1088,7 +1080,6 @@
 ||zangetsu.online^
 ||zanix.tr^
 ||zen-bu.cc^
-||zenox.lol^
 ||zero1cine.com^
 ||zetmoon.live^
 ||zoryva.me^
@@ -1124,7 +1115,6 @@
 ! 0.0.0.0 7shows.st
 ! 0.0.0.0 9animstv.to
 ! 0.0.0.0 aaronperris.com
-! 0.0.0.0 abibli.com
 ! 0.0.0.0 addon-manager.viren070.me
 ! 0.0.0.0 addonsfortheweebs.midnightignite.me
 ! 0.0.0.0 adrama.app
@@ -1372,10 +1362,7 @@
 ! 0.0.0.0 forum.mobilism.org
 ! 0.0.0.0 foundfootagecritic.com
 ! 0.0.0.0 fprime.at
-! 0.0.0.0 framextv.cc
-! 0.0.0.0 framextv.fun
-! 0.0.0.0 framextv.tech
-! 0.0.0.0 framextv.xyz
+! 0.0.0.0 framextv.app
 ! 0.0.0.0 free-movies.to
 ! 0.0.0.0 freepopular.htm
 ! 0.0.0.0 freestreams-live1k.pk
@@ -1409,6 +1396,7 @@
 ! 0.0.0.0 hdhub4u.fr
 ! 0.0.0.0 hdplay4u.tv
 ! 0.0.0.0 hdtoday.com.tr
+! 0.0.0.0 heartive.watch
 ! 0.0.0.0 hexa.su
 ! 0.0.0.0 hi10anime.com
 ! 0.0.0.0 hianime.help
@@ -1447,7 +1435,7 @@
 ! 0.0.0.0 justanime.to
 ! 0.0.0.0 justindex.cc
 ! 0.0.0.0 justsubtitles.com
-! 0.0.0.0 kaa.lt
+! 0.0.0.0 kaa.al
 ! 0.0.0.0 kaizoku.site
 ! 0.0.0.0 kaptain.stream
 ! 0.0.0.0 katzddl.net
@@ -1501,7 +1489,7 @@
 ! 0.0.0.0 lrepacks.net
 ! 0.0.0.0 luciferdonghua.in
 ! 0.0.0.0 lumotv.co.uk
-! 0.0.0.0 lunarx.to
+! 0.0.0.0 lunarx.cz
 ! 0.0.0.0 m-zone.cc
 ! 0.0.0.0 m-zone.org
 ! 0.0.0.0 m2box.org
@@ -1557,7 +1545,6 @@
 ! 0.0.0.0 movienig.ht
 ! 0.0.0.0 movieo.me
 ! 0.0.0.0 movieparadise.org
-! 0.0.0.0 moviepire.ru
 ! 0.0.0.0 movieplex.online
 ! 0.0.0.0 moviepooper.com
 ! 0.0.0.0 moviescenemap.com
@@ -1565,6 +1552,7 @@
 ! 0.0.0.0 moviesfoundonline.com
 ! 0.0.0.0 moviesnipipay.me
 ! 0.0.0.0 movy.fyi
+! 0.0.0.0 movy.sc
 ! 0.0.0.0 msft-store.tplant.com.au
 ! 0.0.0.0 multishows.top
 ! 0.0.0.0 myasiantv.com.bz
@@ -1583,7 +1571,7 @@
 ! 0.0.0.0 nexa.mov
 ! 0.0.0.0 nfl-replays.com
 ! 0.0.0.0 nfl-video.com
-! 0.0.0.0 nflixtv.cc
+! 0.0.0.0 nflixtv.eu
 ! 0.0.0.0 nibl.co.uk
 ! 0.0.0.0 nmovies.cc
 ! 0.0.0.0 nomorflix.cc
@@ -1867,10 +1855,6 @@
 ! 0.0.0.0 tizentube.app
 ! 0.0.0.0 toflix.co
 ! 0.0.0.0 tom-moroney.com
-! 0.0.0.0 tonitrus.live
-! 0.0.0.0 tonitrus.online
-! 0.0.0.0 tonitrus.site
-! 0.0.0.0 tonitrus.stream
 ! 0.0.0.0 topsrs.day
 ! 0.0.0.0 torbox.app
 ! 0.0.0.0 torlink.bairon.dev
@@ -2028,7 +2012,7 @@
 ! 0.0.0.0 www.entertainme.fun
 ! 0.0.0.0 www.eyedex.org
 ! 0.0.0.0 www.fawanews.sc
-! 0.0.0.0 www.fctv33go.quest
+! 0.0.0.0 www.fctv33go.rest
 ! 0.0.0.0 www.fileeagle.com
 ! 0.0.0.0 www.filepuma.com
 ! 0.0.0.0 www.filmgo.live
@@ -2066,7 +2050,6 @@
 ! 0.0.0.0 www.movieloci.com
 ! 0.0.0.0 www.moviemistakes.com
 ! 0.0.0.0 www.moviestowatch.top
-! 0.0.0.0 www.movy.sx
 ! 0.0.0.0 www.mrqe.com
 ! 0.0.0.0 www.myepisodes.com
 ! 0.0.0.0 www.naijavault.com
@@ -2179,7 +2162,6 @@
 ! 0.0.0.0 zangetsu.online
 ! 0.0.0.0 zanix.tr
 ! 0.0.0.0 zen-bu.cc
-! 0.0.0.0 zenox.lol
 ! 0.0.0.0 zero1cine.com
 ! 0.0.0.0 zetmoon.live
 ! 0.0.0.0 zoryva.me

@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1088 domains | updated 2026-12-21T10:13:56Z
+# 1079 domains | updated 2026-12-22T09:55:42Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -29,7 +29,6 @@
 7shows.st
 9animstv.to
 aaronperris.com
-abibli.com
 addon-manager.viren070.me
 addonsfortheweebs.midnightignite.me
 adrama.app
@@ -277,10 +276,7 @@ footballia.net
 forum.mobilism.org
 foundfootagecritic.com
 fprime.at
-framextv.cc
-framextv.fun
-framextv.tech
-framextv.xyz
+framextv.app
 free-movies.to
 freepopular.htm
 freestreams-live1k.pk
@@ -314,6 +310,7 @@ hdencode.org
 hdhub4u.fr
 hdplay4u.tv
 hdtoday.com.tr
+heartive.watch
 hexa.su
 hi10anime.com
 hianime.help
@@ -352,7 +349,7 @@ jjba.site
 justanime.to
 justindex.cc
 justsubtitles.com
-kaa.lt
+kaa.al
 kaizoku.site
 kaptain.stream
 katzddl.net
@@ -406,7 +403,7 @@ lookmovie6.to
 lrepacks.net
 luciferdonghua.in
 lumotv.co.uk
-lunarx.to
+lunarx.cz
 m-zone.cc
 m-zone.org
 m2box.org
@@ -462,7 +459,6 @@ movienerds.site
 movienig.ht
 movieo.me
 movieparadise.org
-moviepire.ru
 movieplex.online
 moviepooper.com
 moviescenemap.com
@@ -470,6 +466,7 @@ moviescountdown.com
 moviesfoundonline.com
 moviesnipipay.me
 movy.fyi
+movy.sc
 msft-store.tplant.com.au
 multishows.top
 myasiantv.com.bz
@@ -488,7 +485,7 @@ new.katmoviehd.top
 nexa.mov
 nfl-replays.com
 nfl-video.com
-nflixtv.cc
+nflixtv.eu
 nibl.co.uk
 nmovies.cc
 nomorflix.cc
@@ -772,10 +769,6 @@ tiz-cycling.tv
 tizentube.app
 toflix.co
 tom-moroney.com
-tonitrus.live
-tonitrus.online
-tonitrus.site
-tonitrus.stream
 topsrs.day
 torbox.app
 torlink.bairon.dev
@@ -933,7 +926,7 @@ www.enma.lol
 www.entertainme.fun
 www.eyedex.org
 www.fawanews.sc
-www.fctv33go.quest
+www.fctv33go.rest
 www.fileeagle.com
 www.filepuma.com
 www.filmgo.live
@@ -971,7 +964,6 @@ www.movie-locations.com
 www.movieloci.com
 www.moviemistakes.com
 www.moviestowatch.top
-www.movy.sx
 www.mrqe.com
 www.myepisodes.com
 www.naijavault.com
@@ -1084,7 +1076,6 @@ yumezone.live
 zangetsu.online
 zanix.tr
 zen-bu.cc
-zenox.lol
 zero1cine.com
 zetmoon.live
 zoryva.me
