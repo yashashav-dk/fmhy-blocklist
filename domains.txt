@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1079 domains | updated 2026-12-22T09:55:42Z
+# 1083 domains | updated 2026-12-23T09:41:17Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -93,6 +93,7 @@ animotvslash.org
 aninzb.moe
 anipm.pk
 anipm.tv
+aniraku.runs-on.dev
 anisnatch.cz
 anisnatch.site
 anistream.one
@@ -176,6 +177,7 @@ cineshine.org
 cinetaro.mov
 cinetimes.org
 cinetrii.com
+cinevid.link
 cli.club
 clients.md
 clipbox.mov
@@ -220,7 +222,6 @@ dramaday.me
 dramafren.org
 dramahood.mom
 dramahq.tv
-dramanice.boo
 dubmorrow.com
 dulo.mov
 dvdeez.top
@@ -259,6 +260,7 @@ fli.cx
 flickmetrix.com
 flickystream.mov
 flive.st
+flix.quest
 flixer.cx
 flixer.gd
 flixer.su
@@ -366,6 +368,7 @@ kissasian.com.gr
 kissbae.com
 kisskh.club
 kisskh.dk
+kisskh.do
 kisskh.id
 kisskh.is
 kisskh.ovh
@@ -485,7 +488,6 @@ new.katmoviehd.top
 nexa.mov
 nfl-replays.com
 nfl-video.com
-nflixtv.eu
 nibl.co.uk
 nmovies.cc
 nomorflix.cc
@@ -573,6 +575,7 @@ psarips.is
 pstream.site
 psychodownloads.com
 pwrestling.com
+q62flix.ws
 quiz.wyzie.io
 racinglap.net
 rar.to
@@ -699,6 +702,7 @@ streamfree.top
 streamic.st
 streaming.cineverse.com
 streamingunity.day
+streamlyfun.nl
 streamsports99.is
 streamsports99.website
 streamtim.com
