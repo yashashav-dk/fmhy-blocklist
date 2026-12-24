@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1083 domains | updated 2026-12-23T09:41:17Z
+# 1082 domains | updated 2026-12-24T09:57:11Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -13,7 +13,7 @@
 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
 1flow.st
 1max.top
-1vegamovies.baby
+1vegamovies.fit
 1wave-note.md
 1waves.gd
 2dhive.com
@@ -24,6 +24,7 @@
 4movie.in
 720pier.ru
 7movies.fyi
+7movies.la
 7movies.mn
 7plus.com.au
 7shows.st
@@ -223,7 +224,7 @@ dramafren.org
 dramahood.mom
 dramahq.tv
 dubmorrow.com
-dulo.mov
+dulo.foo
 dvdeez.top
 easterneuropeanmovies.com
 eddvault.notion.site
@@ -310,7 +311,7 @@ hayase.watch
 hdclump.com
 hdencode.org
 hdhub4u.fr
-hdplay4u.tv
+hdplay4u.net
 hdtoday.com.tr
 heartive.watch
 hexa.su
@@ -344,7 +345,6 @@ iptv.surf
 iptvplayer.stream
 isliberty.org
 itasha.live
-iteraplay.com
 japanesetorrents.wordpress.com
 jjba.lol
 jjba.site
@@ -644,7 +644,6 @@ scripts-onscreen.com
 scripts.com
 seadex.moe
 seanime.app
-search-22.com
 search-ace.stream
 search.extto.com
 search.php

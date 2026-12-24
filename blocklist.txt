@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1083 domains)
-! Last updated: 2026-12-23T09:41:17Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1082 domains)
+! Last updated: 2026-12-24T09:57:11Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -17,7 +17,7 @@
 ||1fe84bc728af-stremio-anime-catalogs.baby-beamup.club^
 ||1flow.st^
 ||1max.top^
-||1vegamovies.baby^
+||1vegamovies.fit^
 ||1wave-note.md^
 ||1waves.gd^
 ||2dhive.com^
@@ -28,6 +28,7 @@
 ||4movie.in^
 ||720pier.ru^
 ||7movies.fyi^
+||7movies.la^
 ||7movies.mn^
 ||7plus.com.au^
 ||7shows.st^
@@ -227,7 +228,7 @@
 ||dramahood.mom^
 ||dramahq.tv^
 ||dubmorrow.com^
-||dulo.mov^
+||dulo.foo^
 ||dvdeez.top^
 ||easterneuropeanmovies.com^
 ||eddvault.notion.site^
@@ -314,7 +315,7 @@
 ||hdclump.com^
 ||hdencode.org^
 ||hdhub4u.fr^
-||hdplay4u.tv^
+||hdplay4u.net^
 ||hdtoday.com.tr^
 ||heartive.watch^
 ||hexa.su^
@@ -348,7 +349,6 @@
 ||iptvplayer.stream^
 ||isliberty.org^
 ||itasha.live^
-||iteraplay.com^
 ||japanesetorrents.wordpress.com^
 ||jjba.lol^
 ||jjba.site^
@@ -648,7 +648,6 @@
 ||scripts.com^
 ||seadex.moe^
 ||seanime.app^
-||search-22.com^
 ||search-ace.stream^
 ||search.extto.com^
 ||search.php^
@@ -1103,7 +1102,7 @@
 ! 0.0.0.0 1fe84bc728af-stremio-anime-catalogs.baby-beamup.club
 ! 0.0.0.0 1flow.st
 ! 0.0.0.0 1max.top
-! 0.0.0.0 1vegamovies.baby
+! 0.0.0.0 1vegamovies.fit
 ! 0.0.0.0 1wave-note.md
 ! 0.0.0.0 1waves.gd
 ! 0.0.0.0 2dhive.com
@@ -1114,6 +1113,7 @@
 ! 0.0.0.0 4movie.in
 ! 0.0.0.0 720pier.ru
 ! 0.0.0.0 7movies.fyi
+! 0.0.0.0 7movies.la
 ! 0.0.0.0 7movies.mn
 ! 0.0.0.0 7plus.com.au
 ! 0.0.0.0 7shows.st
@@ -1313,7 +1313,7 @@
 ! 0.0.0.0 dramahood.mom
 ! 0.0.0.0 dramahq.tv
 ! 0.0.0.0 dubmorrow.com
-! 0.0.0.0 dulo.mov
+! 0.0.0.0 dulo.foo
 ! 0.0.0.0 dvdeez.top
 ! 0.0.0.0 easterneuropeanmovies.com
 ! 0.0.0.0 eddvault.notion.site
@@ -1400,7 +1400,7 @@
 ! 0.0.0.0 hdclump.com
 ! 0.0.0.0 hdencode.org
 ! 0.0.0.0 hdhub4u.fr
-! 0.0.0.0 hdplay4u.tv
+! 0.0.0.0 hdplay4u.net
 ! 0.0.0.0 hdtoday.com.tr
 ! 0.0.0.0 heartive.watch
 ! 0.0.0.0 hexa.su
@@ -1434,7 +1434,6 @@
 ! 0.0.0.0 iptvplayer.stream
 ! 0.0.0.0 isliberty.org
 ! 0.0.0.0 itasha.live
-! 0.0.0.0 iteraplay.com
 ! 0.0.0.0 japanesetorrents.wordpress.com
 ! 0.0.0.0 jjba.lol
 ! 0.0.0.0 jjba.site
@@ -1734,7 +1733,6 @@
 ! 0.0.0.0 scripts.com
 ! 0.0.0.0 seadex.moe
 ! 0.0.0.0 seanime.app
-! 0.0.0.0 search-22.com
 ! 0.0.0.0 search-ace.stream
 ! 0.0.0.0 search.extto.com
 ! 0.0.0.0 search.php
