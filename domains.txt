@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1082 domains | updated 2026-12-24T09:57:11Z
+# 1082 domains | updated 2026-12-25T09:59:37Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
