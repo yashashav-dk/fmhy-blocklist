@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1082 domains)
-! Last updated: 2026-12-25T09:59:37Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1085 domains)
+! Last updated: 2026-12-26T09:32:12Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -79,6 +79,7 @@
 ||anime7.download^
 ||animecountdown.com^
 ||animedex.fun^
+||animeheaven.me^
 ||animekarmalist.com^
 ||animekhor.org^
 ||animeonsen.xyz^
@@ -261,7 +262,6 @@
 ||films.waploaded.com^
 ||filmzie.com^
 ||find-movie.info^
-||fli.cx^
 ||flickmetrix.com^
 ||flickystream.mov^
 ||flive.st^
@@ -473,6 +473,7 @@
 ||moviesfoundonline.com^
 ||moviesnipipay.me^
 ||movy.fyi^
+||movy.pw^
 ||movy.sc^
 ||msft-store.tplant.com.au^
 ||multishows.top^
@@ -507,6 +508,7 @@
 ||ntv.cx^
 ||ntv.st^
 ||ntvs.cx^
+||ntvstream.top^
 ||ntvx.link^
 ||nukkard.com^
 ||nullbeat.thevolecitor.qzz.io^
@@ -1059,6 +1061,7 @@
 ||xdcc.eu^
 ||xdmovies.com^
 ||xtreme-wrestling-downloads.com^
+||xyzstreams.space^
 ||yenime.net^
 ||yeshd.net^
 ||yifymovies.xyz^
@@ -1164,6 +1167,7 @@
 ! 0.0.0.0 anime7.download
 ! 0.0.0.0 animecountdown.com
 ! 0.0.0.0 animedex.fun
+! 0.0.0.0 animeheaven.me
 ! 0.0.0.0 animekarmalist.com
 ! 0.0.0.0 animekhor.org
 ! 0.0.0.0 animeonsen.xyz
@@ -1346,7 +1350,6 @@
 ! 0.0.0.0 films.waploaded.com
 ! 0.0.0.0 filmzie.com
 ! 0.0.0.0 find-movie.info
-! 0.0.0.0 fli.cx
 ! 0.0.0.0 flickmetrix.com
 ! 0.0.0.0 flickystream.mov
 ! 0.0.0.0 flive.st
@@ -1558,6 +1561,7 @@
 ! 0.0.0.0 moviesfoundonline.com
 ! 0.0.0.0 moviesnipipay.me
 ! 0.0.0.0 movy.fyi
+! 0.0.0.0 movy.pw
 ! 0.0.0.0 movy.sc
 ! 0.0.0.0 msft-store.tplant.com.au
 ! 0.0.0.0 multishows.top
@@ -1592,6 +1596,7 @@
 ! 0.0.0.0 ntv.cx
 ! 0.0.0.0 ntv.st
 ! 0.0.0.0 ntvs.cx
+! 0.0.0.0 ntvstream.top
 ! 0.0.0.0 ntvx.link
 ! 0.0.0.0 nukkard.com
 ! 0.0.0.0 nullbeat.thevolecitor.qzz.io
@@ -2144,6 +2149,7 @@
 ! 0.0.0.0 xdcc.eu
 ! 0.0.0.0 xdmovies.com
 ! 0.0.0.0 xtreme-wrestling-downloads.com
+! 0.0.0.0 xyzstreams.space
 ! 0.0.0.0 yenime.net
 ! 0.0.0.0 yeshd.net
 ! 0.0.0.0 yifymovies.xyz

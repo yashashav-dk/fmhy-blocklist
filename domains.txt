@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1082 domains | updated 2026-12-25T09:59:37Z
+# 1085 domains | updated 2026-12-26T09:32:12Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -75,6 +75,7 @@ anime.way2movies.vip
 anime7.download
 animecountdown.com
 animedex.fun
+animeheaven.me
 animekarmalist.com
 animekhor.org
 animeonsen.xyz
@@ -257,7 +258,6 @@ filmpolski.pl
 films.waploaded.com
 filmzie.com
 find-movie.info
-fli.cx
 flickmetrix.com
 flickystream.mov
 flive.st
@@ -469,6 +469,7 @@ moviescountdown.com
 moviesfoundonline.com
 moviesnipipay.me
 movy.fyi
+movy.pw
 movy.sc
 msft-store.tplant.com.au
 multishows.top
@@ -503,6 +504,7 @@ noxx.gg
 ntv.cx
 ntv.st
 ntvs.cx
+ntvstream.top
 ntvx.link
 nukkard.com
 nullbeat.thevolecitor.qzz.io
@@ -1055,6 +1057,7 @@ x27.html
 xdcc.eu
 xdmovies.com
 xtreme-wrestling-downloads.com
+xyzstreams.space
 yenime.net
 yeshd.net
 yifymovies.xyz
