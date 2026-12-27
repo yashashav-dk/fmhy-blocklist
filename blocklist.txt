@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1085 domains)
-! Last updated: 2026-12-26T09:32:12Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1084 domains)
+! Last updated: 2026-12-27T09:56:01Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -24,7 +24,7 @@
 ||2ecbbd610840-trakt.baby-beamup.club^
 ||35mm.online^
 ||3eyedraven.watch^
-||4khdhub.one^
+||4khdhub.lol^
 ||4movie.in^
 ||720pier.ru^
 ||7movies.fyi^
@@ -45,7 +45,6 @@
 ||afterdusk.app^
 ||ahdaf-kooora.net^
 ||aiostreams.org^
-||allmanga.to^
 ||allwrestling24.com^
 ||althub.co.za^
 ||amenzb.moe^
@@ -149,6 +148,7 @@
 ||bingebox.st^
 ||bingebox24.org^
 ||bingeflix.tv^
+||bingr.ac^
 ||bingr.st^
 ||binsearch.info^
 ||blog.decryption.net.au^
@@ -262,6 +262,7 @@
 ||films.waploaded.com^
 ||filmzie.com^
 ||find-movie.info^
+||fli.cx^
 ||flickmetrix.com^
 ||flickystream.mov^
 ||flive.st^
@@ -321,6 +322,7 @@
 ||hexa.su^
 ||hi10anime.com^
 ||hianime.help^
+||hidescore.com^
 ||hinatatv.site^
 ||hindmoviez.cafe^
 ||hivex.stream^
@@ -394,6 +396,7 @@
 ||lemovie.site^
 ||lightcone.org^
 ||lightflix.app^
+||lite.anipm.pk^
 ||livelive24.com^
 ||livelive24.st^
 ||livepush.io^
@@ -473,7 +476,6 @@
 ||moviesfoundonline.com^
 ||moviesnipipay.me^
 ||movy.fyi^
-||movy.pw^
 ||movy.sc^
 ||msft-store.tplant.com.au^
 ||multishows.top^
@@ -534,7 +536,7 @@
 ||omega.gg^
 ||ondemand.st^
 ||onhockey.tv^
-||onionplay.ae^
+||onionplay.media^
 ||opensourcealternative.to^
 ||orga.cat^
 ||orionoid.com^
@@ -698,7 +700,6 @@
 ||store.rg^
 ||streamcorner.cloud^
 ||streamcorner.foo^
-||streamcorner.fun^
 ||streameast.ga^
 ||streameast.ph^
 ||streamex.hn^
@@ -715,7 +716,6 @@
 ||stremio-addons.net^
 ||stremio.ar0.eu^
 ||stremioorigin.com^
-||strexoplayer.onrender.com^
 ||strims24.st^
 ||strmcrnr.st^
 ||strmfree.link^
@@ -771,7 +771,7 @@
 ||thugtv.cc^
 ||tiii.me^
 ||tim-streams.com^
-||timesoccertv.com^
+||timesoccer.tv^
 ||timstreams.co.rw^
 ||tivimate.com^
 ||tiz-cycling.tv^
@@ -903,7 +903,6 @@
 ||www.animefillerguide.com^
 ||www.animefillerlist.com^
 ||www.animeout.xyz^
-||www.animeparadise.moe^
 ||www.aniraku.tech^
 ||www.anirena.com^
 ||www.atlasofwonders.com^
@@ -935,7 +934,7 @@
 ||www.entertainme.fun^
 ||www.eyedex.org^
 ||www.fawanews.sc^
-||www.fctv33go.rest^
+||www.fctv33go.casa^
 ||www.fileeagle.com^
 ||www.filepuma.com^
 ||www.filmgo.live^
@@ -1112,7 +1111,7 @@
 ! 0.0.0.0 2ecbbd610840-trakt.baby-beamup.club
 ! 0.0.0.0 35mm.online
 ! 0.0.0.0 3eyedraven.watch
-! 0.0.0.0 4khdhub.one
+! 0.0.0.0 4khdhub.lol
 ! 0.0.0.0 4movie.in
 ! 0.0.0.0 720pier.ru
 ! 0.0.0.0 7movies.fyi
@@ -1133,7 +1132,6 @@
 ! 0.0.0.0 afterdusk.app
 ! 0.0.0.0 ahdaf-kooora.net
 ! 0.0.0.0 aiostreams.org
-! 0.0.0.0 allmanga.to
 ! 0.0.0.0 allwrestling24.com
 ! 0.0.0.0 althub.co.za
 ! 0.0.0.0 amenzb.moe
@@ -1237,6 +1235,7 @@
 ! 0.0.0.0 bingebox.st
 ! 0.0.0.0 bingebox24.org
 ! 0.0.0.0 bingeflix.tv
+! 0.0.0.0 bingr.ac
 ! 0.0.0.0 bingr.st
 ! 0.0.0.0 binsearch.info
 ! 0.0.0.0 blog.decryption.net.au
@@ -1350,6 +1349,7 @@
 ! 0.0.0.0 films.waploaded.com
 ! 0.0.0.0 filmzie.com
 ! 0.0.0.0 find-movie.info
+! 0.0.0.0 fli.cx
 ! 0.0.0.0 flickmetrix.com
 ! 0.0.0.0 flickystream.mov
 ! 0.0.0.0 flive.st
@@ -1409,6 +1409,7 @@
 ! 0.0.0.0 hexa.su
 ! 0.0.0.0 hi10anime.com
 ! 0.0.0.0 hianime.help
+! 0.0.0.0 hidescore.com
 ! 0.0.0.0 hinatatv.site
 ! 0.0.0.0 hindmoviez.cafe
 ! 0.0.0.0 hivex.stream
@@ -1482,6 +1483,7 @@
 ! 0.0.0.0 lemovie.site
 ! 0.0.0.0 lightcone.org
 ! 0.0.0.0 lightflix.app
+! 0.0.0.0 lite.anipm.pk
 ! 0.0.0.0 livelive24.com
 ! 0.0.0.0 livelive24.st
 ! 0.0.0.0 livepush.io
@@ -1561,7 +1563,6 @@
 ! 0.0.0.0 moviesfoundonline.com
 ! 0.0.0.0 moviesnipipay.me
 ! 0.0.0.0 movy.fyi
-! 0.0.0.0 movy.pw
 ! 0.0.0.0 movy.sc
 ! 0.0.0.0 msft-store.tplant.com.au
 ! 0.0.0.0 multishows.top
@@ -1622,7 +1623,7 @@
 ! 0.0.0.0 omega.gg
 ! 0.0.0.0 ondemand.st
 ! 0.0.0.0 onhockey.tv
-! 0.0.0.0 onionplay.ae
+! 0.0.0.0 onionplay.media
 ! 0.0.0.0 opensourcealternative.to
 ! 0.0.0.0 orga.cat
 ! 0.0.0.0 orionoid.com
@@ -1786,7 +1787,6 @@
 ! 0.0.0.0 store.rg
 ! 0.0.0.0 streamcorner.cloud
 ! 0.0.0.0 streamcorner.foo
-! 0.0.0.0 streamcorner.fun
 ! 0.0.0.0 streameast.ga
 ! 0.0.0.0 streameast.ph
 ! 0.0.0.0 streamex.hn
@@ -1803,7 +1803,6 @@
 ! 0.0.0.0 stremio-addons.net
 ! 0.0.0.0 stremio.ar0.eu
 ! 0.0.0.0 stremioorigin.com
-! 0.0.0.0 strexoplayer.onrender.com
 ! 0.0.0.0 strims24.st
 ! 0.0.0.0 strmcrnr.st
 ! 0.0.0.0 strmfree.link
@@ -1859,7 +1858,7 @@
 ! 0.0.0.0 thugtv.cc
 ! 0.0.0.0 tiii.me
 ! 0.0.0.0 tim-streams.com
-! 0.0.0.0 timesoccertv.com
+! 0.0.0.0 timesoccer.tv
 ! 0.0.0.0 timstreams.co.rw
 ! 0.0.0.0 tivimate.com
 ! 0.0.0.0 tiz-cycling.tv
@@ -1991,7 +1990,6 @@
 ! 0.0.0.0 www.animefillerguide.com
 ! 0.0.0.0 www.animefillerlist.com
 ! 0.0.0.0 www.animeout.xyz
-! 0.0.0.0 www.animeparadise.moe
 ! 0.0.0.0 www.aniraku.tech
 ! 0.0.0.0 www.anirena.com
 ! 0.0.0.0 www.atlasofwonders.com
@@ -2023,7 +2021,7 @@
 ! 0.0.0.0 www.entertainme.fun
 ! 0.0.0.0 www.eyedex.org
 ! 0.0.0.0 www.fawanews.sc
-! 0.0.0.0 www.fctv33go.rest
+! 0.0.0.0 www.fctv33go.casa
 ! 0.0.0.0 www.fileeagle.com
 ! 0.0.0.0 www.filepuma.com
 ! 0.0.0.0 www.filmgo.live

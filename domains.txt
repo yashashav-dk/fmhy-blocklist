@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1085 domains | updated 2026-12-26T09:32:12Z
+# 1084 domains | updated 2026-12-27T09:56:01Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -20,7 +20,7 @@
 2ecbbd610840-trakt.baby-beamup.club
 35mm.online
 3eyedraven.watch
-4khdhub.one
+4khdhub.lol
 4movie.in
 720pier.ru
 7movies.fyi
@@ -41,7 +41,6 @@ aficatalog.afi.com
 afterdusk.app
 ahdaf-kooora.net
 aiostreams.org
-allmanga.to
 allwrestling24.com
 althub.co.za
 amenzb.moe
@@ -145,6 +144,7 @@ bingebang.sx
 bingebox.st
 bingebox24.org
 bingeflix.tv
+bingr.ac
 bingr.st
 binsearch.info
 blog.decryption.net.au
@@ -258,6 +258,7 @@ filmpolski.pl
 films.waploaded.com
 filmzie.com
 find-movie.info
+fli.cx
 flickmetrix.com
 flickystream.mov
 flive.st
@@ -317,6 +318,7 @@ heartive.watch
 hexa.su
 hi10anime.com
 hianime.help
+hidescore.com
 hinatatv.site
 hindmoviez.cafe
 hivex.stream
@@ -390,6 +392,7 @@ kyren.moe
 lemovie.site
 lightcone.org
 lightflix.app
+lite.anipm.pk
 livelive24.com
 livelive24.st
 livepush.io
@@ -469,7 +472,6 @@ moviescountdown.com
 moviesfoundonline.com
 moviesnipipay.me
 movy.fyi
-movy.pw
 movy.sc
 msft-store.tplant.com.au
 multishows.top
@@ -530,7 +532,7 @@ olympiclive.me
 omega.gg
 ondemand.st
 onhockey.tv
-onionplay.ae
+onionplay.media
 opensourcealternative.to
 orga.cat
 orionoid.com
@@ -694,7 +696,6 @@ stellar.rip
 store.rg
 streamcorner.cloud
 streamcorner.foo
-streamcorner.fun
 streameast.ga
 streameast.ph
 streamex.hn
@@ -711,7 +712,6 @@ streamwatch.online
 stremio-addons.net
 stremio.ar0.eu
 stremioorigin.com
-strexoplayer.onrender.com
 strims24.st
 strmcrnr.st
 strmfree.link
@@ -767,7 +767,7 @@ theyshootzombies.com
 thugtv.cc
 tiii.me
 tim-streams.com
-timesoccertv.com
+timesoccer.tv
 timstreams.co.rw
 tivimate.com
 tiz-cycling.tv
@@ -899,7 +899,6 @@ www.animechiby.com
 www.animefillerguide.com
 www.animefillerlist.com
 www.animeout.xyz
-www.animeparadise.moe
 www.aniraku.tech
 www.anirena.com
 www.atlasofwonders.com
@@ -931,7 +930,7 @@ www.enma.lol
 www.entertainme.fun
 www.eyedex.org
 www.fawanews.sc
-www.fctv33go.rest
+www.fctv33go.casa
 www.fileeagle.com
 www.filepuma.com
 www.filmgo.live
