@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1084 domains | updated 2026-12-27T09:56:01Z
+# 1096 domains | updated 2026-12-28T10:58:52Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -28,12 +28,14 @@
 7movies.mn
 7plus.com.au
 7shows.st
+7stream.dpdns.org
 9animstv.to
 aaronperris.com
 addon-manager.viren070.me
 addonsfortheweebs.midnightignite.me
 adrama.app
 aegisub.org
+aether.bar
 aether.cx
 aether.ist
 aether.st
@@ -43,6 +45,7 @@ ahdaf-kooora.net
 aiostreams.org
 allwrestling24.com
 althub.co.za
+amasian.tv
 amenzb.moe
 ani.nz
 ani.pm
@@ -166,6 +169,7 @@ cinebytv.com
 cinefork.net
 cinefy.cc
 cinejoy.pk
+cinelet.com
 cinelite.st
 cinelove.top
 cinemacity.cc
@@ -204,6 +208,7 @@ daddylive.pk
 dailycommercials.com
 danstore.kavangi.co.ke
 daoban.lol
+daoban.mom
 ddlbase.com
 deaffestonlinecinema.eventive.org
 deafmovie.org
@@ -223,7 +228,7 @@ dramacountdown.com
 dramaday.me
 dramafren.org
 dramahood.mom
-dramahq.tv
+dramahq.to
 dubmorrow.com
 dulo.foo
 dvdeez.top
@@ -241,7 +246,6 @@ everythingmoe.com
 exp.tv
 ext.to
 extranet.torrentbay.st
-eztvx.to
 falconstreams.st
 fameboxd.com
 famelack.com
@@ -321,6 +325,7 @@ hianime.help
 hidescore.com
 hinatatv.site
 hindmoviez.cafe
+histream.dpdns.org
 hivex.stream
 hkmdb.com
 hollymoviehd.cc
@@ -445,6 +450,7 @@ mkvdrama.net
 mlblive.net
 mmafull.com
 mmareplayall.com
+moana.st
 moanatv.lfmx.app
 moanatv.live
 mobilism-ranks.md
@@ -465,12 +471,15 @@ movienerds.site
 movienig.ht
 movieo.me
 movieparadise.org
+moviepire.org
+moviepire.ru
 movieplex.online
 moviepooper.com
 moviescenemap.com
 moviescountdown.com
 moviesfoundonline.com
 moviesnipipay.me
+movigato.lol
 movy.fyi
 movy.sc
 msft-store.tplant.com.au
@@ -545,6 +554,7 @@ pahe.ink
 pahenime.com
 partitioned-cookies.md
 paste.to
+pengu.uk
 phi-phenomenon.org
 phland.org
 phonofilm.cc
@@ -708,6 +718,7 @@ streamlyfun.nl
 streamsports99.is
 streamsports99.website
 streamtim.com
+streamultrashq.com
 streamwatch.online
 stremio-addons.net
 stremio.ar0.eu
@@ -1053,6 +1064,7 @@ www.xdcc.eu
 www.yfanefa.com
 www4.fusionmovies.to
 x27.html
+xanime.me
 xdcc.eu
 xdmovies.com
 xtreme-wrestling-downloads.com

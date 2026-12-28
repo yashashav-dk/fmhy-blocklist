@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1084 domains)
-! Last updated: 2026-12-27T09:56:01Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1096 domains)
+! Last updated: 2026-12-28T10:58:52Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -32,12 +32,14 @@
 ||7movies.mn^
 ||7plus.com.au^
 ||7shows.st^
+||7stream.dpdns.org^
 ||9animstv.to^
 ||aaronperris.com^
 ||addon-manager.viren070.me^
 ||addonsfortheweebs.midnightignite.me^
 ||adrama.app^
 ||aegisub.org^
+||aether.bar^
 ||aether.cx^
 ||aether.ist^
 ||aether.st^
@@ -47,6 +49,7 @@
 ||aiostreams.org^
 ||allwrestling24.com^
 ||althub.co.za^
+||amasian.tv^
 ||amenzb.moe^
 ||ani.nz^
 ||ani.pm^
@@ -170,6 +173,7 @@
 ||cinefork.net^
 ||cinefy.cc^
 ||cinejoy.pk^
+||cinelet.com^
 ||cinelite.st^
 ||cinelove.top^
 ||cinemacity.cc^
@@ -208,6 +212,7 @@
 ||dailycommercials.com^
 ||danstore.kavangi.co.ke^
 ||daoban.lol^
+||daoban.mom^
 ||ddlbase.com^
 ||deaffestonlinecinema.eventive.org^
 ||deafmovie.org^
@@ -227,7 +232,7 @@
 ||dramaday.me^
 ||dramafren.org^
 ||dramahood.mom^
-||dramahq.tv^
+||dramahq.to^
 ||dubmorrow.com^
 ||dulo.foo^
 ||dvdeez.top^
@@ -245,7 +250,6 @@
 ||exp.tv^
 ||ext.to^
 ||extranet.torrentbay.st^
-||eztvx.to^
 ||falconstreams.st^
 ||fameboxd.com^
 ||famelack.com^
@@ -325,6 +329,7 @@
 ||hidescore.com^
 ||hinatatv.site^
 ||hindmoviez.cafe^
+||histream.dpdns.org^
 ||hivex.stream^
 ||hkmdb.com^
 ||hollymoviehd.cc^
@@ -449,6 +454,7 @@
 ||mlblive.net^
 ||mmafull.com^
 ||mmareplayall.com^
+||moana.st^
 ||moanatv.lfmx.app^
 ||moanatv.live^
 ||mobilism-ranks.md^
@@ -469,12 +475,15 @@
 ||movienig.ht^
 ||movieo.me^
 ||movieparadise.org^
+||moviepire.org^
+||moviepire.ru^
 ||movieplex.online^
 ||moviepooper.com^
 ||moviescenemap.com^
 ||moviescountdown.com^
 ||moviesfoundonline.com^
 ||moviesnipipay.me^
+||movigato.lol^
 ||movy.fyi^
 ||movy.sc^
 ||msft-store.tplant.com.au^
@@ -549,6 +558,7 @@
 ||pahenime.com^
 ||partitioned-cookies.md^
 ||paste.to^
+||pengu.uk^
 ||phi-phenomenon.org^
 ||phland.org^
 ||phonofilm.cc^
@@ -712,6 +722,7 @@
 ||streamsports99.is^
 ||streamsports99.website^
 ||streamtim.com^
+||streamultrashq.com^
 ||streamwatch.online^
 ||stremio-addons.net^
 ||stremio.ar0.eu^
@@ -1057,6 +1068,7 @@
 ||www.yfanefa.com^
 ||www4.fusionmovies.to^
 ||x27.html^
+||xanime.me^
 ||xdcc.eu^
 ||xdmovies.com^
 ||xtreme-wrestling-downloads.com^
@@ -1119,12 +1131,14 @@
 ! 0.0.0.0 7movies.mn
 ! 0.0.0.0 7plus.com.au
 ! 0.0.0.0 7shows.st
+! 0.0.0.0 7stream.dpdns.org
 ! 0.0.0.0 9animstv.to
 ! 0.0.0.0 aaronperris.com
 ! 0.0.0.0 addon-manager.viren070.me
 ! 0.0.0.0 addonsfortheweebs.midnightignite.me
 ! 0.0.0.0 adrama.app
 ! 0.0.0.0 aegisub.org
+! 0.0.0.0 aether.bar
 ! 0.0.0.0 aether.cx
 ! 0.0.0.0 aether.ist
 ! 0.0.0.0 aether.st
@@ -1134,6 +1148,7 @@
 ! 0.0.0.0 aiostreams.org
 ! 0.0.0.0 allwrestling24.com
 ! 0.0.0.0 althub.co.za
+! 0.0.0.0 amasian.tv
 ! 0.0.0.0 amenzb.moe
 ! 0.0.0.0 ani.nz
 ! 0.0.0.0 ani.pm
@@ -1257,6 +1272,7 @@
 ! 0.0.0.0 cinefork.net
 ! 0.0.0.0 cinefy.cc
 ! 0.0.0.0 cinejoy.pk
+! 0.0.0.0 cinelet.com
 ! 0.0.0.0 cinelite.st
 ! 0.0.0.0 cinelove.top
 ! 0.0.0.0 cinemacity.cc
@@ -1295,6 +1311,7 @@
 ! 0.0.0.0 dailycommercials.com
 ! 0.0.0.0 danstore.kavangi.co.ke
 ! 0.0.0.0 daoban.lol
+! 0.0.0.0 daoban.mom
 ! 0.0.0.0 ddlbase.com
 ! 0.0.0.0 deaffestonlinecinema.eventive.org
 ! 0.0.0.0 deafmovie.org
@@ -1314,7 +1331,7 @@
 ! 0.0.0.0 dramaday.me
 ! 0.0.0.0 dramafren.org
 ! 0.0.0.0 dramahood.mom
-! 0.0.0.0 dramahq.tv
+! 0.0.0.0 dramahq.to
 ! 0.0.0.0 dubmorrow.com
 ! 0.0.0.0 dulo.foo
 ! 0.0.0.0 dvdeez.top
@@ -1332,7 +1349,6 @@
 ! 0.0.0.0 exp.tv
 ! 0.0.0.0 ext.to
 ! 0.0.0.0 extranet.torrentbay.st
-! 0.0.0.0 eztvx.to
 ! 0.0.0.0 falconstreams.st
 ! 0.0.0.0 fameboxd.com
 ! 0.0.0.0 famelack.com
@@ -1412,6 +1428,7 @@
 ! 0.0.0.0 hidescore.com
 ! 0.0.0.0 hinatatv.site
 ! 0.0.0.0 hindmoviez.cafe
+! 0.0.0.0 histream.dpdns.org
 ! 0.0.0.0 hivex.stream
 ! 0.0.0.0 hkmdb.com
 ! 0.0.0.0 hollymoviehd.cc
@@ -1536,6 +1553,7 @@
 ! 0.0.0.0 mlblive.net
 ! 0.0.0.0 mmafull.com
 ! 0.0.0.0 mmareplayall.com
+! 0.0.0.0 moana.st
 ! 0.0.0.0 moanatv.lfmx.app
 ! 0.0.0.0 moanatv.live
 ! 0.0.0.0 mobilism-ranks.md
@@ -1556,12 +1574,15 @@
 ! 0.0.0.0 movienig.ht
 ! 0.0.0.0 movieo.me
 ! 0.0.0.0 movieparadise.org
+! 0.0.0.0 moviepire.org
+! 0.0.0.0 moviepire.ru
 ! 0.0.0.0 movieplex.online
 ! 0.0.0.0 moviepooper.com
 ! 0.0.0.0 moviescenemap.com
 ! 0.0.0.0 moviescountdown.com
 ! 0.0.0.0 moviesfoundonline.com
 ! 0.0.0.0 moviesnipipay.me
+! 0.0.0.0 movigato.lol
 ! 0.0.0.0 movy.fyi
 ! 0.0.0.0 movy.sc
 ! 0.0.0.0 msft-store.tplant.com.au
@@ -1636,6 +1657,7 @@
 ! 0.0.0.0 pahenime.com
 ! 0.0.0.0 partitioned-cookies.md
 ! 0.0.0.0 paste.to
+! 0.0.0.0 pengu.uk
 ! 0.0.0.0 phi-phenomenon.org
 ! 0.0.0.0 phland.org
 ! 0.0.0.0 phonofilm.cc
@@ -1799,6 +1821,7 @@
 ! 0.0.0.0 streamsports99.is
 ! 0.0.0.0 streamsports99.website
 ! 0.0.0.0 streamtim.com
+! 0.0.0.0 streamultrashq.com
 ! 0.0.0.0 streamwatch.online
 ! 0.0.0.0 stremio-addons.net
 ! 0.0.0.0 stremio.ar0.eu
@@ -2144,6 +2167,7 @@
 ! 0.0.0.0 www.yfanefa.com
 ! 0.0.0.0 www4.fusionmovies.to
 ! 0.0.0.0 x27.html
+! 0.0.0.0 xanime.me
 ! 0.0.0.0 xdcc.eu
 ! 0.0.0.0 xdmovies.com
 ! 0.0.0.0 xtreme-wrestling-downloads.com
