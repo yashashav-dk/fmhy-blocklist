@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1096 domains | updated 2026-12-28T10:58:52Z
+# 1094 domains | updated 2026-12-29T10:35:59Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -64,7 +64,6 @@ anigato.lol
 anihosts.xyz
 anihq.cc
 anikage.cc
-anikoto.site
 anikura.club
 anilight.live
 anilinks.neocities.org
@@ -104,7 +103,10 @@ anistream.one
 anivault.moe
 anixo.cfd
 anixo.live
+aniyan.ch
+aniyan.me
 aniyan.to
+aniyan.tv
 anizone.to
 anonops.com
 anv.to
@@ -193,6 +195,7 @@ com.spocky.projengmenu
 commodore.software
 comvie.lol
 condensedaudiocatalog.com
+coreflix.tv
 countdown.tv
 cracksurl.com
 crichd.es
@@ -319,6 +322,7 @@ hdhub4u.fr
 hdplay4u.net
 hdtoday.com.tr
 heartive.watch
+hesgoal.team
 hexa.su
 hi10anime.com
 hianime.help
@@ -701,13 +705,10 @@ srstop.link
 ssrmovies.blue
 status.banime.top
 status.miruro.com
-status.streamea.st
 stellar.rip
 store.rg
 streamcorner.cloud
 streamcorner.foo
-streameast.ga
-streameast.ph
 streamex.hn
 streamex.ws
 streamfree.top
@@ -772,6 +773,7 @@ thenkiri.com
 thepiratebay.org
 theshowgrid.com
 thesilentlibrary.com
+thesubtitledb.org
 thetvapp.plus
 thewiki.moe
 theyshootzombies.com
@@ -822,8 +824,6 @@ up-next.dontwanttos.top
 uptime.ibbylabs.dev
 usenet.rexum.space
 v2.sportsurge.net
-v2.streameast.ga
-v5.gostreameast.link
 vanillo.tv
 vaughn.live
 vaultplayer.co.uk
@@ -912,6 +912,7 @@ www.animefillerlist.com
 www.animeout.xyz
 www.aniraku.tech
 www.anirena.com
+www.anivault.co
 www.atlasofwonders.com
 www.atomcentral.com
 www.aurorascreen.mov
@@ -1018,9 +1019,6 @@ www.sport-video.org.ua
 www.squidtv.net
 www.stagatv.com
 www.starringthecomputer.com
-www.streameast.cf
-www.streameast.ch
-www.streameast.fi
 www.subs4free.info
 www.subtitlecat.com
 www.subvault.tv
