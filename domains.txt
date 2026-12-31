@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1094 domains | updated 2026-12-30T10:25:36Z
+# 1095 domains | updated 2026-12-31T10:22:52Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -21,7 +21,7 @@
 35mm.online
 3eyedraven.watch
 4khdhub.lol
-4movie.in
+4movie.sbs
 720pier.ru
 7movies.fyi
 7movies.la
@@ -186,6 +186,7 @@ cinetaro.mov
 cinetimes.org
 cinetrii.com
 cinevid.link
+cinevid.sbs
 cli.club
 clients.md
 clipbox.mov
@@ -210,6 +211,7 @@ daddylive.mov
 daddylive.pk
 dailycommercials.com
 danstore.kavangi.co.ke
+daoban.live
 daoban.lol
 daoban.mom
 ddlbase.com
@@ -402,7 +404,6 @@ lemovie.site
 lightcone.org
 lightflix.app
 lite.anipm.pk
-livelive24.com
 livelive24.st
 livepush.io
 livetv.sx
