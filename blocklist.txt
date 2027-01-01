@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1095 domains)
-! Last updated: 2026-12-31T10:22:52Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1099 domains)
+! Last updated: 2027-01-01T10:48:25Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -424,6 +424,7 @@
 ||luciferdonghua.in^
 ||lumotv.co.uk^
 ||lunarx.cz^
+||lurker.chat^
 ||m-zone.cc^
 ||m-zone.org^
 ||m2box.org^
@@ -466,6 +467,7 @@
 ||modlist.in^
 ||moonflix.com^
 ||moonflix.website^
+||moovie.fun^
 ||motomundo.net^
 ||moum.top^
 ||movi47.site^
@@ -630,6 +632,7 @@
 ||retrosystemsrevival.blogspot.com^
 ||revoldiv.com^
 ||ridomovie.to^
+||ring-channel-tv.emergent.host^
 ||rips.cc^
 ||rivestream.cz^
 ||rivestream.pro^
@@ -864,6 +867,7 @@
 ||watch.versusmedia.com^
 ||watchanimez.me^
 ||watched.cx^
+||watchly.bz^
 ||watchorbit.me^
 ||watchprowrestling.store^
 ||watchreplay.net^
@@ -1522,6 +1526,7 @@
 ! 0.0.0.0 luciferdonghua.in
 ! 0.0.0.0 lumotv.co.uk
 ! 0.0.0.0 lunarx.cz
+! 0.0.0.0 lurker.chat
 ! 0.0.0.0 m-zone.cc
 ! 0.0.0.0 m-zone.org
 ! 0.0.0.0 m2box.org
@@ -1564,6 +1569,7 @@
 ! 0.0.0.0 modlist.in
 ! 0.0.0.0 moonflix.com
 ! 0.0.0.0 moonflix.website
+! 0.0.0.0 moovie.fun
 ! 0.0.0.0 motomundo.net
 ! 0.0.0.0 moum.top
 ! 0.0.0.0 movi47.site
@@ -1728,6 +1734,7 @@
 ! 0.0.0.0 retrosystemsrevival.blogspot.com
 ! 0.0.0.0 revoldiv.com
 ! 0.0.0.0 ridomovie.to
+! 0.0.0.0 ring-channel-tv.emergent.host
 ! 0.0.0.0 rips.cc
 ! 0.0.0.0 rivestream.cz
 ! 0.0.0.0 rivestream.pro
@@ -1962,6 +1969,7 @@
 ! 0.0.0.0 watch.versusmedia.com
 ! 0.0.0.0 watchanimez.me
 ! 0.0.0.0 watched.cx
+! 0.0.0.0 watchly.bz
 ! 0.0.0.0 watchorbit.me
 ! 0.0.0.0 watchprowrestling.store
 ! 0.0.0.0 watchreplay.net

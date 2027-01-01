@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1095 domains | updated 2026-12-31T10:22:52Z
+# 1099 domains | updated 2027-01-01T10:48:25Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -420,6 +420,7 @@ lrepacks.net
 luciferdonghua.in
 lumotv.co.uk
 lunarx.cz
+lurker.chat
 m-zone.cc
 m-zone.org
 m2box.org
@@ -462,6 +463,7 @@ mobilism-ranks.md
 modlist.in
 moonflix.com
 moonflix.website
+moovie.fun
 motomundo.net
 moum.top
 movi47.site
@@ -626,6 +628,7 @@ retrostrange.com
 retrosystemsrevival.blogspot.com
 revoldiv.com
 ridomovie.to
+ring-channel-tv.emergent.host
 rips.cc
 rivestream.cz
 rivestream.pro
@@ -860,6 +863,7 @@ watch.typetype.video
 watch.versusmedia.com
 watchanimez.me
 watched.cx
+watchly.bz
 watchorbit.me
 watchprowrestling.store
 watchreplay.net
