@@ -1,6 +1,6 @@
 ! Title: FMHY Binge Blocker
-! Description: Auto-generated blocklist from FMHY + Wotaku (1099 domains)
-! Last updated: 2027-01-01T10:48:25Z
+! Description: Auto-generated blocklist from FMHY + Wotaku (1102 domains)
+! Last updated: 2027-01-02T09:59:47Z
 ! Homepage: https://github.com/yashashav-dk/fmhy-blocklist
 ! License: MIT
 !
@@ -238,6 +238,7 @@
 ||dramafren.org^
 ||dramahood.mom^
 ||dramahq.to^
+||dramahq.tv^
 ||dubmorrow.com^
 ||dulo.foo^
 ||dvdeez.top^
@@ -324,7 +325,7 @@
 ||hayase.watch^
 ||hdclump.com^
 ||hdencode.org^
-||hdhub4u.fr^
+||hdhub4u.md^
 ||hdplay4u.net^
 ||hdtoday.com.tr^
 ||heartive.watch^
@@ -467,7 +468,7 @@
 ||modlist.in^
 ||moonflix.com^
 ||moonflix.website^
-||moovie.fun^
+||moovie.sbs^
 ||motomundo.net^
 ||moum.top^
 ||movi47.site^
@@ -627,6 +628,7 @@
 ||replay.nontonx.com^
 ||restatus.me^
 ||retroflix.org^
+||retroguideapp.com^
 ||retroshare.cc^
 ||retrostrange.com^
 ||retrosystemsrevival.blogspot.com^
@@ -733,7 +735,9 @@
 ||stremio.ar0.eu^
 ||stremioorigin.com^
 ||strims24.st^
+||strmcrnr.foo^
 ||strmcrnr.st^
+||strmcrnr.top^
 ||strmfree.link^
 ||strmfree.pk^
 ||strmfree.st^
@@ -927,7 +931,6 @@
 ||www.aurorascreen.mov^
 ||www.aurorascreen.org^
 ||www.b98.tv^
-||www.backwhentv.com^
 ||www.best-moviez.ws^
 ||www.bingeclock.com^
 ||www.bintv.app^
@@ -1340,6 +1343,7 @@
 ! 0.0.0.0 dramafren.org
 ! 0.0.0.0 dramahood.mom
 ! 0.0.0.0 dramahq.to
+! 0.0.0.0 dramahq.tv
 ! 0.0.0.0 dubmorrow.com
 ! 0.0.0.0 dulo.foo
 ! 0.0.0.0 dvdeez.top
@@ -1426,7 +1430,7 @@
 ! 0.0.0.0 hayase.watch
 ! 0.0.0.0 hdclump.com
 ! 0.0.0.0 hdencode.org
-! 0.0.0.0 hdhub4u.fr
+! 0.0.0.0 hdhub4u.md
 ! 0.0.0.0 hdplay4u.net
 ! 0.0.0.0 hdtoday.com.tr
 ! 0.0.0.0 heartive.watch
@@ -1569,7 +1573,7 @@
 ! 0.0.0.0 modlist.in
 ! 0.0.0.0 moonflix.com
 ! 0.0.0.0 moonflix.website
-! 0.0.0.0 moovie.fun
+! 0.0.0.0 moovie.sbs
 ! 0.0.0.0 motomundo.net
 ! 0.0.0.0 moum.top
 ! 0.0.0.0 movi47.site
@@ -1729,6 +1733,7 @@
 ! 0.0.0.0 replay.nontonx.com
 ! 0.0.0.0 restatus.me
 ! 0.0.0.0 retroflix.org
+! 0.0.0.0 retroguideapp.com
 ! 0.0.0.0 retroshare.cc
 ! 0.0.0.0 retrostrange.com
 ! 0.0.0.0 retrosystemsrevival.blogspot.com
@@ -1835,7 +1840,9 @@
 ! 0.0.0.0 stremio.ar0.eu
 ! 0.0.0.0 stremioorigin.com
 ! 0.0.0.0 strims24.st
+! 0.0.0.0 strmcrnr.foo
 ! 0.0.0.0 strmcrnr.st
+! 0.0.0.0 strmcrnr.top
 ! 0.0.0.0 strmfree.link
 ! 0.0.0.0 strmfree.pk
 ! 0.0.0.0 strmfree.st
@@ -2029,7 +2036,6 @@
 ! 0.0.0.0 www.aurorascreen.mov
 ! 0.0.0.0 www.aurorascreen.org
 ! 0.0.0.0 www.b98.tv
-! 0.0.0.0 www.backwhentv.com
 ! 0.0.0.0 www.best-moviez.ws
 ! 0.0.0.0 www.bingeclock.com
 ! 0.0.0.0 www.bintv.app

@@ -1,5 +1,5 @@
 # FMHY Binge Blocker — plain domain list
-# 1099 domains | updated 2027-01-01T10:48:25Z
+# 1102 domains | updated 2027-01-02T09:59:47Z
 # https://github.com/yashashav-dk/fmhy-blocklist
 #
 0xdb.org
@@ -234,6 +234,7 @@ dramaday.me
 dramafren.org
 dramahood.mom
 dramahq.to
+dramahq.tv
 dubmorrow.com
 dulo.foo
 dvdeez.top
@@ -320,7 +321,7 @@ gurux.sportsguru.st
 hayase.watch
 hdclump.com
 hdencode.org
-hdhub4u.fr
+hdhub4u.md
 hdplay4u.net
 hdtoday.com.tr
 heartive.watch
@@ -463,7 +464,7 @@ mobilism-ranks.md
 modlist.in
 moonflix.com
 moonflix.website
-moovie.fun
+moovie.sbs
 motomundo.net
 moum.top
 movi47.site
@@ -623,6 +624,7 @@ releasehive.com
 replay.nontonx.com
 restatus.me
 retroflix.org
+retroguideapp.com
 retroshare.cc
 retrostrange.com
 retrosystemsrevival.blogspot.com
@@ -729,7 +731,9 @@ stremio-addons.net
 stremio.ar0.eu
 stremioorigin.com
 strims24.st
+strmcrnr.foo
 strmcrnr.st
+strmcrnr.top
 strmfree.link
 strmfree.pk
 strmfree.st
@@ -923,7 +927,6 @@ www.atomcentral.com
 www.aurorascreen.mov
 www.aurorascreen.org
 www.b98.tv
-www.backwhentv.com
 www.best-moviez.ws
 www.bingeclock.com
 www.bintv.app
